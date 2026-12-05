@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tarixchi Pedagog</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+  :root { --g: #0F5132; --g2: #198754; --bg: #F3F7F4; --card: #ffffff; --text: #1B2A21; --muted: #6B7C72; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: system-ui, Arial, sans-serif; background: var(--bg); color: var(--text);
+         height: 100vh; display: flex; flex-direction: column; }
+  header { background: var(--g); color: #fff; padding: 14px 16px; font-weight: 600; font-size: 18px; }
+  main { flex: 1; overflow: auto; padding: 16px; }
+  .card { background: var(--card); border-radius: 14px; padding: 16px; margin-bottom: 12px;
+          box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+  .muted { color: var(--muted); font-size: 14px; margin-top: 4px; }
+  .btn { width: 100%; padding: 14px; margin-top: 10px; background: var(--g2); color: #fff;
+         border: 0; border-radius: 12px; font-size: 16px; }
+  .btn:disabled { opacity: 0.5; }
+  .opt { display: block; width: 100%; text-align: left; padding: 12px 14px; margin: 8px 0;
+         border: 2px solid #d5e3da; border-radius: 12px; background: #fff; font-size: 16px; }
+  .opt.ok { border-color: #198754; background: #e7f6ee; }
+  .opt.bad { border-color: #c0392b; background: #fbeaea; }
+  nav { display: flex; background: #fff; border-top: 1px solid #dde7e0;
+        padding-bottom: env(safe-area-inset-bottom, 0px); }
+  nav button { flex: 1; border: 0; background: none; padding: 10px 0; font-size: 12px; color: var(--muted); }
+  nav button.act { color: var(--g2); font-weight: 600; }
+  .page { display: none; }
+  .page.act { display: block; }
+</style>
+</head>
+<body>
+
+<header>TARIXCHI PEDAGOG</header>
+
+<main>
+  <section class="page act" id="p-home">
+    <div class="card">
+      <b>Salom!</b>
+      <p class="muted" id="uname">Tarix bo'yicha tayyorgarlik</p>
+    </div>
+    <div class="card">
+      <b>Bugungi test</b>
+      <p class="muted" id="prog">0 / 0</p>
+      <button class="btn" onclick="show('p-test')">Testni boshlash</button>
+    </div>
+  </section>
+
+  <section class="page" id="p-fan">
+    <div class="card"><b>Fan: Tarix</b><p class="muted">Mavzular keyinroq qo'shiladi.</p></div>
+  </section>
+
+  <section class="page" id="p-test">
+    <div class="card">
+      <p class="muted" id="qno"></p>
+      <p id="qtext" style="font-size:17px; margin:8px 0 4px;"></p>
+      <div id="opts"></div>
+      <button class="btn" id="next" disabled onclick="nextQ()">Keyingi</button>
+    </div>
+  </section>
+
+  <section class="page" id="p-imt">
+    <div class="card"><b>Imtihon</b><p class="muted">Tez orada.</p></div>
+  </section>
+
+  <section class="page" id="p-rey">
+    <div class="card"><b>Reyting</b><p class="muted">Tez orada.</p></div>
+  </section>
+</main>
+
+<nav>
+  <button class="act" onclick="show('p-home', this)">Bosh</button>
+  <button onclick="show('p-fan', this)">Fan</button>
+  <button onclick="show('p-imt', this)">Imtihon</button>
+  <button onclick="show('p-rey', this)">Reyting</button>
+</nav>
+
+<script>
+// Namunaviy savollar. Keyinroq o'zingizning savollaringiz bilan almashtirasiz.
+const QUESTIONS = [
+  { q: "Amir Temur qachon tug'ilgan?", o: ["1320", "1336", "1370", "1405"], a: 1 },
+  { q: "Movarounnahr poytaxti qaysi shahar edi?", o: ["Buxoro", "Samarqand", "Xiva", "Toshkent"], a: 1 },
+  { q: "Muhammad Xorazmshoh qaysi davlat hukmdori edi?", o: ["Xorazm", "Qoraxoniylar", "G'aznaviylar", "Temuriylar"], a: 0 }
+];
+
+const tg = window.Telegram && Telegram.WebApp;
+if (tg) {
+  tg.ready();
+  tg.expand();
+  const user = tg.initDataUnsafe && tg.initDataUnsafe.user;
+  if (user) document.getElementById('uname').textContent = 'Salom, ' + user.first_name + '!';
+}
+
+let i = 0, score = 0, answered = false;
+
+function show(id, btn) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('act'));
+  document.getElementById(id).classList.add('act');
+  if (btn) {
+    document.querySelectorAll('nav button').forEach(b => b.classList.remove('act'));
+    btn.classList.add('act');
+  }
+}
+
+function render() {
+  const Q = QUESTIONS[i];
+  document.getElementById('qno').textContent = (i + 1) + ' / ' + QUESTIONS.length + '-savol';
+  document.getElementById('qtext').textContent = Q.q;
+  document.getElementById('prog').textContent = score + ' / ' + QUESTIONS.length + ' to\'g\'ri';
+  const box = document.getElementById('opts');
+  box.innerHTML = '';
+  answered = false;
+  document.getElementById('next').disabled = true;
+  Q.o.forEach((text, k) => {
+    const b = document.createElement('button');
+    b.className = 'opt';
+    b.textContent = text;
+    b.onclick = () => pick(k, b);
+    box.appendChild(b);
+  });
+}
+
+function pick(k, b) {
+  if (answered) return;
+  answered = true;
+  const Q = QUESTIONS[i];
+  const btns = document.querySelectorAll('.opt');
+  btns[Q.a].classList.add('ok');
+  if (k !== Q.a) b.classList.add('bad'); else score++;
+  document.getElementById('next').disabled = false;
+}
+
+function nextQ() {
+  i++;
+  if (i < QUESTIONS.length) {
+    render();
+  } else {
+    document.getElementById('opts').innerHTML = '';
+    document.getElementById('qno').textContent = 'Test tugadi';
+    document.getElementById('qtext').textContent = 'Natija: ' + score + ' / ' + QUESTIONS.length;
+    document.getElementById('next').disabled = true;
+    document.getElementById('prog').textContent = score + ' / ' + QUESTIONS.length + ' to\'g\'ri';
+  }
+}
+
+render();
+</script>
+</body>
+</html>
