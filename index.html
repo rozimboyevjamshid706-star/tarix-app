@@ -7,8 +7,9 @@
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <style>
   :root {
-    --primary: #1E3A8A;
-    --primary-light: #2563EB;
+    --primary: #064E3B;
+    --primary-light: #047857;
+    --primary-soft: #ECFDF5;
     --accent: #10B981;
     --bg: #F1F5F9;
     --card: #FFFFFF;
@@ -30,21 +31,23 @@
   @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
 
   /* Header User Bar */
-  .user-bar { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+  .user-bar { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; cursor: pointer; }
   .avatar {
-    width: 44px; height: 44px; border-radius: 50%;
-    background: linear-gradient(135deg, #1E3A8A, #0F5132);
-    color: #fff; font-weight: 700; font-size: 16px;
+    width: 46px; height: 46px; border-radius: 50%;
+    background: linear-gradient(135deg, #064E3B, #059669);
+    color: #fff; font-weight: 700; font-size: 17px;
     display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+    overflow: hidden; border: 2px solid #A7F3D0;
   }
-  .user-info h2 { font-size: 17px; font-weight: 700; }
+  .avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .user-info h2 { font-size: 17px; font-weight: 700; color: var(--text); }
   .user-info p { font-size: 12px; color: var(--muted); margin-top: 2px; }
 
-  /* Tarix Yo'li Hero Card */
+  /* Tarix Yo'li Hero Card — To'q chiroyli yashil */
   .hero-card {
-    background: linear-gradient(145deg, #1E3A8A 0%, #312E81 100%);
+    background: linear-gradient(145deg, #064E3B 0%, #065F46 55%, #047857 100%);
     color: #fff; border-radius: 20px; padding: 18px; margin-bottom: 14px;
-    box-shadow: 0 10px 25px rgba(30, 58, 138, 0.25);
+    box-shadow: 0 10px 25px rgba(6, 78, 59, 0.28);
   }
   .hero-top { display: flex; justify-content: space-between; align-items: center; }
   .hero-title { font-size: 15px; font-weight: 600; opacity: 0.95; }
@@ -54,26 +57,26 @@
   }
   .hero-count { font-size: 28px; font-weight: 800; margin: 8px 0 2px; }
   .hero-count span { font-size: 14px; font-weight: 500; opacity: 0.9; }
-  .hero-sub { font-size: 12px; opacity: 0.75; margin-bottom: 14px; }
+  .hero-sub { font-size: 12px; opacity: 0.8; margin-bottom: 14px; }
 
   .path-box { margin: 8px 0 12px; }
-  .path-labels { display: flex; justify-content: space-between; font-size: 11px; opacity: 0.85; margin-top: 4px; }
+  .path-labels { display: flex; justify-content: space-between; font-size: 11px; opacity: 0.9; margin-top: 4px; }
 
   .stat-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 14px 0; }
-  .stat-box { background: rgba(255,255,255,0.12); border-radius: 12px; padding: 10px; }
+  .stat-box { background: rgba(255,255,255,0.13); border-radius: 12px; padding: 10px; }
   .stat-val { font-size: 17px; font-weight: 700; }
-  .stat-lbl { font-size: 11px; opacity: 0.8; margin-top: 2px; }
+  .stat-lbl { font-size: 11px; opacity: 0.85; margin-top: 2px; }
 
-  .grade-head { display: flex; justify-content: space-between; font-size: 12px; margin-bottom: 6px; opacity: 0.9; }
+  .grade-head { display: flex; justify-content: space-between; font-size: 12px; margin-bottom: 6px; opacity: 0.92; }
   .grade-bars { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; text-align: center; }
   .g-step div { height: 5px; border-radius: 4px; background: rgba(255,255,255,0.25); margin-bottom: 4px; }
-  .g-step.on div { background: #34D399; }
-  .g-step span { font-size: 11px; font-weight: 600; opacity: 0.85; }
+  .g-step.on div { background: #6EE7B7; }
+  .g-step span { font-size: 11px; font-weight: 600; opacity: 0.9; }
 
   .btn-white {
-    width: 100%; background: #fff; color: #1E3A8A; border: 0;
+    width: 100%; background: #fff; color: #064E3B; border: 0;
     padding: 13px; border-radius: 14px; font-size: 15px; font-weight: 700;
-    margin-top: 14px; cursor: pointer;
+    margin-top: 14px; cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.08);
   }
   .btn-white:disabled { opacity: 0.6; }
 
@@ -84,6 +87,7 @@
   .card-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
   .card-head h3 { font-size: 16px; font-weight: 700; }
   .muted { color: var(--muted); font-size: 13px; }
+  .green-link { color: var(--primary-light); font-weight: 700; font-size: 13px; }
 
   .action-item {
     display: flex; align-items: center; gap: 12px; padding: 11px 0;
@@ -94,8 +98,8 @@
     width: 38px; height: 38px; border-radius: 11px;
     display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0;
   }
-  .ico-blue { background: #EFF6FF; color: #2563EB; }
-  .ico-green { background: #ECFDF5; color: #10B981; }
+  .ico-emerald { background: #ECFDF5; color: #047857; font-weight: 700; }
+  .ico-green { background: #D1FAE5; color: #065F46; font-weight: 700; }
   .ico-red { background: #FEF2F2; color: #EF4444; }
   .ico-amber { background: #FFFBEB; color: #D97706; }
 
@@ -104,15 +108,27 @@
     background: var(--card); border-radius: 16px; padding: 14px;
     border: 1px solid var(--border); cursor: pointer;
   }
-  .mini-card b { display: block; font-size: 14px; margin-top: 8px; }
+  .mini-card b { display: block; font-size: 14px; margin-top: 8px; color: var(--text); }
   .mini-card span { font-size: 11px; color: var(--muted); }
+
+  /* Imtihon bo'limidagi rejim almashtirgich */
+  .seg-tabs {
+    display: flex; background: #E2E8F0; padding: 4px; border-radius: 12px; margin-bottom: 12px;
+  }
+  .seg-btn {
+    flex: 1; padding: 9px 6px; border: 0; border-radius: 9px; background: transparent;
+    font-size: 13px; font-weight: 700; color: var(--muted); cursor: pointer;
+  }
+  .seg-btn.act {
+    background: #fff; color: var(--primary); box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+  }
 
   .topic-row {
     display: flex; align-items: center; gap: 12px; padding: 12px;
     background: var(--card); border-radius: 14px; margin-bottom: 8px;
     border: 1.5px solid var(--border); cursor: pointer;
   }
-  .topic-row.sel { border-color: var(--primary-light); background: #F8FAFC; }
+  .topic-row.sel { border-color: var(--primary-light); background: #F0FDF4; }
   .chk {
     width: 22px; height: 22px; border-radius: 50%; border: 2px solid #CBD5E1;
     display: flex; align-items: center; justify-content: center; font-size: 12px; color: #fff; flex-shrink: 0;
@@ -126,7 +142,7 @@
     display: flex; align-items: center; justify-content: center;
     font-size: 11px; font-weight: 700; color: var(--text); flex-shrink: 0;
   }
-  .ring.good { border-color: var(--accent); color: #059669; }
+  .ring.good { border-color: var(--primary-light); color: var(--primary-light); }
 
   .filter-bar {
     position: sticky; bottom: 0; background: var(--card); padding: 12px;
@@ -136,7 +152,7 @@
   .cnt-pills { display: flex; gap: 6px; margin-bottom: 10px; }
   .cnt-pill {
     flex: 1; padding: 8px 0; border-radius: 10px; border: 1px solid var(--border);
-    background: #F8FAFC; font-size: 13px; font-weight: 600; cursor: pointer;
+    background: #F8FAFC; font-size: 13px; font-weight: 600; cursor: pointer; color: var(--text);
   }
   .cnt-pill.act { background: var(--primary-light); color: #fff; border-color: var(--primary-light); }
 
@@ -164,7 +180,7 @@
   }
   .book-card:active { transform: scale(0.99); }
   .book-badge {
-    font-size: 11px; font-weight: 700; color: #1D4ED8; background: #EFF6FF;
+    font-size: 11px; font-weight: 700; color: #065F46; background: #ECFDF5;
     padding: 3px 8px; border-radius: 6px; display: inline-block; margin-bottom: 4px;
   }
   .reader-bar {
@@ -174,7 +190,7 @@
   }
   .r-btn {
     background: var(--card); border: 1px solid var(--border); padding: 7px 11px;
-    border-radius: 10px; font-size: 13px; font-weight: 700; color: var(--text); cursor: pointer;
+    border-radius: 10px; font-size: 13px; font-weight: 700; color: var(--primary); cursor: pointer;
   }
   .jump-box {
     display: flex; align-items: center; gap: 4px; background: var(--card);
@@ -211,8 +227,8 @@
     width: 26px; height: 26px; border-radius: 8px; background: #F1F5F9;
     display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 13px; flex-shrink: 0;
   }
-  .opt-btn.ok { border-color: var(--accent); background: #ECFDF5; }
-  .opt-btn.ok .opt-letter { background: var(--accent); color: #fff; }
+  .opt-btn.ok { border-color: var(--primary-light); background: #ECFDF5; }
+  .opt-btn.ok .opt-letter { background: var(--primary-light); color: #fff; }
   .opt-btn.bad { border-color: var(--danger); background: #FEF2F2; }
   .opt-btn.bad .opt-letter { background: var(--danger); color: #fff; }
 
@@ -241,6 +257,20 @@
     display: flex; flex-direction: column; align-items: center; justify-content: center;
   }
 
+  /* Profil kartasi */
+  .prof-hero {
+    display: flex; align-items: center; gap: 14px; padding-bottom: 14px;
+    border-bottom: 1px solid var(--border); margin-bottom: 14px;
+  }
+  .prof-avatar-lg {
+    width: 68px; height: 68px; border-radius: 50%;
+    background: linear-gradient(135deg, #064E3B, #059669);
+    color: #fff; font-weight: 800; font-size: 24px;
+    display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+    overflow: hidden; border: 3px solid #A7F3D0;
+  }
+  .prof-avatar-lg img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
   nav {
     display: flex; background: #fff; border-top: 1px solid var(--border);
     padding: 6px 0 env(safe-area-inset-bottom, 6px);
@@ -258,8 +288,8 @@
 <main id="app-main">
   <!-- 1. BOSH SAHIFA -->
   <section class="page act" id="p-home">
-    <div class="user-bar">
-      <div class="avatar" id="u-ava">JP</div>
+    <div class="user-bar" onclick="show('p-prof', document.getElementById('nav-prof'))">
+      <div class="avatar" id="u-ava">J</div>
       <div class="user-info">
         <h2 id="u-name">Xush kelibsiz, Jamshid!</h2>
         <p id="u-date">O‘qituvchi • Tarixchi Pedagog</p>
@@ -277,14 +307,14 @@
       <div class="path-box">
         <svg viewBox="0 0 320 54" width="100%" height="54">
           <path d="M 20 40 Q 85 10, 150 28 T 300 26" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="5" stroke-dasharray="4 6" stroke-linecap="round"/>
-          <path d="M 20 40 Q 55 24, 88 22" fill="none" stroke="#34D399" stroke-width="5" stroke-linecap="round"/>
+          <path d="M 20 40 Q 55 24, 88 22" fill="none" stroke="#6EE7B7" stroke-width="5" stroke-linecap="round"/>
           <circle cx="20" cy="40" r="8" fill="#10B981"/>
           <text x="20" y="44" text-anchor="middle" fill="#fff" font-size="10" font-weight="bold">✓</text>
           <circle cx="88" cy="22" r="9" fill="#fff"/>
-          <circle cx="88" cy="22" r="4" fill="#1E3A8A"/>
-          <circle cx="158" cy="29" r="7" fill="#1E3A8A" stroke="rgba(255,255,255,0.6)" stroke-width="2.5"/>
-          <circle cx="228" cy="22" r="7" fill="#1E3A8A" stroke="rgba(255,255,255,0.6)" stroke-width="2.5"/>
-          <circle cx="298" cy="26" r="7" fill="#1E3A8A" stroke="rgba(255,255,255,0.6)" stroke-width="2.5"/>
+          <circle cx="88" cy="22" r="4" fill="#064E3B"/>
+          <circle cx="158" cy="29" r="7" fill="#064E3B" stroke="rgba(255,255,255,0.65)" stroke-width="2.5"/>
+          <circle cx="228" cy="22" r="7" fill="#064E3B" stroke="rgba(255,255,255,0.65)" stroke-width="2.5"/>
+          <circle cx="298" cy="26" r="7" fill="#064E3B" stroke="rgba(255,255,255,0.65)" stroke-width="2.5"/>
         </svg>
         <div class="path-labels">
           <span>1-mavzu</span><span>2-mavzu</span><span>3-mavzu</span><span>4-mavzu</span><span>5-mavzu</span>
@@ -307,7 +337,7 @@
       </div>
 
       <div class="grade-head">
-        <span id="prog-label">Prognoz: aniqlanmoqda</span>
+        <span id="prog-label">Joriy daraja: C</span>
         <span>Maqsad A+</span>
       </div>
       <div class="grade-bars" id="grade-bars">
@@ -323,8 +353,8 @@
     </div>
 
     <div class="grid-2">
-      <div class="mini-card" onclick="show('p-fan', document.getElementById('nav-fan'))">
-        <div class="ico-box ico-blue">📑</div>
+      <div class="mini-card" onclick="openExamTopics()">
+        <div class="ico-box ico-emerald">📑</div>
         <b>Mavzulashtirilgan</b>
         <span>Mavzu tanlab ishlash</span>
       </div>
@@ -338,7 +368,7 @@
         <b>Xatolar ustida ishlash</b>
         <span id="err-badge">0 ta xato yig‘ilgan</span>
       </div>
-      <div class="mini-card" onclick="show('p-imt', document.getElementById('nav-imt'))">
+      <div class="mini-card" onclick="openExamMock()">
         <div class="ico-box ico-amber">⏱️</div>
         <b>Imtihon (Mock)</b>
         <span>Vaqtli sinov testi</span>
@@ -351,74 +381,43 @@
         <span class="muted" id="today-done">0/2 bajarildi</span>
       </div>
       <div class="action-item" onclick="startQuickTest(20)">
-        <div class="ico-box ico-blue">📝</div>
+        <div class="ico-box ico-emerald">📝</div>
         <div>
           <b style="font-size:14px;">Kundalik optimal test</b>
           <p class="muted">20 ta test • taxminan 10 daqiqa</p>
         </div>
       </div>
-      <div class="action-item" onclick="openLibrary()">
+      <div class="action-item" onclick="show('p-fan', document.getElementById('nav-fan'))">
         <div class="ico-box ico-green">📚</div>
         <div>
-          <b style="font-size:14px;">Yopiq darsliklar kutubxonasi</b>
+          <b style="font-size:14px;">O‘quv qo‘llanma va darsliklar</b>
           <p class="muted">Asl PDF ko‘rinishidagi to‘liq kitoblar</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 2. FAN VA MAVZULAR -->
+  <!-- 2. FAN — FAQAT DARSLIKLAR VA O'QUV QO'LLANMALAR -->
   <section class="page" id="p-fan">
     <div class="card-head">
       <div>
-        <p class="muted" id="fan-sub">O‘zbekiston va Jahon tarixi</p>
-        <h2 style="font-size:20px;">Mavzular va Darsliklar</h2>
+        <p class="muted">O‘zbekiston va Jahon tarixi</p>
+        <h2 style="font-size:20px;">Darsliklar va Qo‘llanmalar</h2>
       </div>
-      <button onclick="toggleAllTopics()" style="border:0;background:none;color:var(--primary-light);font-weight:700;font-size:13px;cursor:pointer;">Hammasini belgilash</button>
-    </div>
-
-    <div class="card" style="padding:12px 14px;display:flex;justify-content:space-between;align-items:center;">
-      <div>
-        <b style="font-size:14px;">📚 O‘quv qo‘llanma va darsliklar</b>
-        <p class="muted" style="font-size:12px;">100% asl nusxadagi sahifalar • Tezkor</p>
-      </div>
-      <button onclick="openLibrary()" style="padding:8px 12px;border-radius:10px;border:0;background:#EFF6FF;color:#1D4ED8;font-weight:700;font-size:12px;cursor:pointer;">Ochish</button>
-    </div>
-
-    <div id="topics-list"></div>
-
-    <div class="filter-bar">
-      <div class="cnt-pills">
-        <button class="cnt-pill act" onclick="setLimit(30, this)">30</button>
-        <button class="cnt-pill" onclick="setLimit(50, this)">50</button>
-        <button class="cnt-pill" onclick="setLimit(100, this)">100</button>
-        <button class="cnt-pill" onclick="setLimit(9999, this)">Barchasi</button>
-      </div>
-      <button class="btn-primary" id="start-topics-btn" onclick="startSelectedTopics()">Boshlash</button>
-    </div>
-  </section>
-
-  <!-- 2.1 DARSLIKLAR VA QO'LLANMALAR KUTUBXONASI -->
-  <section class="page" id="p-books">
-    <div class="card-head">
-      <div>
-        <p class="muted">Shaxsiy yopiq kutubxona</p>
-        <h2 style="font-size:20px;">Darsliklar (5–11-sinf)</h2>
-      </div>
-      <button onclick="show('p-fan')" style="border:0;background:none;color:var(--primary-light);font-weight:700;cursor:pointer;">← Orqaga</button>
+      <span class="green-link" id="books-total-badge">Kutubxona</span>
     </div>
 
     <input type="text" class="lib-search" id="lib-search-input" placeholder="Darslik nomi yoki yili bo‘yicha qidirish..." oninput="renderBooksCatalog()">
     <div class="class-chips" id="lib-class-chips"></div>
     <div id="lib-books-list">
-      <p class="muted" style="text-align:center;padding:20px;">Kutubxona yuklanmoqda...</p>
+      <p class="muted" style="text-align:center;padding:20px;">Darsliklar yuklanmoqda...</p>
     </div>
   </section>
 
   <!-- 2.2 ASL SAHIFALI KITOB O'QUVCHI (READER) -->
   <section class="page" id="p-reader">
     <div class="reader-bar">
-      <button class="r-btn" onclick="show('p-books')">← Kitoblar</button>
+      <button class="r-btn" onclick="show('p-fan', document.getElementById('nav-fan'))">← Kitoblar</button>
       <div class="jump-box">
         <span style="font-size:12px;color:var(--muted);">Sahifa:</span>
         <input type="number" id="jump-page-inp" class="jump-input" min="1" placeholder="1" onchange="jumpToPage(this.value)">
@@ -458,47 +457,93 @@
         </div>
       </div>
       <b id="res-summary" style="font-size:17px;"></b>
-      <p class="muted" id="res-xp" style="margin-top:4px;color:#059669;font-weight:700;"></p>
+      <p class="muted" id="res-xp" style="margin-top:4px;color:var(--primary-light);font-weight:700;"></p>
       <div id="mistakes-review" style="text-align:left;margin-top:16px;"></div>
       <button class="btn-primary" style="margin-top:14px;" onclick="show('p-home', document.getElementById('nav-home'))">Bosh sahifaga qaytish</button>
     </div>
   </section>
 
-  <!-- 4. IMTIHON (MOCK) -->
+  <!-- 4. IMTIHON — BARCHA TESTLAR VA MOCK SINOVLAR -->
   <section class="page" id="p-imt">
-    <h2 style="font-size:20px;margin-bottom:12px;">Imtihon (Mock)</h2>
-    <div class="card">
-      <b>Darslik va Milliy sertifikat bo‘yicha mock</b>
-      <p class="muted" style="margin-top:4px;">Savollar har safar barcha mavzulardan aralash tanlanadi. Har bir test uchun 1 daqiqa vaqt beriladi.</p>
-      <div class="action-item" onclick="startMockExam(30)">
-        <div class="ico-box ico-blue">30</div>
-        <div style="flex:1;"><b>Standart Mock (30 ta test)</b><p class="muted">30 daqiqa • Aralash bazadan</p></div>
-        <span style="color:var(--primary-light);font-weight:700;">Boshlash ›</span>
+    <div class="card-head">
+      <div>
+        <p class="muted">Testlar va sinov bazasi</p>
+        <h2 style="font-size:20px;">Imtihon va Testlar</h2>
       </div>
-      <div class="action-item" onclick="startMockExam(50)">
-        <div class="ico-box ico-amber">50</div>
-        <div style="flex:1;"><b>Katta Imtihon (50 ta test)</b><p class="muted">50 daqiqa • To‘liq sinov</p></div>
-        <span style="color:var(--primary-light);font-weight:700;">Boshlash ›</span>
+      <button id="toggle-all-btn" onclick="toggleAllTopics()" style="border:0;background:none;color:var(--primary-light);font-weight:700;font-size:13px;cursor:pointer;">Hammasini belgilash</button>
+    </div>
+
+    <div class="seg-tabs">
+      <button class="seg-btn act" id="tab-btn-topics" onclick="switchExamTab('topics')">Mavzulashtirilgan testlar</button>
+      <button class="seg-btn" id="tab-btn-mock" onclick="switchExamTab('mock')">Vaqtli Mock Imtihon</button>
+    </div>
+
+    <!-- 4.1 Mavzulashtirilgan testlar -->
+    <div id="exam-topics-view">
+      <div id="topics-list"></div>
+
+      <div class="filter-bar">
+        <div class="cnt-pills">
+          <button class="cnt-pill act" onclick="setLimit(30, this)">30</button>
+          <button class="cnt-pill" onclick="setLimit(50, this)">50</button>
+          <button class="cnt-pill" onclick="setLimit(100, this)">100</button>
+          <button class="cnt-pill" onclick="setLimit(9999, this)">Barchasi</button>
+        </div>
+        <button class="btn-primary" id="start-topics-btn" onclick="startSelectedTopics()">Boshlash</button>
+      </div>
+    </div>
+
+    <!-- 4.2 Vaqtli Mock Imtihon -->
+    <div id="exam-mock-view" style="display:none;">
+      <div class="card">
+        <b>Darslik va Milliy sertifikat bo‘yicha mock</b>
+        <p class="muted" style="margin-top:4px;">Savollar har safar barcha mavzulardan aralash tanlanadi. Har bir test uchun 1 daqiqa vaqt beriladi.</p>
+        <div class="action-item" onclick="startMockExam(30)">
+          <div class="ico-box ico-emerald">30</div>
+          <div style="flex:1;"><b>Standart Mock (30 ta test)</b><p class="muted">30 daqiqa • Aralash bazadan</p></div>
+          <span class="green-link">Boshlash ›</span>
+        </div>
+        <div class="action-item" onclick="startMockExam(50)">
+          <div class="ico-box ico-amber">50</div>
+          <div style="flex:1;"><b>Katta Imtihon (50 ta test)</b><p class="muted">50 daqiqa • To‘liq sinov</p></div>
+          <span class="green-link">Boshlash ›</span>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- 5. REYTING VA PROFIL -->
+  <!-- 5. PROFIL -->
   <section class="page" id="p-prof">
-    <h2 style="font-size:20px;margin-bottom:12px;">Shaxsiy natijalar</h2>
+    <h2 style="font-size:20px;margin-bottom:12px;">Shaxsiy profil</h2>
     <div class="card">
-      <b>Jamshid (ID: 7768899470)</b>
-      <p class="muted" style="margin-top:4px;">Maqom: Shaxsiy yopiq administrator</p>
-      <div style="margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+      <div class="prof-hero">
+        <div class="prof-avatar-lg" id="prof-ava">J</div>
+        <div>
+          <b id="prof-fullname" style="font-size:18px;display:block;">Jamshid</b>
+          <span id="prof-username" style="font-size:13px;color:var(--primary-light);font-weight:600;display:block;margin-top:2px;">@tarixchi_pedagog</span>
+          <span class="muted" id="prof-id-lbl" style="font-size:12px;display:block;margin-top:3px;">ID: 7768899470 • O‘qituvchi</span>
+        </div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
         <div style="background:var(--bg);padding:12px;border-radius:12px;">
           <b id="prof-xp" style="font-size:18px;color:var(--primary-light);">0 XP</b>
           <p class="muted">Jami to‘plangan ball</p>
         </div>
         <div style="background:var(--bg);padding:12px;border-radius:12px;">
-          <b id="prof-mastered" style="font-size:18px;color:#059669;">0 ta</b>
+          <b id="prof-mastered" style="font-size:18px;color:#065F46;">0 ta</b>
           <p class="muted">O‘zlashtirilgan savollar</p>
         </div>
+        <div style="background:var(--bg);padding:12px;border-radius:12px;">
+          <b id="prof-books-cnt" style="font-size:18px;color:var(--primary);">25 ta</b>
+          <p class="muted">Kutubxonadagi kitoblar</p>
+        </div>
+        <div style="background:var(--bg);padding:12px;border-radius:12px;">
+          <b id="prof-streak" style="font-size:18px;color:#D97706;">1 kun</b>
+          <p class="muted">Faollik seriyasi</p>
+        </div>
       </div>
+
       <button onclick="resetStats()" style="margin-top:16px;width:100%;padding:12px;border-radius:12px;border:1px solid #FECACA;background:#FEF2F2;color:#DC2626;font-weight:600;cursor:pointer;">Statistikani noldan boshlash</button>
     </div>
   </section>
@@ -535,14 +580,37 @@ let stats = JSON.parse(localStorage.getItem('tp_stats_v1') || '{"xp":0,"mastered
 const tg = window.Telegram && window.Telegram.WebApp;
 let userId = null;
 
+function applyTelegramProfile(user) {
+  const firstName = user.first_name || 'Jamshid';
+  const lastName = user.last_name ? (' ' + user.last_name) : '';
+  const fullName = (firstName + lastName).trim();
+  const initials = ((firstName[0] || 'J') + (user.last_name ? user.last_name[0] : '')).toUpperCase();
+
+  document.getElementById('u-name').textContent = 'Xush kelibsiz, ' + firstName + '!';
+  document.getElementById('prof-fullname').textContent = fullName;
+  document.getElementById('prof-id-lbl').textContent = `ID: ${user.id} • O‘qituvchi`;
+  document.getElementById('prof-username').textContent = user.username ? ('@' + user.username) : 'Telegram foydalanuvchi';
+
+  const headerAva = document.getElementById('u-ava');
+  const profAva = document.getElementById('prof-ava');
+
+  if (user.photo_url) {
+    headerAva.innerHTML = `<img src="${user.photo_url}" alt="${initials}" onerror="this.parentElement.textContent='${initials}'">`;
+    profAva.innerHTML = `<img src="${user.photo_url}" alt="${initials}" onerror="this.parentElement.textContent='${initials}'">`;
+  } else {
+    headerAva.textContent = initials;
+    profAva.textContent = initials;
+  }
+}
+
 if (tg) {
   tg.ready();
   tg.expand();
+  if (tg.setHeaderColor) tg.setHeaderColor('#F1F5F9');
   const user = tg.initDataUnsafe && tg.initDataUnsafe.user;
   if (user) {
     userId = user.id;
-    document.getElementById('u-name').textContent = 'Xush kelibsiz, ' + user.first_name + '!';
-    document.getElementById('u-ava').textContent = (user.first_name[0] || 'J').toUpperCase();
+    applyTelegramProfile(user);
   }
 }
 
@@ -589,6 +657,7 @@ async function initApp() {
 
     buildTopics();
     updateDashboard();
+    loadLibraryCatalog();
     document.getElementById('hero-start').disabled = false;
     document.getElementById('hero-start').textContent = 'Testni boshlash • 20 ta';
   } catch (e) {
@@ -596,9 +665,8 @@ async function initApp() {
   }
 }
 
-/* ==================== ASL SAHIFALI KUTUBXONA FUNKSIYALARI ==================== */
-async function openLibrary() {
-  show('p-books');
+/* ==================== FAN: ASL SAHIFALI KUTUBXONA FUNKSIYALARI ==================== */
+async function loadLibraryCatalog() {
   if (LIB_CATALOG.length > 0) {
     renderBooksCatalog();
     return;
@@ -608,6 +676,8 @@ async function openLibrary() {
     if (!res.ok) throw new Error('Katalog topilmadi');
     const encoded = await res.text();
     LIB_CATALOG = JSON.parse(decodeUTF8Base64(encoded));
+    document.getElementById('books-total-badge').textContent = `${LIB_CATALOG.length} ta kitob`;
+    document.getElementById('prof-books-cnt').textContent = `${LIB_CATALOG.length} ta`;
     buildLibClassChips();
     renderBooksCatalog();
   } catch (e) {
@@ -646,13 +716,13 @@ function renderBooksCatalog() {
 
   list.innerHTML = filtered.map(b => `
     <div class="book-card" onclick="openSingleBook('${b.papka}', '${b.sarlavha.replace(/'/g, "\\'")}', ${b.jami_sahifa})">
-      <div class="ico-box ico-blue">📘</div>
+      <div class="ico-box ico-emerald">📗</div>
       <div style="flex:1;">
         <span class="book-badge">${b.sinf}</span>
         <b style="display:block;font-size:14px;line-height:1.3;">${b.sarlavha}</b>
         <span class="muted" style="font-size:12px;">${b.jami_sahifa} sahifa • 100% asl nusxa</span>
       </div>
-      <span style="color:var(--primary-light);font-weight:700;">›</span>
+      <span class="green-link" style="font-size:18px;">›</span>
     </div>
   `).join('');
 }
@@ -698,7 +768,27 @@ function zoomBook(delta) {
   });
 }
 
-/* ==================== MAVZULAR VA TEST FUNKSIYALARI ==================== */
+/* ==================== IMTIHON: MAVZULAR VA MOCK TESTLAR ==================== */
+function switchExamTab(tab) {
+  const isTopics = tab === 'topics';
+  document.getElementById('tab-btn-topics').classList.toggle('act', isTopics);
+  document.getElementById('tab-btn-mock').classList.toggle('act', !isTopics);
+  document.getElementById('exam-topics-view').style.display = isTopics ? 'block' : 'none';
+  document.getElementById('exam-mock-view').style.display = isTopics ? 'none' : 'block';
+  document.getElementById('toggle-all-btn').style.visibility = isTopics ? 'visible' : 'hidden';
+  if (isTopics) renderTopicsList();
+}
+
+function openExamTopics() {
+  show('p-imt', document.getElementById('nav-imt'));
+  switchExamTab('topics');
+}
+
+function openExamMock() {
+  show('p-imt', document.getElementById('nav-imt'));
+  switchExamTab('mock');
+}
+
 function buildTopics() {
   const map = new Map();
   ALL_QUESTIONS.forEach(q => {
@@ -774,6 +864,7 @@ function updateDashboard() {
   document.getElementById('err-badge').textContent = `${stats.mistakes.length} ta xato yig‘ilgan`;
   document.getElementById('prof-xp').textContent = stats.xp + ' XP';
   document.getElementById('prof-mastered').textContent = mCnt + ' ta';
+  document.getElementById('prof-streak').textContent = stats.streak + ' kun';
 
   const ratio = total ? (mCnt / total) : 0;
   const steps = document.querySelectorAll('#grade-bars .g-step');
@@ -791,7 +882,8 @@ function show(id, navBtn) {
     document.querySelectorAll('nav button').forEach(b => b.classList.remove('act'));
     navBtn.classList.add('act');
   }
-  if (id === 'p-fan') renderTopicsList();
+  if (id === 'p-fan') loadLibraryCatalog();
+  if (id === 'p-imt') renderTopicsList();
 }
 
 function shuffle(arr) {
@@ -894,7 +986,7 @@ function renderQuestion() {
   if (Q.turi === 'ochiq') {
     body.innerHTML = `
       <input type="text" class="open-input" id="open-ans" placeholder="Javobni yozing...">
-      <button class="btn-primary" style="background:#0F172A;" onclick="checkOpenAnswer()">Tekshirish</button>
+      <button class="btn-primary" style="background:var(--primary);" onclick="checkOpenAnswer()">Tekshirish</button>
     `;
   } else {
     const letters = ['A', 'B', 'C', 'D', 'E', 'F'];
@@ -961,13 +1053,13 @@ function checkOpenAnswer() {
   const isOk = val.toLowerCase() === expected;
 
   inp.disabled = true;
-  inp.style.borderColor = isOk ? 'var(--accent)' : 'var(--danger)';
+  inp.style.borderColor = isOk ? 'var(--primary-light)' : 'var(--danger)';
   inp.style.background = isOk ? '#ECFDF5' : '#FEF2F2';
 
   const note = document.createElement('p');
   note.style.marginTop = '8px';
   note.style.fontWeight = '700';
-  note.style.color = isOk ? '#059669' : '#DC2626';
+  note.style.color = isOk ? '#065F46' : '#DC2626';
   note.textContent = isOk ? '✓ To‘g‘ri!' : `✕ Xato. To‘g‘ri javob: ${Q.a}`;
   document.getElementById('q-body').appendChild(note);
 
@@ -1023,11 +1115,11 @@ function finishSession() {
         <div style="background:#FEF2F2;padding:10px;border-radius:10px;margin-top:8px;font-size:13px;">
           <b>${m.q}</b>
           <p style="color:#DC2626;margin-top:4px;">Sizning javobingiz: ${m.user}</p>
-          <p style="color:#059669;">To‘g‘ri javob: ${m.right}</p>
+          <p style="color:#065F46;">To‘g‘ri javob: ${m.right}</p>
         </div>
       `).join('');
   } else {
-    rev.innerHTML = '<p style="text-align:center;color:#059669;font-weight:600;">Ajoyib! Birorta ham xato qilmadingiz.</p>';
+    rev.innerHTML = '<p style="text-align:center;color:#065F46;font-weight:600;">Ajoyib! Birorta ham xato qilmadingiz.</p>';
   }
 }
 
