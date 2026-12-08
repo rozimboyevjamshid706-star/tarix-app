@@ -111,7 +111,7 @@
     body:not(.dark) .theme-toggle .sun { background: #FEF3C7; }
     body.dark .theme-toggle .moon { background: #1E293B; }
 
-    /* HERO EMERALD CARD (CLEAN) */
+    /* HERO EMERALD CARD */
     .hero-card {
       background: linear-gradient(145deg, #043927 0%, #064E3B 55%, #0A6847 100%);
       color: #FFFFFF;
@@ -214,6 +214,7 @@
       font-weight: 800; font-size: 15px;
       display: flex; align-items: center; justify-content: center; flex-shrink: 0;
     }
+    body.dark .list-badge { color: #34D399; }
     .list-info h4 { font-size: 14px; font-weight: 700; }
     .list-info span { font-size: 12px; color: var(--muted); display: block; margin-top: 2px; }
 
@@ -244,7 +245,7 @@
       flex: 1; overflow-y: auto; padding: 12px 10px 80px;
     }
     .book-sheet {
-      background: #FFFFFF; /* Always crisp white paper */
+      background: #FFFFFF;
       color: #0F172A;
       border-radius: 10px;
       margin: 0 auto 14px;
@@ -252,7 +253,6 @@
       overflow: hidden;
       box-shadow: 0 4px 14px rgba(0,0,0,0.12);
     }
-    /* CENTERED BET HEADER */
     .sheet-head {
       display: flex;
       justify-content: center;
@@ -335,6 +335,8 @@
     .nav-btn .ico { font-size: 20px; line-height: 1.1; }
     .nav-btn.active { color: var(--emerald-mid); }
     body.dark .nav-btn.active { color: #34D399; }
+    /* Brighter bow emoji in dark mode */
+    body.dark .bow-ico { filter: brightness(1.85) contrast(1.2); }
 
     .btn-primary {
       width: 100%; background: var(--emerald-dark); color: #fff;
@@ -418,12 +420,12 @@
       <div class="card" onclick="switchTab('fan')">
         <div class="card-ico">📚</div>
         <h3>Kutubxona</h3>
-        <p>Maktab, Oliy ta'lim va Qo‘llanmalar</p>
+        <p id="dash-book-cnt">Maktab, Oliy ta'lim va Qo‘llanmalar</p>
       </div>
       <div class="card" onclick="switchTab('test')">
-        <div class="card-ico">🏹</div>
+        <div class="card-ico bow-ico">🏹</div>
         <h3>Test sinovlari</h3>
-        <p>Mavzulashtirilgan, Sertifikat, Attestatsiya</p>
+        <p id="dash-test-cnt">Mavzulashtirilgan, Sertifikat, Attestatsiya</p>
       </div>
       <div class="card" onclick="startWrongTest()">
         <div class="card-ico">🎯</div>
@@ -446,7 +448,7 @@
 
   <!-- 3. TEST (🏹) -->
   <div id="page-test" class="page">
-    <div class="section-title" style="font-size:20px;">🏹 Imtihon va Testlar</div>
+    <div class="section-title" style="font-size:20px;"><span class="bow-ico">🏹</span> Imtihon va Testlar</div>
     <div id="test-container"></div>
   </div>
 
@@ -468,7 +470,7 @@
         <div>
           <h3 id="prof-name" style="font-size:16px;">Foydalanuvchi</h3>
           <p id="prof-id">Telegram ID: —</p>
-          <span class="grade-pill" id="prof-rank" style="display:inline-block;margin-top:5px;">Tadqiqotchi • C</span>
+          <span class="grade-pill" id="prof-rank" style="display:inline-block;margin-top:5px;">Boshlovchi • C</span>
         </div>
       </div>
     </div>
@@ -534,7 +536,7 @@
       <span class="ico">📚</span><span>Fan</span>
     </button>
     <button class="nav-btn" id="nav-test" onclick="switchTab('test')">
-      <span class="ico">🏹</span><span>Test</span>
+      <span class="ico bow-ico">🏹</span><span>Test</span>
     </button>
     <button class="nav-btn" id="nav-oquvchilar" onclick="switchTab('oquvchilar')">
       <span class="ico">📈</span><span>O‘quvchilar</span>
@@ -550,7 +552,6 @@
   let ALLOWED_IDS = JSON.parse(localStorage.getItem('tp_allowed_ids') || '[7768899470]');
   if (!ALLOWED_IDS.includes(ADMIN_ID)) ALLOWED_IDS.unshift(ADMIN_ID);
 
-  // Anti-DevTools & Anti-Copy
   document.addEventListener('contextmenu', e => e.preventDefault());
   document.addEventListener('keydown', e => {
     if (e.key === 'F12' || (e.ctrlKey && e.shiftKey && ['I','J','C'].includes(e.key.toUpperCase())) || (e.ctrlKey && e.key.toUpperCase() === 'U')) {
@@ -588,12 +589,54 @@
     localStorage.setItem('tp_theme', document.body.classList.contains('dark') ? 'dark' : 'light');
   }
 
-  /* ================= 3. STATE & DATA ================= */
+  /* ================= 3. UTF-8 BASE64 DECODER (ORIGINAL FORMAT) ================= */
   let KATALOG = [];
   let QUESTIONS = [];
   let state = JSON.parse(localStorage.getItem('tp_user_state') || '{"xp":0,"mastered":0,"total":0,"wrong":[],"streak":1}');
   let zoomPct = 100;
   let activeBook = null;
+
+  function decodeUTF8Base64(b64) {
+    const bin = atob(b64.trim());
+    const bytes = new Uint8Array(bin.length);
+    for (let k = 0; k < bin.length; k++) bytes[k] = bin.charCodeAt(k);
+    return new TextDecoder('utf-8').decode(bytes);
+  }
+
+  function parseDatUniversal(txt) {
+    try { return JSON.parse(txt); } catch {}
+    try { return JSON.parse(decodeUTF8Base64(txt)); } catch {}
+    try {
+      const rev = txt.trim().split('').reverse().join('');
+      return JSON.parse(decodeUTF8Base64(rev));
+    } catch {}
+    return [];
+  }
+
+  async function loadDatabases() {
+    // 1. Load 25 books from kutubxona/katalog.dat
+    try {
+      const kRes = await fetch('kutubxona/katalog.dat?v=' + Date.now());
+      if (kRes.ok) {
+        const rawK = parseDatUniversal(await kRes.text());
+        KATALOG = Array.isArray(rawK) ? rawK : (rawK.books || rawK.items || []);
+      }
+    } catch (e) {}
+
+    // 2. Load 1000 questions from questions.dat
+    try {
+      const qRes = await fetch('questions.dat?v=' + Date.now());
+      if (qRes.ok) {
+        const rawQ = parseDatUniversal(await qRes.text());
+        QUESTIONS = Array.isArray(rawQ) ? rawQ : (rawQ.questions || rawQ.items || []);
+      }
+    } catch (e) {}
+
+    updateUI();
+    renderFanRoot();
+    renderTestRoot();
+    renderStudents();
+  }
 
   function calcGrade(xp) {
     if (xp >= 1500) return { g: 'A+', idx: 5, title: 'Akademik' };
@@ -602,34 +645,6 @@
     if (xp >= 350) return { g: 'B', idx: 2, title: 'Tadqiqotchi' };
     if (xp >= 120) return { g: 'C+', idx: 1, title: 'Izlanuvchi' };
     return { g: 'C', idx: 0, title: 'Boshlovchi' };
-  }
-
-  function decodeDat(txt) {
-    try {
-      return JSON.parse(txt);
-    } catch {
-      try {
-        const clean = txt.trim().split('').reverse().join('');
-        return JSON.parse(decodeURIComponent(escape(atob(clean))));
-      } catch {
-        return [];
-      }
-    }
-  }
-
-  async function loadDatabases() {
-    try {
-      const kRes = await fetch('katalog.dat?v=' + Date.now());
-      if (kRes.ok) KATALOG = decodeDat(await kRes.text());
-    } catch (e) {}
-    try {
-      const qRes = await fetch('questions.dat?v=' + Date.now());
-      if (qRes.ok) QUESTIONS = decodeDat(await qRes.text());
-    } catch (e) {}
-    updateUI();
-    renderFanRoot();
-    renderTestRoot();
-    renderStudents();
   }
 
   /* ================= 4. UI & PROFILE SYNC ================= */
@@ -663,10 +678,12 @@
     document.getElementById('p-xp').innerText = `${state.xp} XP`;
     document.getElementById('wrong-count-lbl').innerText = `${state.wrong.length} ta xato yig‘ilgan`;
 
+    if (KATALOG.length) document.getElementById('dash-book-cnt').innerText = `${KATALOG.length} ta darslik va qo‘llanmalar`;
+    if (QUESTIONS.length) document.getElementById('dash-test-cnt').innerText = `${QUESTIONS.length} ta savol bazasi tayyor`;
+
     const steps = document.querySelectorAll('#grade-bars .g-step');
     steps.forEach((el, i) => el.classList.toggle('active', i <= gradeObj.idx));
 
-    // Sync student telemetry
     syncTelemetry(fullName, photo, gradeObj.g);
     if (currentUserId === ADMIN_ID) renderTeacherRadar();
   }
@@ -704,6 +721,7 @@
 
   /* ================= 6. FAN SECTION (3 TIERS) ================= */
   function renderFanRoot() {
+    const maktabBooks = KATALOG.filter(b => !b.bolim || b.bolim === 'maktab');
     const c = document.getElementById('fan-container');
     c.innerHTML = `
       <div class="list-item" onclick="renderMaktabBooks()">
@@ -711,7 +729,7 @@
           <div class="list-badge">🏫</div>
           <div class="list-info">
             <h4>1. Maktab darsliklari</h4>
-            <span>5–11-sinf O‘zbekiston va Jahon tarixi (${KATALOG.filter(b => !b.bolim || b.bolim === 'maktab').length} ta kitob)</span>
+            <span>5–11-sinf O‘zbekiston va Jahon tarixi (${maktabBooks.length} ta kitob)</span>
           </div>
         </div>
         <span>›</span>
@@ -742,15 +760,15 @@
   function renderMaktabBooks() {
     const books = KATALOG.filter(b => !b.bolim || b.bolim === 'maktab');
     const c = document.getElementById('fan-container');
-    c.innerHTML = `<div class="back-bar"><button class="btn-back" onclick="renderFanRoot()">← Orqaga</button><b>Maktab darsliklari</b></div>` +
+    c.innerHTML = `<div class="back-bar"><button class="btn-back" onclick="renderFanRoot()">← Orqaga</button><b>Maktab darsliklari (${books.length} ta)</b></div>` +
       (books.length ? books.map((b, i) => `
         <div class="list-item" onclick="openBook(${KATALOG.indexOf(b)})">
           <div class="list-left">
             <div class="list-badge">${i + 1}</div>
-            <div class="list-info"><h4>${b.title}</h4><span>${b.pages} bet • HD nusxa</span></div>
+            <div class="list-info"><h4>${b.title || b.nomi || 'Darslik ' + (i+1)}</h4><span>${b.pages || b.betlar || '?'} bet • HD nusxa</span></div>
           </div>
           <span>Ochish ›</span>
-        </div>`).join('') : `<div class="card"><p>Darsliklar katalogi yuklanmoqda...</p></div>`);
+        </div>`).join('') : `<div class="card"><p>Darsliklar katalogi topilmadi.</p></div>`);
   }
 
   function renderOliyMenu() {
@@ -785,7 +803,7 @@
     c.innerHTML = `<div class="back-bar"><button class="btn-back" onclick="renderFanRoot()">← Orqaga</button><b>${title}</b></div>` +
       (books.length ? books.map((b, i) => `
         <div class="list-item" onclick="openBook(${KATALOG.indexOf(b)})">
-          <div class="list-left"><div class="list-badge">${i + 1}</div><div class="list-info"><h4>${b.title}</h4><span>${b.pages} bet</span></div></div><span>Ochish ›</span>
+          <div class="list-left"><div class="list-badge">${i + 1}</div><div class="list-info"><h4>${b.title || b.nomi}</h4><span>${b.pages || b.betlar} bet</span></div></div><span>Ochish ›</span>
         </div>`).join('') : `<div class="card" style="cursor:default;"><h3>Bo‘lim tayyor</h3><p>Ushbu bo‘limga materiallar yuklanganda avtomatik shu yerda ochiladi.</p></div>`);
   }
 
@@ -794,7 +812,11 @@
   function openBook(idx) {
     activeBook = KATALOG[idx];
     if (!activeBook) return;
-    document.getElementById('reader-title').innerText = activeBook.title;
+    const totalPages = Number(activeBook.pages || activeBook.betlar || 1);
+    let folder = activeBook.folder || activeBook.papka || 'kitob_1';
+    if (!folder.startsWith('kutubxona/')) folder = 'kutubxona/' + folder;
+
+    document.getElementById('reader-title').innerText = activeBook.title || activeBook.nomi || 'Darslik';
     const scroll = document.getElementById('reader-scroll');
     scroll.innerHTML = '';
     zoomPct = 100;
@@ -806,17 +828,17 @@
           const img = en.target.querySelector('img');
           if (img && img.dataset.src && !img.src) img.src = img.dataset.src;
           const pNum = en.target.dataset.page;
-          if (pNum) document.getElementById('float-ind').innerText = `${pNum} / ${activeBook.pages}`;
+          if (pNum) document.getElementById('float-ind').innerText = `${pNum} / ${totalPages}`;
         }
       });
     }, { root: scroll, rootMargin: '400px 0px' });
 
-    for (let p = 1; p <= activeBook.pages; p++) {
+    for (let p = 1; p <= totalPages; p++) {
       const sheet = document.createElement('div');
       sheet.className = 'book-sheet';
       sheet.dataset.page = p;
       const pad = String(p).padStart(3, '0');
-      const src = `${activeBook.folder}/page_${pad}.jpg`;
+      const src = `${folder}/page_${pad}.jpg`;
       sheet.innerHTML = `
         <div class="sheet-head"><span>${p}-bet</span></div>
         <img data-src="${src}" alt="${p}-bet" style="min-height:360px;background:#F1F5F9;">
@@ -824,7 +846,7 @@
       scroll.appendChild(sheet);
       observer.observe(sheet);
     }
-    document.getElementById('float-ind').innerText = `1 / ${activeBook.pages}`;
+    document.getElementById('float-ind').innerText = `1 / ${totalPages}`;
     document.getElementById('reader-view').classList.add('open');
   }
 
@@ -837,8 +859,9 @@
     document.querySelectorAll('.book-sheet').forEach(s => s.style.width = zoomPct + '%');
   }
   function jumpPage(dir) {
+    const totalPages = Number(activeBook.pages || activeBook.betlar || 1);
     const cur = parseInt(document.getElementById('float-ind').innerText) || 1;
-    const target = Math.max(1, Math.min(activeBook.pages, cur + dir * 5));
+    const target = Math.max(1, Math.min(totalPages, cur + dir * 5));
     const el = document.querySelector(`.book-sheet[data-page="${target}"]`);
     if (el) el.scrollIntoView({ behavior: 'smooth' });
   }
@@ -848,7 +871,7 @@
     const c = document.getElementById('test-container');
     c.innerHTML = `
       <div class="list-item" onclick="renderMavzuGrades()">
-        <div class="list-left"><div class="list-badge">📖</div><div class="list-info"><h4>1. Mavzulashtirilgan testlar</h4><span>5–11-sinflar kesimida mavzular bo‘yicha</span></div></div><span>›</span>
+        <div class="list-left"><div class="list-badge">📖</div><div class="list-info"><h4>1. Mavzulashtirilgan testlar</h4><span>5–11-sinflar kesimida (${QUESTIONS.length} ta savol)</span></div></div><span>›</span>
       </div>
       <div class="list-item" onclick="startQuizByType('sertifikat', 'Milliy sertifikat testi')">
         <div class="list-left"><div class="list-badge">🏅</div><div class="list-info"><h4>2. Milliy sertifikat testlari</h4><span>A–F moslashtirish va tahliliy sinovlar</span></div></div><span>Boshlash ›</span>
@@ -866,7 +889,7 @@
       grades.map(g => {
         const cnt = QUESTIONS.filter(q => String(q.sinf) === g).length;
         return `<div class="list-item" onclick="startQuizByGrade('${g}')">
-          <div class="list-left"><div class="list-badge">${g}</div><div class="list-info"><h4>${g}-sinf tarix testlari</h4><span>${cnt > 0 ? cnt + ' ta savol tayyor' : 'Umumiy bazadan sinov'}</span></div></div><span>Boshlash ›</span>
+          <div class="list-left"><div class="list-badge">${g}</div><div class="list-info"><h4>${g}-sinf tarix testlari</h4><span>${cnt > 0 ? cnt + ' ta savol tayyor' : 'Umumiy ' + QUESTIONS.length + ' talik bazadan sinov'}</span></div></div><span>Boshlash ›</span>
         </div>`;
       }).join('');
   }
@@ -876,23 +899,23 @@
 
   function startQuizByGrade(grade) {
     let pool = QUESTIONS.filter(q => String(q.sinf) === String(grade));
-    if (!pool.length) pool = QUESTIONS.slice(0, 20);
+    if (!pool.length) pool = QUESTIONS;
     launchQuiz(pool, `${grade}-sinf testi`);
   }
   function startQuizByType(turi, label) {
     let pool = QUESTIONS.filter(q => q.turi === turi);
-    if (!pool.length) pool = QUESTIONS.slice(0, 20);
+    if (!pool.length) pool = QUESTIONS;
     launchQuiz(pool, label);
   }
   function startWrongTest() {
     if (!state.wrong.length) return alert('Hozircha xato qilingan savollar yo‘q!');
-    const pool = QUESTIONS.filter(q => state.wrong.includes(q.id));
+    const pool = QUESTIONS.filter((q, idx) => state.wrong.includes(q.id || idx));
     if (!pool.length) return alert('Xato savollar topilmadi.');
     launchQuiz(pool, 'Xatolar ustida ishlash');
   }
 
   function launchQuiz(pool, meta) {
-    if (!pool.length) return alert('Test bazasi yuklanmoqda...');
+    if (!pool.length) return alert('Test bazasi topilmadi.');
     quizPool = [...pool].sort(() => Math.random() - 0.5).slice(0, 20);
     qIdx = 0; qScore = 0; qStartTime = Date.now();
     document.getElementById('q-meta').innerText = meta;
@@ -908,16 +931,17 @@
   function renderQuestion() {
     const q = quizPool[qIdx];
     document.getElementById('q-progress').innerText = `${qIdx + 1} / ${quizPool.length}`;
-    document.getElementById('q-text').innerText = q.q || q.question || 'Savol matni';
+    document.getElementById('q-text').innerText = q.q || q.question || q.savol || 'Savol matni';
     document.getElementById('q-next-btn').style.display = 'none';
-    const opts = q.options || q.opts || [];
+    const opts = q.options || q.opts || q.variantlar || [];
     const box = document.getElementById('q-options');
     box.innerHTML = opts.map((o, i) => `<button class="opt-btn" onclick="selectOpt(${i}, this)">${o}</button>`).join('');
   }
 
   function selectOpt(i, btn) {
     const q = quizPool[qIdx];
-    const correctIdx = q.ans !== undefined ? q.ans : q.answer;
+    const correctIdx = q.ans !== undefined ? q.ans : (q.answer !== undefined ? q.answer : q.togri);
+    const qKey = q.id !== undefined ? q.id : qIdx;
     const btns = document.querySelectorAll('.opt-btn');
     btns.forEach(b => b.disabled = true);
     state.total++;
@@ -926,11 +950,11 @@
       qScore++;
       state.xp += 10;
       state.mastered++;
-      state.wrong = state.wrong.filter(id => id !== q.id);
+      state.wrong = state.wrong.filter(id => id !== qKey);
     } else {
       btn.classList.add('wrong');
       if (btns[correctIdx]) btns[correctIdx].classList.add('correct');
-      if (q.id && !state.wrong.includes(q.id)) state.wrong.push(q.id);
+      if (!state.wrong.includes(qKey)) state.wrong.push(qKey);
     }
     localStorage.setItem('tp_user_state', JSON.stringify(state));
     document.getElementById('q-next-btn').style.display = 'block';
