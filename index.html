@@ -122,34 +122,21 @@
       position: relative;
       overflow: hidden;
     }
-    .hero-top-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
     .hero-label { font-size: 13px; color: #A7F3D0; font-weight: 600; }
-    .hero-badge {
-      background: rgba(255,255,255,0.14);
-      padding: 4px 10px;
-      border-radius: 999px;
-      font-size: 11px;
-      font-weight: 600;
-      color: #ECFDF5;
-    }
     .hero-big { display: flex; align-items: baseline; gap: 8px; margin-top: 6px; }
     .hero-big strong { font-size: 36px; font-weight: 800; letter-spacing: -0.5px; }
     .hero-big span { font-size: 15px; color: #D1FAE5; font-weight: 500; }
     .hero-sub { font-size: 12px; color: #A7F3D0; margin-top: 2px; }
 
-    /* WAVY ROAD SVG WRAPPER */
+    /* REALISTIC DASHED CENTER-LINE ROAD */
     .wavy-road-wrap {
       position: relative;
-      margin: 14px 0 4px;
+      margin: 16px 0 4px;
       width: 100%;
     }
     .wavy-road-svg {
       width: 100%;
-      height: 86px;
+      height: 82px;
       display: block;
       overflow: visible;
     }
@@ -287,13 +274,14 @@
       padding: 10px 12px; display: flex; align-items: center; justify-content: space-between; gap: 8px;
     }
     .reader-scroll {
-      flex: 1; overflow-y: auto; padding: 12px 10px 80px;
+      flex: 1; overflow: auto; padding: 12px 10px 80px;
     }
     .book-sheet {
       background: #FFFFFF;
       color: #0F172A;
       border-radius: 10px;
       margin: 0 auto 14px;
+      width: 100%;
       max-width: 680px;
       overflow: hidden;
       box-shadow: 0 4px 14px rgba(0,0,0,0.12);
@@ -320,8 +308,8 @@
       display: block;
     }
 
-    /* SLEEK EDGE PAGE CONTROLLER (LIKE REFERENCE IMAGE) */
-    .edge-nav-wrap {
+    /* 1:1 ANDROID/CHROME PDF SCROLL SCRUBBER (EXACT REFERENCE MATCH) */
+    .pdf-scrubber-wrap {
       position: fixed;
       right: 0;
       top: 48%;
@@ -329,49 +317,35 @@
       z-index: 5100;
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 10px;
       touch-action: none;
+      cursor: ns-resize;
     }
-    .edge-page-pill {
-      background: rgba(241, 245, 249, 0.96);
+    .pdf-page-badge {
+      background: #E2E8F0;
       color: #1E293B;
-      border: 1px solid rgba(203, 213, 225, 0.9);
-      padding: 6px 13px;
+      padding: 6px 14px;
       border-radius: 999px;
-      font-size: 12px;
+      font-size: 12.5px;
       font-weight: 700;
-      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.14);
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.14);
       white-space: nowrap;
-      backdrop-filter: blur(6px);
+      pointer-events: none;
     }
-    .edge-tab-arrows {
-      background: rgba(248, 250, 252, 0.98);
-      border: 1px solid rgba(203, 213, 225, 0.9);
-      border-right: none;
-      border-radius: 24px 0 0 24px;
+    .pdf-half-circle-tab {
       width: 34px;
-      padding: 6px 0;
+      height: 52px;
+      background: #FFFFFF;
+      border: 1px solid #CBD5E1;
+      border-right: none;
+      border-radius: 26px 0 0 26px;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      box-shadow: -3px 4px 14px rgba(15, 23, 42, 0.14);
-    }
-    .edge-arrow-btn {
-      background: none;
-      border: none;
+      gap: 2px;
+      box-shadow: -2px 2px 10px rgba(15, 23, 42, 0.16);
       color: #334155;
-      width: 32px;
-      height: 24px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-      padding: 0;
-    }
-    .edge-arrow-btn:active {
-      color: var(--emerald-mid);
-      transform: scale(0.92);
     }
 
     /* EXAM PREP CARD */
@@ -509,12 +483,9 @@
       </div>
     </div>
 
-    <!-- CLEAN DEEP EMERALD HERO CARD WITH WAVY SVG ROAD -->
+    <!-- CLEAN DEEP EMERALD HERO CARD WITH REALISTIC DASHED-LINE ROAD -->
     <div class="hero-card">
-      <div class="hero-top-row">
-        <div class="hero-label">Tarix yo‘lingiz</div>
-        <div class="hero-badge">O‘z sur’atingizda</div>
-      </div>
+      <div class="hero-label">Tarix yo‘lingiz</div>
       <div class="hero-big">
         <strong id="st-mastered">0</strong>
         <span>savol o‘zlashtirildi</span>
@@ -522,27 +493,30 @@
       <div class="hero-sub" id="st-percent">Bazadagi savollardan 0%</div>
 
       <div class="wavy-road-wrap">
-        <svg class="wavy-road-svg" viewBox="0 0 320 82" preserveAspectRatio="none">
-          <!-- Dotted future wavy path -->
-          <path id="road-path-bg" d="M 16 54 Q 54 74, 92 52 T 168 50 T 244 48 T 304 54"
-                fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="5"
-                stroke-linecap="round" stroke-dasharray="2 9" />
-          <!-- Solid green completed segment -->
-          <path id="road-path-done" d="M 16 54 Q 54 74, 92 52"
-                fill="none" stroke="#34D399" stroke-width="6" stroke-linecap="round" />
+        <svg class="wavy-road-svg" viewBox="0 0 320 78" preserveAspectRatio="none">
+          <!-- Wide asphalt road body -->
+          <path d="M 16 52 C 52 66, 68 42, 92 44 C 122 46, 140 58, 168 50 C 196 42, 216 36, 244 46 C 268 54, 286 52, 304 48"
+                fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="11" stroke-linecap="round" />
+          <!-- Thin white dashed center lane markings -->
+          <path d="M 16 52 C 52 66, 68 42, 92 44 C 122 46, 140 58, 168 50 C 196 42, 216 36, 244 46 C 268 54, 286 52, 304 48"
+                fill="none" stroke="rgba(255,255,255,0.65)" stroke-width="2"
+                stroke-linecap="round" stroke-dasharray="5 7" />
+          <!-- Solid green completed road segment -->
+          <path id="road-path-done" d=""
+                fill="none" stroke="#34D399" stroke-width="11" stroke-linecap="round" />
           <!-- 5 Milestone Nodes -->
           <g id="road-svg-nodes"></g>
         </svg>
         <!-- Avatar Pin on current node -->
-        <div class="road-pin" id="road-avatar-pin" style="left: 28.7%; top: 56%;">
+        <div class="road-pin" id="road-avatar-pin" style="left: 5%; top: 58%;">
           <div class="road-pin-circle" id="pin-avatar-inner">TP</div>
           <div class="road-pin-tip"></div>
         </div>
       </div>
 
       <div class="road-labels" id="road-labels">
-        <span>1-bosqich</span>
-        <span class="active-lbl">2-bosqich</span>
+        <span class="active-lbl">1-bosqich</span>
+        <span>2-bosqich</span>
         <span>3-bosqich</span>
         <span>4-bosqich</span>
         <span>5-bosqich</span>
@@ -653,20 +627,17 @@
       <button class="btn-back" onclick="closeReader()">← Kitoblar</button>
       <div style="font-size:13px;font-weight:700;text-align:center;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;" id="reader-title">Darslik</div>
       <div style="display:flex;gap:5px;">
-        <button class="btn-back" onclick="zoomBook(-10)">−</button>
-        <button class="btn-back" onclick="zoomBook(10)">+</button>
+        <button class="btn-back" onclick="zoomBook(-15)">−</button>
+        <button class="btn-back" onclick="zoomBook(15)">+</button>
       </div>
     </div>
     <div class="reader-scroll" id="reader-scroll"></div>
-    <div class="edge-nav-wrap" id="edge-nav-wrap">
-      <div class="edge-page-pill" id="scrub-pill">1 / 1</div>
-      <div class="edge-tab-arrows">
-        <button class="edge-arrow-btn" onclick="stepBookPage(-1)" title="Oldingi bet">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
-        </button>
-        <button class="edge-arrow-btn" onclick="stepBookPage(1)" title="Keyingi bet">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
-        </button>
+    <!-- 1:1 Android/Chrome PDF Half-Circle Scrubber -->
+    <div class="pdf-scrubber-wrap" id="pdf-scrubber-wrap">
+      <div class="pdf-page-badge" id="scrub-pill">1 / 1</div>
+      <div class="pdf-half-circle-tab" id="pdf-scrubber-tab">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
       </div>
     </div>
   </div>
@@ -758,6 +729,7 @@
   let activeBookFolder = '';
   let activeBookTotal = 1;
   let currentReaderPage = 1;
+  let isScrubbing = false;
 
   function decodeUTF8Base64(b64) {
     const bin = atob(b64.trim());
@@ -827,16 +799,16 @@
     return { g: 'C', idx: 0, title: 'Boshlovchi' };
   }
 
-  /* ================= 4. WAVY ROAD & UI SYNC ================= */
+  /* ================= 4. REALISTIC ROAD & UI SYNC ================= */
   function updateWavyRoad(avHTML) {
     const coords = [
-      { x: 16, y: 54 },
-      { x: 92, y: 52 },
+      { x: 16, y: 52 },
+      { x: 92, y: 44 },
       { x: 168, y: 50 },
-      { x: 244, y: 48 },
-      { x: 304, y: 54 }
+      { x: 244, y: 46 },
+      { x: 304, y: 48 }
     ];
-    let stageIdx = 1;
+    let stageIdx = 0;
     if (state.mastered >= 800) stageIdx = 4;
     else if (state.mastered >= 500) stageIdx = 3;
     else if (state.mastered >= 200) stageIdx = 2;
@@ -845,10 +817,10 @@
 
     const segPaths = [
       '',
-      'M 16 54 Q 54 74, 92 52',
-      'M 16 54 Q 54 74, 92 52 T 168 50',
-      'M 16 54 Q 54 74, 92 52 T 168 50 T 244 48',
-      'M 16 54 Q 54 74, 92 52 T 168 50 T 244 48 T 304 54'
+      'M 16 52 C 52 66, 68 42, 92 44',
+      'M 16 52 C 52 66, 68 42, 92 44 C 122 46, 140 58, 168 50',
+      'M 16 52 C 52 66, 68 42, 92 44 C 122 46, 140 58, 168 50 C 196 42, 216 36, 244 46',
+      'M 16 52 C 52 66, 68 42, 92 44 C 122 46, 140 58, 168 50 C 196 42, 216 36, 244 46 C 268 54, 286 52, 304 48'
     ];
     document.getElementById('road-path-done').setAttribute('d', segPaths[stageIdx] || '');
 
@@ -860,14 +832,14 @@
       } else if (i === stageIdx) {
         return `<circle cx="${pt.x}" cy="${pt.y}" r="7" fill="#FFFFFF" stroke="#34D399" stroke-width="3" />`;
       } else {
-        return `<circle cx="${pt.x}" cy="${pt.y}" r="6.5" fill="#064E3B" stroke="rgba(255,255,255,0.45)" stroke-width="2.5" />`;
+        return `<circle cx="${pt.x}" cy="${pt.y}" r="6.5" fill="#064E3B" stroke="rgba(255,255,255,0.5)" stroke-width="2.5" />`;
       }
     }).join('');
 
     const curr = coords[stageIdx];
     const pin = document.getElementById('road-avatar-pin');
     pin.style.left = ((curr.x / 320) * 100).toFixed(1) + '%';
-    pin.style.top = ((curr.y / 82) * 100 - 6).toFixed(1) + '%';
+    pin.style.top = ((curr.y / 78) * 100 - 8).toFixed(1) + '%';
     document.getElementById('pin-avatar-inner').innerHTML = avHTML;
 
     const lbls = document.querySelectorAll('#road-labels span');
@@ -1021,7 +993,6 @@
 
   function renderGradeBooks(grade) {
     const maktabBooks = LIB_CATALOG.filter(b => (!b.bolim || b.bolim === 'maktab') && extractGradeNum(b) === String(grade));
-    // Strict order: older year first -> Jahon before O'zbekiston -> newer year -> Jahon before O'zbekiston
     maktabBooks.sort((a, b) => {
       const yA = extractYearNum(a);
       const yB = extractYearNum(b);
@@ -1079,7 +1050,7 @@
         </div>`).join('') : `<div class="card" style="cursor:default;"><h3>Tez orada</h3><p>Ushbu bo‘limga materiallar tez orada yuklanadi.</p></div>`);
   }
 
-  /* ================= 7. FAST CDN BOOK READER & SLEEK EDGE CONTROLLER ================= */
+  /* ================= 7. FAST CDN BOOK READER + JUMP-FREE ZOOM + 1:1 SCRUBBER ================= */
   let observer = null;
   function getPageUrl(folder, p) {
     return `${CDN_BASE}${folder}/${p}.jpg`;
@@ -1128,13 +1099,12 @@
 
     if (observer) observer.disconnect();
     observer = new IntersectionObserver(entries => {
+      if (isScrubbing) return;
       entries.forEach(en => {
         if (en.isIntersecting) {
           loadSheetImage(en.target);
           const pNum = Number(en.target.dataset.page);
           if (pNum) {
-            updateScrubberPos(pNum);
-            // Preload next 2 pages smoothly
             loadSheetImage(document.querySelector(`.book-sheet[data-page="${pNum + 1}"]`));
             loadSheetImage(document.querySelector(`.book-sheet[data-page="${pNum + 2}"]`));
           }
@@ -1147,7 +1117,6 @@
       sheet.className = 'book-sheet';
       sheet.dataset.page = p;
       const src = getPageUrl(activeBookFolder, p);
-      // Immediately load first 5 pages so there is zero waiting on open
       const initialSrcAttr = p <= 5 ? `src="${src}"` : `data-src="${src}"`;
       sheet.innerHTML = `
         <div class="sheet-head"><span>${p}-bet</span></div>
@@ -1157,53 +1126,90 @@
       scroll.appendChild(sheet);
       observer.observe(sheet);
     }
+    scroll.scrollTop = 0;
     updateScrubberPos(1);
     document.getElementById('reader-view').classList.add('open');
   }
 
+  // Accurate scroll-position tracker so page badge always matches exact visible page
+  const readerScrollEl = document.getElementById('reader-scroll');
+  readerScrollEl.addEventListener('scroll', () => {
+    if (isScrubbing) return;
+    const centerY = readerScrollEl.scrollTop + readerScrollEl.clientHeight * 0.35;
+    const sheets = readerScrollEl.querySelectorAll('.book-sheet');
+    for (let i = 0; i < sheets.length; i++) {
+      const s = sheets[i];
+      if (s.offsetTop <= centerY && (s.offsetTop + s.offsetHeight) >= centerY) {
+        const p = Number(s.dataset.page) || 1;
+        if (p !== currentReaderPage) updateScrubberPos(p);
+        break;
+      }
+    }
+  });
+
   function updateScrubberPos(page) {
     currentReaderPage = page;
-    const wrap = document.getElementById('edge-nav-wrap');
+    const wrap = document.getElementById('pdf-scrubber-wrap');
     const pill = document.getElementById('scrub-pill');
     pill.textContent = `${page} / ${activeBookTotal}`;
     const ratio = activeBookTotal > 1 ? (page - 1) / (activeBookTotal - 1) : 0;
-    const topPct = 16 + ratio * 66;
+    const topPct = 15 + ratio * 68;
     wrap.style.top = `${topPct}%`;
   }
 
-  function stepBookPage(delta) {
-    const target = Math.max(1, Math.min(activeBookTotal, currentReaderPage + delta));
-    const el = document.querySelector(`.book-sheet[data-page="${target}"]`);
-    if (el) {
-      loadSheetImage(el);
-      el.scrollIntoView({ behavior: 'smooth' });
-      updateScrubberPos(target);
-    }
-  }
+  // 1:1 Smooth Touch Scrubbing on the Half-Circle Tab
+  const scrubberWrap = document.getElementById('pdf-scrubber-wrap');
+  scrubberWrap.addEventListener('touchstart', e => {
+    isScrubbing = true;
+  }, { passive: true });
 
-  // Touch drag on edge controller for rapid jumping
-  const edgeWrap = document.getElementById('edge-nav-wrap');
-  edgeWrap.addEventListener('touchmove', e => {
+  scrubberWrap.addEventListener('touchmove', e => {
     e.preventDefault();
     const touch = e.touches[0];
     const vh = window.innerHeight;
-    const ratio = Math.max(0, Math.min(1, (touch.clientY - vh * 0.16) / (vh * 0.66)));
+    const ratio = Math.max(0, Math.min(1, (touch.clientY - vh * 0.15) / (vh * 0.68)));
     const targetPage = Math.max(1, Math.min(activeBookTotal, Math.round(1 + ratio * (activeBookTotal - 1))));
     updateScrubberPos(targetPage);
     const el = document.querySelector(`.book-sheet[data-page="${targetPage}"]`);
     if (el) {
       loadSheetImage(el);
-      el.scrollIntoView({ behavior: 'auto' });
+      loadSheetImage(document.querySelector(`.book-sheet[data-page="${targetPage + 1}"]`));
+      readerScrollEl.scrollTop = el.offsetTop - 10;
     }
   }, { passive: false });
+
+  scrubberWrap.addEventListener('touchend', () => {
+    setTimeout(() => { isScrubbing = false; }, 120);
+  });
 
   function closeReader() {
     document.getElementById('reader-view').classList.remove('open');
     if (observer) observer.disconnect();
   }
+
+  // Jump-free Zoom: anchors exact reading spot before & after resizing
   function zoomBook(delta) {
-    zoomPct = Math.max(70, Math.min(180, zoomPct + delta));
-    document.querySelectorAll('.book-sheet').forEach(s => s.style.width = zoomPct + '%');
+    const newZoom = Math.max(70, Math.min(220, zoomPct + delta));
+    if (newZoom === zoomPct) return;
+
+    const anchorSheet = document.querySelector(`.book-sheet[data-page="${currentReaderPage}"]`);
+    const offsetInsideSheet = anchorSheet ? Math.max(0, readerScrollEl.scrollTop - anchorSheet.offsetTop) : 0;
+    const ratioInsideSheet = (anchorSheet && anchorSheet.offsetHeight > 0) ? (offsetInsideSheet / anchorSheet.offsetHeight) : 0;
+
+    zoomPct = newZoom;
+    document.querySelectorAll('.book-sheet').forEach(s => {
+      if (zoomPct === 100) {
+        s.style.width = '100%';
+        s.style.maxWidth = '680px';
+      } else {
+        s.style.maxWidth = 'none';
+        s.style.width = zoomPct + '%';
+      }
+    });
+
+    if (anchorSheet) {
+      readerScrollEl.scrollTop = anchorSheet.offsetTop + (anchorSheet.offsetHeight * ratioInsideSheet);
+    }
   }
 
   /* ================= 8. IMTIHON SECTION (STRICT ISOLATION + PREP SCREEN) ================= */
@@ -1241,7 +1247,6 @@
     const c = document.getElementById('test-container');
     const backFn = ['5','6','7','8','9','10','11'].includes(String(key)) ? 'renderMavzuGrades()' : 'renderTestRoot()';
 
-    // Strict isolation: ONLY 6-sinf gets the current 1000-question dataset
     if (String(key) === '6' && ALL_QUESTIONS.length > 0) {
       pendingExamPool = ALL_QUESTIONS;
       pendingExamTitle = title;
