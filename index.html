@@ -215,7 +215,7 @@
       display: flex; align-items: center; justify-content: center; flex-shrink: 0;
     }
     body.dark .list-badge { color: #34D399; }
-    .list-info h4 { font-size: 14px; font-weight: 700; }
+    .list-info h4 { font-size: 14px; font-weight: 700; line-height: 1.3; }
     .list-info span { font-size: 12px; color: var(--muted); display: block; margin-top: 2px; }
 
     /* BACK BUTTON */
@@ -267,18 +267,45 @@
     .book-sheet img {
       width: 100%; display: block; pointer-events: none;
     }
-    .float-nav {
-      position: fixed; right: 12px; top: 50%; transform: translateY(-50%);
-      background: rgba(6, 78, 59, 0.92); color: #fff;
-      border-radius: 14px; padding: 8px 6px;
-      display: flex; flex-direction: column; align-items: center; gap: 6px;
-      z-index: 5100; box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+    .page-loader-txt {
+      padding: 40px 16px;
+      text-align: center;
+      font-size: 13px;
+      color: #64748B;
+      display: block;
     }
-    .float-nav button {
-      background: rgba(255,255,255,0.18); border: none; color: #fff;
-      width: 30px; height: 30px; border-radius: 8px; font-size: 15px; cursor: pointer;
+
+    /* SLEEK FLOATING SCROLL SCRUBBER (RIGHT EDGE) */
+    .fast-scrubber {
+      position: fixed;
+      right: 4px;
+      top: 18%;
+      z-index: 5100;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      touch-action: none;
+      cursor: ns-resize;
     }
-    .float-nav span { font-size: 11px; font-weight: 700; }
+    .scrub-pill {
+      background: rgba(15, 23, 42, 0.85);
+      color: #FFFFFF;
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 3px 10px rgba(0,0,0,0.22);
+      white-space: nowrap;
+    }
+    .scrub-handle {
+      width: 6px;
+      height: 42px;
+      border-radius: 999px;
+      background: var(--emerald-mid);
+      border: 1.5px solid #FFFFFF;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.28);
+    }
 
     /* QUIZ MODAL */
     #quiz-view {
@@ -291,11 +318,21 @@
       background: var(--surface); border: 1px solid var(--border);
       border-radius: 18px; padding: 18px; margin: 14px 0; box-shadow: var(--shadow);
     }
+    .q-extra {
+      background: var(--surface-soft);
+      border-radius: 12px;
+      padding: 11px 13px;
+      font-size: 13px;
+      line-height: 1.45;
+      margin-bottom: 12px;
+      white-space: pre-line;
+    }
     .opt-btn {
       width: 100%; text-align: left; background: var(--surface);
       border: 1.5px solid var(--border); color: var(--text);
       padding: 13px 15px; border-radius: 13px; margin-bottom: 9px;
       font-size: 14px; font-weight: 600; cursor: pointer;
+      line-height: 1.35;
     }
     .opt-btn.correct { background: #DCFCE7; border-color: #16A34A; color: #14532D; }
     .opt-btn.wrong { background: #FEE2E2; border-color: #DC2626; color: #7F1D1D; }
@@ -335,7 +372,6 @@
     .nav-btn .ico { font-size: 20px; line-height: 1.1; }
     .nav-btn.active { color: var(--emerald-mid); }
     body.dark .nav-btn.active { color: #34D399; }
-    /* Brighter bow emoji in dark mode */
     body.dark .bow-ico { filter: brightness(1.85) contrast(1.2); }
 
     .btn-primary {
@@ -505,10 +541,9 @@
       </div>
     </div>
     <div class="reader-scroll" id="reader-scroll"></div>
-    <div class="float-nav">
-      <button onclick="jumpPage(-1)">▲</button>
-      <span id="float-ind">1 / 1</span>
-      <button onclick="jumpPage(1)">▼</button>
+    <div class="fast-scrubber" id="fast-scrubber">
+      <div class="scrub-pill" id="scrub-pill">1 / 1</div>
+      <div class="scrub-handle"></div>
     </div>
   </div>
 
@@ -521,6 +556,7 @@
     </div>
     <div class="q-box">
       <div style="font-size:11px;color:var(--muted);margin-bottom:6px;" id="q-meta">Tarix testi</div>
+      <div id="q-extra-box"></div>
       <div style="font-size:15px;font-weight:700;line-height:1.45;" id="q-text">Savol...</div>
     </div>
     <div id="q-options"></div>
@@ -589,12 +625,13 @@
     localStorage.setItem('tp_theme', document.body.classList.contains('dark') ? 'dark' : 'light');
   }
 
-  /* ================= 3. UTF-8 BASE64 DECODER (ORIGINAL FORMAT) ================= */
-  let KATALOG = [];
-  let QUESTIONS = [];
+  /* ================= 3. UTF-8 BASE64 DECODER & FIELD NORMALIZER ================= */
+  let LIB_CATALOG = [];
+  let ALL_QUESTIONS = [];
   let state = JSON.parse(localStorage.getItem('tp_user_state') || '{"xp":0,"mastered":0,"total":0,"wrong":[],"streak":1}');
   let zoomPct = 100;
-  let activeBook = null;
+  let activeBookFolder = '';
+  let activeBookTotal = 1;
 
   function decodeUTF8Base64(b64) {
     const bin = atob(b64.trim());
@@ -614,21 +651,38 @@
   }
 
   async function loadDatabases() {
-    // 1. Load 25 books from kutubxona/katalog.dat
     try {
       const kRes = await fetch('kutubxona/katalog.dat?v=' + Date.now());
       if (kRes.ok) {
         const rawK = parseDatUniversal(await kRes.text());
-        KATALOG = Array.isArray(rawK) ? rawK : (rawK.books || rawK.items || []);
+        const arr = Array.isArray(rawK) ? rawK : (rawK.books || rawK.items || []);
+        LIB_CATALOG = arr.map((b, i) => ({
+          sarlavha: b.sarlavha || b.title || b.nomi || `Darslik ${i + 1}`,
+          sinf: b.sinf || 'Maktab darsligi',
+          jami_sahifa: Number(b.jami_sahifa || b.pages || b.betlar || 1),
+          papka: b.papka || b.folder || `kutubxona/kitob_${i + 1}`,
+          bolim: b.bolim || 'maktab'
+        }));
       }
     } catch (e) {}
 
-    // 2. Load 1000 questions from questions.dat
     try {
       const qRes = await fetch('questions.dat?v=' + Date.now());
       if (qRes.ok) {
         const rawQ = parseDatUniversal(await qRes.text());
-        QUESTIONS = Array.isArray(rawQ) ? rawQ : (rawQ.questions || rawQ.items || []);
+        const arr = Array.isArray(rawQ) ? rawQ : (rawQ.questions || rawQ.items || []);
+        ALL_QUESTIONS = arr.map((item, idx) => ({
+          id: item.id !== undefined ? item.id : idx,
+          sinf: item.sinf || '',
+          mavzu: item.mavzu || `${Math.floor(idx / 50) + 1}-mavzu`,
+          turi: item.turi || 'test',
+          q: item.q || item.question || item.savol || '',
+          matn: item.matn || '',
+          qismlar: item.qismlar || [],
+          o: item.o || item.options || item.variantlar || [],
+          a: item.a !== undefined ? item.a : (item.ans !== undefined ? item.ans : item.togri),
+          izoh: item.izoh || ''
+        }));
       }
     } catch (e) {}
 
@@ -662,7 +716,7 @@
     document.getElementById('top-avatar').innerHTML = avHTML;
     document.getElementById('prof-avatar').innerHTML = avHTML;
 
-    const totalQ = QUESTIONS.length || 1000;
+    const totalQ = ALL_QUESTIONS.length || 1000;
     const pct = Math.min(100, Math.round((state.mastered / totalQ) * 100));
     const acc = state.total > 0 ? Math.round(((state.total - state.wrong.length) / state.total) * 100) : 0;
     const gradeObj = calcGrade(state.xp);
@@ -678,8 +732,8 @@
     document.getElementById('p-xp').innerText = `${state.xp} XP`;
     document.getElementById('wrong-count-lbl').innerText = `${state.wrong.length} ta xato yig‘ilgan`;
 
-    if (KATALOG.length) document.getElementById('dash-book-cnt').innerText = `${KATALOG.length} ta darslik va qo‘llanmalar`;
-    if (QUESTIONS.length) document.getElementById('dash-test-cnt').innerText = `${QUESTIONS.length} ta savol bazasi tayyor`;
+    if (LIB_CATALOG.length) document.getElementById('dash-book-cnt').innerText = `${LIB_CATALOG.length} ta darslik va qo‘llanmalar`;
+    if (ALL_QUESTIONS.length) document.getElementById('dash-test-cnt').innerText = `${ALL_QUESTIONS.length} ta savol bazasi tayyor`;
 
     const steps = document.querySelectorAll('#grade-bars .g-step');
     steps.forEach((el, i) => el.classList.toggle('active', i <= gradeObj.idx));
@@ -721,7 +775,7 @@
 
   /* ================= 6. FAN SECTION (3 TIERS) ================= */
   function renderFanRoot() {
-    const maktabBooks = KATALOG.filter(b => !b.bolim || b.bolim === 'maktab');
+    const maktabBooks = LIB_CATALOG.filter(b => !b.bolim || b.bolim === 'maktab');
     const c = document.getElementById('fan-container');
     c.innerHTML = `
       <div class="list-item" onclick="renderMaktabBooks()">
@@ -758,14 +812,14 @@
   }
 
   function renderMaktabBooks() {
-    const books = KATALOG.filter(b => !b.bolim || b.bolim === 'maktab');
+    const books = LIB_CATALOG.filter(b => !b.bolim || b.bolim === 'maktab');
     const c = document.getElementById('fan-container');
     c.innerHTML = `<div class="back-bar"><button class="btn-back" onclick="renderFanRoot()">← Orqaga</button><b>Maktab darsliklari (${books.length} ta)</b></div>` +
       (books.length ? books.map((b, i) => `
-        <div class="list-item" onclick="openBook(${KATALOG.indexOf(b)})">
+        <div class="list-item" onclick="openBook(${LIB_CATALOG.indexOf(b)})">
           <div class="list-left">
             <div class="list-badge">${i + 1}</div>
-            <div class="list-info"><h4>${b.title || b.nomi || 'Darslik ' + (i+1)}</h4><span>${b.pages || b.betlar || '?'} bet • HD nusxa</span></div>
+            <div class="list-info"><h4>${b.sarlavha}</h4><span>${b.sinf} • ${b.jami_sahifa} bet</span></div>
           </div>
           <span>Ochish ›</span>
         </div>`).join('') : `<div class="card"><p>Darsliklar katalogi topilmadi.</p></div>`);
@@ -798,25 +852,45 @@
   }
 
   function renderFilteredBooks(bolim, sub, title) {
-    const books = KATALOG.filter(b => b.bolim === bolim && String(b.sinf) === String(sub));
+    const books = LIB_CATALOG.filter(b => b.bolim === bolim && String(b.sinf) === String(sub));
     const c = document.getElementById('fan-container');
     c.innerHTML = `<div class="back-bar"><button class="btn-back" onclick="renderFanRoot()">← Orqaga</button><b>${title}</b></div>` +
       (books.length ? books.map((b, i) => `
-        <div class="list-item" onclick="openBook(${KATALOG.indexOf(b)})">
-          <div class="list-left"><div class="list-badge">${i + 1}</div><div class="list-info"><h4>${b.title || b.nomi}</h4><span>${b.pages || b.betlar} bet</span></div></div><span>Ochish ›</span>
+        <div class="list-item" onclick="openBook(${LIB_CATALOG.indexOf(b)})">
+          <div class="list-left"><div class="list-badge">${i + 1}</div><div class="list-info"><h4>${b.sarlavha}</h4><span>${b.jami_sahifa} bet</span></div></div><span>Ochish ›</span>
         </div>`).join('') : `<div class="card" style="cursor:default;"><h3>Bo‘lim tayyor</h3><p>Ushbu bo‘limga materiallar yuklanganda avtomatik shu yerda ochiladi.</p></div>`);
   }
 
-  /* ================= 7. SMART LAZY-LOAD BOOK READER (CENTERED '18-bet') ================= */
+  /* ================= 7. ORIGINAL HD BOOK READER & FAST SCRUBBER ================= */
   let observer = null;
-  function openBook(idx) {
-    activeBook = KATALOG[idx];
-    if (!activeBook) return;
-    const totalPages = Number(activeBook.pages || activeBook.betlar || 1);
-    let folder = activeBook.folder || activeBook.papka || 'kitob_1';
-    if (!folder.startsWith('kutubxona/')) folder = 'kutubxona/' + folder;
+  function handlePageImgError(img, folder, p) {
+    const step = parseInt(img.dataset.retry || '0', 10);
+    const pad3 = String(p).padStart(3, '0');
+    const candidates = [
+      `${folder}/${p}.JPG`,
+      `${folder}/${p}.jpeg`,
+      `${folder}/${p}.png`,
+      `${folder}/${pad3}.jpg`,
+      `${folder}/page_${pad3}.jpg`,
+      `${folder}/${p}.webp`
+    ];
+    if (step < candidates.length) {
+      img.dataset.retry = String(step + 1);
+      img.src = candidates[step];
+    } else {
+      img.style.display = 'none';
+      const lbl = img.parentElement.querySelector('.page-loader-txt');
+      if (lbl) lbl.textContent = `${p}-bet fayli topilmadi`;
+    }
+  }
 
-    document.getElementById('reader-title').innerText = activeBook.title || activeBook.nomi || 'Darslik';
+  function openBook(idx) {
+    const book = LIB_CATALOG[idx];
+    if (!book) return;
+    activeBookTotal = book.jami_sahifa;
+    activeBookFolder = book.papka.startsWith('kutubxona/') ? book.papka : 'kutubxona/' + book.papka;
+
+    document.getElementById('reader-title').innerText = book.sarlavha;
     const scroll = document.getElementById('reader-scroll');
     scroll.innerHTML = '';
     zoomPct = 100;
@@ -827,28 +901,50 @@
         if (en.isIntersecting) {
           const img = en.target.querySelector('img');
           if (img && img.dataset.src && !img.src) img.src = img.dataset.src;
-          const pNum = en.target.dataset.page;
-          if (pNum) document.getElementById('float-ind').innerText = `${pNum} / ${totalPages}`;
+          const pNum = Number(en.target.dataset.page);
+          if (pNum) updateScrubberPos(pNum);
         }
       });
-    }, { root: scroll, rootMargin: '400px 0px' });
+    }, { root: scroll, rootMargin: '450px 0px' });
 
-    for (let p = 1; p <= totalPages; p++) {
+    for (let p = 1; p <= activeBookTotal; p++) {
       const sheet = document.createElement('div');
       sheet.className = 'book-sheet';
       sheet.dataset.page = p;
-      const pad = String(p).padStart(3, '0');
-      const src = `${folder}/page_${pad}.jpg`;
+      const src = `${activeBookFolder}/${p}.jpg`;
       sheet.innerHTML = `
         <div class="sheet-head"><span>${p}-bet</span></div>
-        <img data-src="${src}" alt="${p}-bet" style="min-height:360px;background:#F1F5F9;">
+        <img data-src="${src}" alt="${p}-bet" onload="this.nextElementSibling.style.display='none'" onerror="handlePageImgError(this, '${activeBookFolder}', ${p})">
+        <span class="page-loader-txt">${p}-bet yuklanmoqda...</span>
       `;
       scroll.appendChild(sheet);
       observer.observe(sheet);
     }
-    document.getElementById('float-ind').innerText = `1 / ${totalPages}`;
+    updateScrubberPos(1);
     document.getElementById('reader-view').classList.add('open');
   }
+
+  function updateScrubberPos(page) {
+    const scrub = document.getElementById('fast-scrubber');
+    const pill = document.getElementById('scrub-pill');
+    pill.textContent = `${page} / ${activeBookTotal}`;
+    const ratio = activeBookTotal > 1 ? (page - 1) / (activeBookTotal - 1) : 0;
+    const topPct = 14 + ratio * 70;
+    scrub.style.top = `${topPct}%`;
+  }
+
+  // Touch drag on fast-scrubber
+  const scrubberEl = document.getElementById('fast-scrubber');
+  scrubberEl.addEventListener('touchmove', e => {
+    e.preventDefault();
+    const touch = e.touches[0];
+    const vh = window.innerHeight;
+    const ratio = Math.max(0, Math.min(1, (touch.clientY - vh * 0.14) / (vh * 0.70)));
+    const targetPage = Math.max(1, Math.min(activeBookTotal, Math.round(1 + ratio * (activeBookTotal - 1))));
+    updateScrubberPos(targetPage);
+    const el = document.querySelector(`.book-sheet[data-page="${targetPage}"]`);
+    if (el) el.scrollIntoView({ behavior: 'auto' });
+  }, { passive: false });
 
   function closeReader() {
     document.getElementById('reader-view').classList.remove('open');
@@ -858,20 +954,13 @@
     zoomPct = Math.max(70, Math.min(180, zoomPct + delta));
     document.querySelectorAll('.book-sheet').forEach(s => s.style.width = zoomPct + '%');
   }
-  function jumpPage(dir) {
-    const totalPages = Number(activeBook.pages || activeBook.betlar || 1);
-    const cur = parseInt(document.getElementById('float-ind').innerText) || 1;
-    const target = Math.max(1, Math.min(totalPages, cur + dir * 5));
-    const el = document.querySelector(`.book-sheet[data-page="${target}"]`);
-    if (el) el.scrollIntoView({ behavior: 'smooth' });
-  }
 
   /* ================= 8. TEST SECTION (3 TIERS) ================= */
   function renderTestRoot() {
     const c = document.getElementById('test-container');
     c.innerHTML = `
       <div class="list-item" onclick="renderMavzuGrades()">
-        <div class="list-left"><div class="list-badge">📖</div><div class="list-info"><h4>1. Mavzulashtirilgan testlar</h4><span>5–11-sinflar kesimida (${QUESTIONS.length} ta savol)</span></div></div><span>›</span>
+        <div class="list-left"><div class="list-badge">📖</div><div class="list-info"><h4>1. Mavzulashtirilgan testlar</h4><span>5–11-sinflar kesimida (${ALL_QUESTIONS.length} ta savol)</span></div></div><span>›</span>
       </div>
       <div class="list-item" onclick="startQuizByType('sertifikat', 'Milliy sertifikat testi')">
         <div class="list-left"><div class="list-badge">🏅</div><div class="list-info"><h4>2. Milliy sertifikat testlari</h4><span>A–F moslashtirish va tahliliy sinovlar</span></div></div><span>Boshlash ›</span>
@@ -887,29 +976,29 @@
     const c = document.getElementById('test-container');
     c.innerHTML = `<div class="back-bar"><button class="btn-back" onclick="renderTestRoot()">← Orqaga</button><b>Mavzulashtirilgan testlar</b></div>` +
       grades.map(g => {
-        const cnt = QUESTIONS.filter(q => String(q.sinf) === g).length;
+        const cnt = ALL_QUESTIONS.filter(q => String(q.sinf).includes(g)).length;
         return `<div class="list-item" onclick="startQuizByGrade('${g}')">
-          <div class="list-left"><div class="list-badge">${g}</div><div class="list-info"><h4>${g}-sinf tarix testlari</h4><span>${cnt > 0 ? cnt + ' ta savol tayyor' : 'Umumiy ' + QUESTIONS.length + ' talik bazadan sinov'}</span></div></div><span>Boshlash ›</span>
+          <div class="list-left"><div class="list-badge">${g}</div><div class="list-info"><h4>${g}-sinf tarix testlari</h4><span>${cnt > 0 ? cnt + ' ta savol tayyor' : 'Umumiy ' + ALL_QUESTIONS.length + ' talik bazadan sinov'}</span></div></div><span>Boshlash ›</span>
         </div>`;
       }).join('');
   }
 
-  /* ================= 9. QUIZ ENGINE ================= */
+  /* ================= 9. QUIZ ENGINE (USING item.o & item.a) ================= */
   let quizPool = [], qIdx = 0, qScore = 0, qStartTime = 0, timerInt = null;
 
   function startQuizByGrade(grade) {
-    let pool = QUESTIONS.filter(q => String(q.sinf) === String(grade));
-    if (!pool.length) pool = QUESTIONS;
+    let pool = ALL_QUESTIONS.filter(q => String(q.sinf).includes(String(grade)));
+    if (!pool.length) pool = ALL_QUESTIONS;
     launchQuiz(pool, `${grade}-sinf testi`);
   }
   function startQuizByType(turi, label) {
-    let pool = QUESTIONS.filter(q => q.turi === turi);
-    if (!pool.length) pool = QUESTIONS;
+    let pool = ALL_QUESTIONS.filter(q => String(q.turi).toLowerCase().includes(turi));
+    if (!pool.length) pool = ALL_QUESTIONS;
     launchQuiz(pool, label);
   }
   function startWrongTest() {
     if (!state.wrong.length) return alert('Hozircha xato qilingan savollar yo‘q!');
-    const pool = QUESTIONS.filter((q, idx) => state.wrong.includes(q.id || idx));
+    const pool = ALL_QUESTIONS.filter(q => state.wrong.includes(q.id));
     if (!pool.length) return alert('Xato savollar topilmadi.');
     launchQuiz(pool, 'Xatolar ustida ishlash');
   }
@@ -931,17 +1020,25 @@
   function renderQuestion() {
     const q = quizPool[qIdx];
     document.getElementById('q-progress').innerText = `${qIdx + 1} / ${quizPool.length}`;
-    document.getElementById('q-text').innerText = q.q || q.question || q.savol || 'Savol matni';
+    document.getElementById('q-text').innerText = q.q;
     document.getElementById('q-next-btn').style.display = 'none';
-    const opts = q.options || q.opts || q.variantlar || [];
+
+    const extraBox = document.getElementById('q-extra-box');
+    let extraHTML = '';
+    if (q.matn) extraHTML += `<div class="q-extra">${q.matn}</div>`;
+    if (Array.isArray(q.qismlar) && q.qismlar.length) {
+      extraHTML += `<div class="q-extra">${q.qismlar.join('\n')}</div>`;
+    }
+    extraBox.innerHTML = extraHTML;
+
+    const opts = Array.isArray(q.o) ? q.o : [];
     const box = document.getElementById('q-options');
     box.innerHTML = opts.map((o, i) => `<button class="opt-btn" onclick="selectOpt(${i}, this)">${o}</button>`).join('');
   }
 
   function selectOpt(i, btn) {
     const q = quizPool[qIdx];
-    const correctIdx = q.ans !== undefined ? q.ans : (q.answer !== undefined ? q.answer : q.togri);
-    const qKey = q.id !== undefined ? q.id : qIdx;
+    const correctIdx = Number(q.a);
     const btns = document.querySelectorAll('.opt-btn');
     btns.forEach(b => b.disabled = true);
     state.total++;
@@ -950,11 +1047,11 @@
       qScore++;
       state.xp += 10;
       state.mastered++;
-      state.wrong = state.wrong.filter(id => id !== qKey);
+      state.wrong = state.wrong.filter(id => id !== q.id);
     } else {
       btn.classList.add('wrong');
       if (btns[correctIdx]) btns[correctIdx].classList.add('correct');
-      if (!state.wrong.includes(qKey)) state.wrong.push(qKey);
+      if (!state.wrong.includes(q.id)) state.wrong.push(q.id);
     }
     localStorage.setItem('tp_user_state', JSON.stringify(state));
     document.getElementById('q-next-btn').style.display = 'block';
