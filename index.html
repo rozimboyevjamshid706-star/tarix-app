@@ -975,14 +975,14 @@
     const maktabBooks = LIB_CATALOG.filter(b => !b.bolim || b.bolim === 'maktab');
     const c = document.getElementById('fan-container');
     c.innerHTML = `<div class="back-bar"><button class="btn-back" onclick="renderFanRoot()">← Orqaga</button><b>Maktab darsliklari (5–11-sinf)</b></div>` +
-      grades.map((g, idx) => {
+      grades.map(g => {
         const cnt = maktabBooks.filter(b => extractGradeNum(b) === g).length;
         return `
           <div class="list-item" onclick="renderGradeBooks('${g}')">
             <div class="list-left">
               <div class="list-badge">${g}</div>
               <div class="list-info">
-                <h4>${idx + 1}. ${g}-sinf darsliklari</h4>
+                <h4>${g}-sinf darsliklari</h4>
                 <span>${cnt > 0 ? cnt + ' ta darslik (Eski va yangi nashrlar)' : 'Tez orada yuklanadi'}</span>
               </div>
             </div>
@@ -1131,7 +1131,6 @@
     document.getElementById('reader-view').classList.add('open');
   }
 
-  // Accurate scroll-position tracker so page badge always matches exact visible page
   const readerScrollEl = document.getElementById('reader-scroll');
   readerScrollEl.addEventListener('scroll', () => {
     if (isScrubbing) return;
@@ -1157,7 +1156,6 @@
     wrap.style.top = `${topPct}%`;
   }
 
-  // 1:1 Smooth Touch Scrubbing on the Half-Circle Tab
   const scrubberWrap = document.getElementById('pdf-scrubber-wrap');
   scrubberWrap.addEventListener('touchstart', e => {
     isScrubbing = true;
@@ -1187,7 +1185,6 @@
     if (observer) observer.disconnect();
   }
 
-  // Jump-free Zoom: anchors exact reading spot before & after resizing
   function zoomBook(delta) {
     const newZoom = Math.max(70, Math.min(220, zoomPct + delta));
     if (newZoom === zoomPct) return;
@@ -1232,10 +1229,10 @@
     const grades = ['5', '6', '7', '8', '9', '10', '11'];
     const c = document.getElementById('test-container');
     c.innerHTML = `<div class="back-bar"><button class="btn-back" onclick="renderTestRoot()">← Orqaga</button><b>Mavzulashtirilgan testlar</b></div>` +
-      grades.map((g, idx) => {
+      grades.map(g => {
         const isSix = g === '6' && ALL_QUESTIONS.length > 0;
         return `<div class="list-item" onclick="openExamPrep('${g}', '${g}-sinf tarix imtihoni')">
-          <div class="list-left"><div class="list-badge">${g}</div><div class="list-info"><h4>${idx + 1}. ${g}-sinf tarix testlari</h4><span>${isSix ? ALL_QUESTIONS.length + ' ta savol tayyor' : 'Tez orada yuklanadi'}</span></div></div><span>›</span>
+          <div class="list-left"><div class="list-badge">${g}</div><div class="list-info"><h4>${g}-sinf tarix testlari</h4><span>${isSix ? ALL_QUESTIONS.length + ' ta savol tayyor' : 'Tez orada yuklanadi'}</span></div></div><span>›</span>
         </div>`;
       }).join('');
   }
