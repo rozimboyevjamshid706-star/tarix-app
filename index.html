@@ -40,6 +40,11 @@
       -webkit-user-select: none;
     }
 
+    input, textarea {
+      user-select: text;
+      -webkit-user-select: text;
+    }
+
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
@@ -63,10 +68,10 @@
       padding: 28px;
     }
     #lock-screen h2 { font-size: 20px; margin: 14px 0 8px; }
-    #lock-screen p { font-size: 13px; color: #A7F3D0; max-width: 300px; line-height: 1.5; }
+    #lock-screen p { font-size: 13px; color: #A7F3D0; max-width: 320px; line-height: 1.5; }
 
     /* LAYOUT */
-    .page { display: none; padding: 14px 15px 24px; max-width: 540px; margin: 0 auto; }
+    .page { display: none; padding: 14px 15px 24px; max-width: 600px; margin: 0 auto; }
     .page.active { display: block; animation: fadeIn 0.2s ease; }
     @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
 
@@ -129,17 +134,8 @@
     .hero-sub { font-size: 12px; color: #A7F3D0; margin-top: 2px; }
 
     /* REALISTIC DASHED CENTER-LINE ROAD */
-    .wavy-road-wrap {
-      position: relative;
-      margin: 16px 0 4px;
-      width: 100%;
-    }
-    .wavy-road-svg {
-      width: 100%;
-      height: 82px;
-      display: block;
-      overflow: visible;
-    }
+    .wavy-road-wrap { position: relative; margin: 16px 0 4px; width: 100%; }
+    .wavy-road-svg { width: 100%; height: 82px; display: block; overflow: visible; }
     .road-pin {
       position: absolute;
       transform: translate(-50%, -100%);
@@ -150,43 +146,26 @@
       transition: left 0.35s ease, top 0.35s ease;
     }
     .road-pin-circle {
-      width: 34px;
-      height: 34px;
-      border-radius: 50%;
-      background: #064E3B;
-      border: 2.5px solid #FFFFFF;
-      color: #FFFFFF;
-      font-size: 12px;
-      font-weight: 800;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      overflow: hidden;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+      width: 34px; height: 34px; border-radius: 50%;
+      background: #064E3B; border: 2.5px solid #FFFFFF;
+      color: #FFFFFF; font-size: 12px; font-weight: 800;
+      display: flex; align-items: center; justify-content: center;
+      overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.3);
     }
     .road-pin-circle img { width: 100%; height: 100%; object-fit: cover; }
     .road-pin-tip {
       width: 0; height: 0;
-      border-left: 5px solid transparent;
-      border-right: 5px solid transparent;
-      border-top: 6px solid #FFFFFF;
-      margin-top: -1px;
+      border-left: 5px solid transparent; border-right: 5px solid transparent;
+      border-top: 6px solid #FFFFFF; margin-top: -1px;
     }
     .road-labels {
       display: flex; justify-content: space-between;
-      font-size: 11px; color: #A7F3D0; margin-bottom: 14px;
-      padding: 0 4px;
+      font-size: 11px; color: #A7F3D0; margin-bottom: 14px; padding: 0 4px;
     }
-    .road-labels span.active-lbl {
-      color: #FFFFFF;
-      font-weight: 700;
-    }
+    .road-labels span.active-lbl { color: #FFFFFF; font-weight: 700; }
 
     /* 3 MINI STATS */
-    .hero-stats {
-      display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px;
-      margin-bottom: 16px;
-    }
+    .hero-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; margin-bottom: 16px; }
     .h-stat {
       background: rgba(255, 255, 255, 0.1);
       border: 1px solid rgba(255, 255, 255, 0.12);
@@ -196,187 +175,104 @@
     .h-stat span { font-size: 11px; color: #A7F3D0; }
 
     /* GRADE SCALE */
-    .grade-head {
-      display: flex; justify-content: space-between;
-      font-size: 12px; font-weight: 600; color: #D1FAE5; margin-bottom: 8px;
-    }
+    .grade-head { display: flex; justify-content: space-between; font-size: 12px; font-weight: 600; color: #D1FAE5; margin-bottom: 8px; }
     .grade-bars { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; text-align: center; }
     .g-step div { height: 5px; border-radius: 4px; background: rgba(255,255,255,0.2); margin-bottom: 5px; }
     .g-step.active div { background: #34D399; }
     .g-step span { font-size: 11px; font-weight: 700; color: #A7F3D0; }
     .g-step.active span { color: #FFFFFF; }
 
-    /* GRID CARDS */
+    /* GRID CARDS & LISTS */
     .section-title { font-size: 16px; font-weight: 800; margin: 14px 0 10px; }
     .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 11px; }
     .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 15px;
-      box-shadow: var(--shadow);
-      cursor: pointer;
-      transition: transform 0.15s ease;
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 16px; padding: 15px; box-shadow: var(--shadow);
+      cursor: pointer; transition: transform 0.15s ease;
     }
     .card:active { transform: scale(0.98); }
     .card-ico {
       width: 38px; height: 38px; border-radius: 11px;
-      background: var(--surface-soft);
-      display: flex; align-items: center; justify-content: center;
+      background: var(--surface-soft); display: flex; align-items: center; justify-content: center;
       font-size: 19px; margin-bottom: 10px;
     }
     .card h3 { font-size: 14px; font-weight: 700; margin-bottom: 3px; }
     .card p { font-size: 12px; color: var(--muted); line-height: 1.35; }
 
-    /* LIST ITEMS */
     .list-item {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 15px;
-      padding: 14px 15px;
-      margin-bottom: 10px;
-      display: flex; align-items: center; justify-content: space-between; gap: 12px;
-      box-shadow: var(--shadow);
-      cursor: pointer;
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 15px; padding: 13px 14px; margin-bottom: 10px;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      box-shadow: var(--shadow); cursor: pointer;
     }
-    .list-left { display: flex; align-items: center; gap: 12px; min-width: 0; }
+    .list-left { display: flex; align-items: center; gap: 11px; min-width: 0; flex: 1; }
     .list-badge {
-      width: 40px; height: 40px; border-radius: 12px;
+      width: 38px; height: 38px; border-radius: 12px;
       background: var(--surface-soft); color: var(--emerald-mid);
-      font-weight: 800; font-size: 15px;
+      font-weight: 800; font-size: 14px;
       display: flex; align-items: center; justify-content: center; flex-shrink: 0;
     }
     body.dark .list-badge { color: #34D399; }
-    .list-info h4 { font-size: 14px; font-weight: 700; line-height: 1.3; }
-    .list-info span { font-size: 12px; color: var(--muted); display: block; margin-top: 2px; }
+    .list-info { min-width: 0; }
+    .list-info h4 { font-size: 13.5px; font-weight: 700; line-height: 1.3; }
+    .list-info span { font-size: 11.5px; color: var(--muted); display: block; margin-top: 2px; }
+
+    /* UNIVERSAL PROGRESS COUNTER */
+    .prog-label { font-size: 12px; font-weight: 800; white-space: nowrap; flex-shrink: 0; font-variant-numeric: tabular-nums; }
+    .prog-none { color: #94A3B8; font-weight: 600; }
+    .prog-warn { color: #DC2626; }
+    .prog-ok { color: #0A6847; }
+    body.dark .prog-ok { color: #10B981; }
 
     /* BACK BUTTON */
-    .back-bar {
-      display: flex; align-items: center; gap: 10px; margin-bottom: 14px;
-    }
+    .back-bar { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
     .btn-back {
       background: var(--surface); border: 1px solid var(--border);
       color: var(--text); padding: 8px 13px; border-radius: 11px;
       font-size: 13px; font-weight: 700; cursor: pointer;
     }
 
-    /* READER (ALWAYS NATURAL PAPER WHITE FOR PAGES) */
+    /* BOOK READER */
     #reader-view {
       position: fixed; inset: 0; z-index: 5000;
-      background: #E2E8F0;
-      display: none; flex-direction: column;
+      background: #E2E8F0; display: none; flex-direction: column;
     }
     body.dark #reader-view { background: #1E293B; }
     #reader-view.open { display: flex; }
-
     .reader-top {
       background: var(--surface); border-bottom: 1px solid var(--border);
       padding: 10px 12px; display: flex; align-items: center; justify-content: space-between; gap: 8px;
     }
-    .reader-scroll {
-      flex: 1; overflow: auto; padding: 12px 10px 80px;
-    }
+    .reader-scroll { flex: 1; overflow: auto; padding: 12px 10px 80px; }
     .book-sheet {
-      background: #FFFFFF;
-      color: #0F172A;
-      border-radius: 10px;
-      margin: 0 auto 14px;
-      width: 100%;
-      max-width: 680px;
-      overflow: hidden;
-      box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+      background: #FFFFFF; color: #0F172A; border-radius: 10px;
+      margin: 0 auto 14px; width: 100%; max-width: 680px;
+      overflow: hidden; box-shadow: 0 4px 14px rgba(0,0,0,0.12);
     }
     .sheet-head {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      padding: 8px 12px;
-      background: #F8FAFC;
-      border-bottom: 1px solid #E2E8F0;
-      font-size: 13px;
-      font-weight: 700;
-      color: #334155;
+      display: flex; justify-content: center; align-items: center;
+      padding: 8px 12px; background: #F8FAFC; border-bottom: 1px solid #E2E8F0;
+      font-size: 13px; font-weight: 700; color: #334155;
     }
-    .book-sheet img {
-      width: 100%; display: block; pointer-events: none;
-    }
-    .page-loader-txt {
-      padding: 40px 16px;
-      text-align: center;
-      font-size: 13px;
-      color: #64748B;
-      display: block;
-    }
+    .book-sheet img { width: 100%; display: block; pointer-events: none; }
+    .page-loader-txt { padding: 40px 16px; text-align: center; font-size: 13px; color: #64748B; display: block; }
 
-    /* 1:1 ANDROID/CHROME PDF SCROLL SCRUBBER (EXACT REFERENCE MATCH) */
     .pdf-scrubber-wrap {
-      position: fixed;
-      right: 0;
-      top: 48%;
-      transform: translateY(-50%);
-      z-index: 5100;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      touch-action: none;
-      cursor: ns-resize;
+      position: fixed; right: 0; top: 48%; transform: translateY(-50%);
+      z-index: 5100; display: flex; align-items: center; gap: 10px;
+      touch-action: none; cursor: ns-resize;
     }
     .pdf-page-badge {
-      background: #E2E8F0;
-      color: #1E293B;
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 12.5px;
-      font-weight: 700;
-      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.14);
-      white-space: nowrap;
-      pointer-events: none;
+      background: #E2E8F0; color: #1E293B; padding: 6px 14px;
+      border-radius: 999px; font-size: 12.5px; font-weight: 700;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.14); white-space: nowrap; pointer-events: none;
     }
     .pdf-half-circle-tab {
-      width: 34px;
-      height: 52px;
-      background: #FFFFFF;
-      border: 1px solid #CBD5E1;
-      border-right: none;
-      border-radius: 26px 0 0 26px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 2px;
-      box-shadow: -2px 2px 10px rgba(15, 23, 42, 0.16);
-      color: #334155;
-    }
-
-    /* EXAM PREP CARD */
-    .prep-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 22px 18px;
-      box-shadow: var(--shadow);
-      text-align: center;
-    }
-    .prep-stats {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 8px;
-      margin: 16px 0 18px;
-    }
-    .prep-stat-box {
-      background: var(--surface-soft);
-      border-radius: 12px;
-      padding: 10px 6px;
-    }
-    .prep-stat-box strong {
-      display: block;
-      font-size: 16px;
-      color: var(--emerald-mid);
-    }
-    body.dark .prep-stat-box strong { color: #34D399; }
-    .prep-stat-box span {
-      font-size: 11px;
-      color: var(--muted);
+      width: 34px; height: 52px; background: #FFFFFF;
+      border: 1px solid #CBD5E1; border-right: none;
+      border-radius: 26px 0 0 26px; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 2px;
+      box-shadow: -2px 2px 10px rgba(15, 23, 42, 0.16); color: #334155;
     }
 
     /* QUIZ MODAL */
@@ -391,25 +287,44 @@
       border-radius: 18px; padding: 18px; margin: 14px 0; box-shadow: var(--shadow);
     }
     .q-extra {
-      background: var(--surface-soft);
-      border-radius: 12px;
-      padding: 11px 13px;
-      font-size: 13px;
-      line-height: 1.45;
-      margin-bottom: 12px;
-      white-space: pre-line;
+      background: var(--surface-soft); border-radius: 12px;
+      padding: 11px 13px; font-size: 13px; line-height: 1.45;
+      margin-bottom: 12px; white-space: pre-line;
     }
+    .q-img-wrap { margin-bottom: 12px; cursor: zoom-in; text-align: center; }
+    .q-img-wrap img { max-width: 100%; max-height: 260px; border-radius: 12px; border: 1px solid var(--border); }
     .opt-btn {
       width: 100%; text-align: left; background: var(--surface);
       border: 1.5px solid var(--border); color: var(--text);
       padding: 13px 15px; border-radius: 13px; margin-bottom: 9px;
-      font-size: 14px; font-weight: 600; cursor: pointer;
-      line-height: 1.35;
+      font-size: 14px; font-weight: 600; cursor: pointer; line-height: 1.35;
     }
     .opt-btn.correct { background: #DCFCE7; border-color: #16A34A; color: #14532D; }
     .opt-btn.wrong { background: #FEE2E2; border-color: #DC2626; color: #7F1D1D; }
 
-    /* STUDENTS RATING */
+    /* IMAGE ZOOM MODAL */
+    #img-modal {
+      position: fixed; inset: 0; z-index: 6000;
+      background: rgba(0, 0, 0, 0.88);
+      display: none; align-items: center; justify-content: center; padding: 16px;
+    }
+    #img-modal.open { display: flex; }
+    #img-modal img { max-width: 100%; max-height: 90vh; border-radius: 12px; background: #fff; }
+
+    /* USTOZ AI */
+    .ai-warning {
+      background: #FEF3C7; color: #78350F;
+      border: 1px solid #FCD34D; border-radius: 15px;
+      padding: 13px 14px; font-size: 12.5px; line-height: 1.5; margin-bottom: 12px;
+    }
+    body.dark .ai-warning { background: #3B2F13; color: #FDE68A; border-color: #92400E; }
+    .chat-list { display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px; }
+    .chat-msg { max-width: 92%; border-radius: 16px; padding: 12px 14px; font-size: 13.5px; line-height: 1.5; white-space: pre-line; }
+    .chat-msg.user { align-self: flex-end; background: var(--emerald-dark); color: #fff; }
+    .chat-msg.bot { align-self: flex-start; background: var(--surface); border: 1px solid var(--border); box-shadow: var(--shadow); }
+    .ai-sources { margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--border); font-size: 12px; }
+
+    /* STUDENTS RATING & RADAR */
     .rank-row {
       background: var(--surface); border: 1px solid var(--border);
       border-radius: 15px; padding: 12px 14px; margin-bottom: 9px;
@@ -420,36 +335,45 @@
       background: var(--emerald-dark); color: #fff;
       padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 800;
     }
-
-    /* RADAR TEACHER PANEL */
     .radar-card {
-      background: var(--surface); border: 1.5px solid var(--emerald-mid);
+      background: var(--surface); border: 2px solid var(--emerald-mid);
       border-radius: 16px; padding: 15px; margin-top: 14px;
     }
-    .dot-online { width: 10px; height: 10px; border-radius: 50%; background: #10B981; display: inline-block; }
-    .dot-offline { width: 10px; height: 10px; border-radius: 50%; background: #EF4444; display: inline-block; }
+    .radar-stu {
+      border-radius: 14px; padding: 12px; margin-bottom: 10px; border: 1px solid var(--border);
+    }
+    .tier-green { background: #ECFDF5; border-color: #10B981; }
+    .tier-yellow { background: #FFFBEB; border-color: #F59E0B; }
+    .tier-red { background: #FEF2F2; border-color: #EF4444; }
+    body.dark .tier-green { background: #0B2E22; border-color: #059669; }
+    body.dark .tier-yellow { background: #2D230B; border-color: #D97706; }
+    body.dark .tier-red { background: #311216; border-color: #DC2626; }
 
-    /* BOTTOM NAV (5 TABS) */
+    /* BOTTOM NAV (STRICT 6 TABS) */
     .bottom-nav {
       position: fixed; bottom: 0; left: 0; right: 0;
       background: var(--surface); border-top: 1px solid var(--border);
-      display: grid; grid-template-columns: repeat(5, 1fr);
-      padding: 7px 4px 10px; z-index: 3000;
+      display: grid; grid-template-columns: repeat(6, 1fr);
+      padding: 7px 2px 10px; z-index: 3000;
     }
     .nav-btn {
       background: none; border: none; color: var(--muted);
       display: flex; flex-direction: column; align-items: center; gap: 3px;
-      font-size: 10.5px; font-weight: 700; cursor: pointer;
+      font-size: 10px; font-weight: 700; cursor: pointer;
     }
-    .nav-btn .ico { font-size: 20px; line-height: 1.1; }
+    .nav-btn .ico { font-size: 19px; line-height: 1.1; }
     .nav-btn.active { color: var(--emerald-mid); }
     body.dark .nav-btn.active { color: #34D399; }
     body.dark .bow-ico { filter: brightness(1.85) contrast(1.2); }
 
     .btn-primary {
       width: 100%; background: var(--emerald-dark); color: #fff;
-      border: none; border-radius: 14px; padding: 14px;
-      font-size: 15px; font-weight: 700; cursor: pointer;
+      border: none; border-radius: 14px; padding: 13px;
+      font-size: 14.5px; font-weight: 700; cursor: pointer;
+    }
+    .btn-danger {
+      background: #DC2626; color: #fff; border: none; border-radius: 10px;
+      padding: 7px 11px; font-size: 11.5px; font-weight: 700; cursor: pointer;
     }
     input.text-input {
       width: 100%; padding: 11px 13px; border-radius: 11px;
@@ -483,7 +407,6 @@
       </div>
     </div>
 
-    <!-- CLEAN DEEP EMERALD HERO CARD WITH REALISTIC DASHED-LINE ROAD -->
     <div class="hero-card">
       <div class="hero-label">Tarix yo‘lingiz</div>
       <div class="hero-big">
@@ -494,20 +417,14 @@
 
       <div class="wavy-road-wrap">
         <svg class="wavy-road-svg" viewBox="0 0 320 78" preserveAspectRatio="none">
-          <!-- Wide asphalt road body -->
           <path d="M 16 52 C 52 66, 68 42, 92 44 C 122 46, 140 58, 168 50 C 196 42, 216 36, 244 46 C 268 54, 286 52, 304 48"
                 fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="11" stroke-linecap="round" />
-          <!-- Thin white dashed center lane markings -->
           <path d="M 16 52 C 52 66, 68 42, 92 44 C 122 46, 140 58, 168 50 C 196 42, 216 36, 244 46 C 268 54, 286 52, 304 48"
                 fill="none" stroke="rgba(255,255,255,0.65)" stroke-width="2"
                 stroke-linecap="round" stroke-dasharray="5 7" />
-          <!-- Solid green completed road segment -->
-          <path id="road-path-done" d=""
-                fill="none" stroke="#34D399" stroke-width="11" stroke-linecap="round" />
-          <!-- 5 Milestone Nodes -->
+          <path id="road-path-done" d="" fill="none" stroke="#34D399" stroke-width="11" stroke-linecap="round" />
           <g id="road-svg-nodes"></g>
         </svg>
-        <!-- Avatar Pin on current node -->
         <div class="road-pin" id="road-avatar-pin" style="left: 5%; top: 58%;">
           <div class="road-pin-circle" id="pin-avatar-inner">TP</div>
           <div class="road-pin-tip"></div>
@@ -559,10 +476,10 @@
         <h3>Xatolar ustida ishlash</h3>
         <p id="wrong-count-lbl">0 ta xato yig‘ilgan</p>
       </div>
-      <div class="card" onclick="switchTab('oquvchilar')">
-        <div class="card-ico">📈</div>
-        <h3>Jonli reyting</h3>
-        <p>O‘quvchilar o‘zlashtirish jadvali</p>
+      <div class="card" onclick="switchTab('ustoz_ai')">
+        <div class="card-ico">👨‍🏫</div>
+        <h3>Ustoz AI</h3>
+        <p>Tasdiqlangan darsliklar asosida</p>
       </div>
     </div>
   </div>
@@ -588,7 +505,18 @@
     <div id="students-list"></div>
   </div>
 
-  <!-- 5. PROFIL (👨‍🎓) -->
+  <!-- 5. USTOZ AI (👨‍🏫) -->
+  <div id="page-ustoz_ai" class="page">
+    <div class="section-title" style="font-size:20px;">👨‍🏫 Ustoz AI</div>
+    <div class="ai-warning" id="ai-warning-box"></div>
+    <div class="chat-list" id="ai-chat-list"></div>
+    <div style="display:flex; gap:8px;">
+      <input type="text" id="ai-input" class="text-input" placeholder="Tarix fanidan savol yozing..." style="margin:0;" onkeydown="if(event.key==='Enter')sendAiQuestion()">
+      <button class="btn-primary" style="width:auto; padding:0 18px;" onclick="sendAiQuestion()">Yuborish</button>
+    </div>
+  </div>
+
+  <!-- 6. PROFIL (👨‍🎓) -->
   <div id="page-profil" class="page">
     <div class="section-title" style="font-size:20px;">👨‍🎓 Shaxsiy Profil</div>
     <div class="card" style="cursor:default; margin-bottom:12px;">
@@ -617,7 +545,6 @@
       🎯 Xatolar daftarini ishlash
     </button>
 
-    <!-- HIDDEN 24/7 TEACHER RADAR (ONLY ID 7768899470) -->
     <div id="teacher-radar" style="display:none;"></div>
   </div>
 
@@ -632,7 +559,6 @@
       </div>
     </div>
     <div class="reader-scroll" id="reader-scroll"></div>
-    <!-- 1:1 Android/Chrome PDF Half-Circle Scrubber -->
     <div class="pdf-scrubber-wrap" id="pdf-scrubber-wrap">
       <div class="pdf-page-badge" id="scrub-pill">1 / 1</div>
       <div class="pdf-half-circle-tab" id="pdf-scrubber-tab">
@@ -647,18 +573,25 @@
     <div style="display:flex;justify-content:space-between;align-items:center;">
       <button class="btn-back" onclick="closeQuiz()">✕ Chiqish</button>
       <span style="font-size:13px;font-weight:800;" id="q-progress">1 / 20</span>
-      <span style="font-size:13px;font-weight:700;color:var(--emerald-mid);" id="q-timer">00:00</span>
+      <span style="font-size:13px;font-weight:700;color:var(--emerald-mid);" id="q-timer">Taymersiz</span>
     </div>
     <div class="q-box">
       <div style="font-size:11px;color:var(--muted);margin-bottom:6px;" id="q-meta">Tarix testi</div>
+      <div id="q-image-box"></div>
       <div id="q-extra-box"></div>
       <div style="font-size:15px;font-weight:700;line-height:1.45;" id="q-text">Savol...</div>
     </div>
     <div id="q-options"></div>
-    <button class="btn-primary" id="q-next-btn" onclick="nextQuestion()" style="display:none;margin-top:8px;">Keyingi savol →</button>
+    <div id="q-explain" style="display:none;background:var(--surface-soft);padding:11px 13px;border-radius:12px;font-size:12.5px;margin-top:8px;"></div>
+    <button class="btn-primary" id="q-next-btn" onclick="nextQuestion()" style="display:none;margin-top:10px;">Keyingi savol →</button>
   </div>
 
-  <!-- 5-TAB BOTTOM NAVIGATION -->
+  <!-- IMAGE LIGHTBOX MODAL -->
+  <div id="img-modal" onclick="closeImageModal()">
+    <img id="img-modal-src" src="" alt="Kattalashtirilgan rasm" onclick="event.stopPropagation()" />
+  </div>
+
+  <!-- 6-TAB BOTTOM NAVIGATION -->
   <nav class="bottom-nav">
     <button class="nav-btn active" id="nav-bosh" onclick="switchTab('bosh')">
       <span class="ico">🏛</span><span>Bosh</span>
@@ -667,10 +600,13 @@
       <span class="ico">📚</span><span>Fan</span>
     </button>
     <button class="nav-btn" id="nav-test" onclick="switchTab('test')">
-      <span class="ico bow-ico">🏹</span><span>IMTIHON</span>
+      <span class="ico bow-ico">🏹</span><span>Imtihon</span>
     </button>
     <button class="nav-btn" id="nav-oquvchilar" onclick="switchTab('oquvchilar')">
-      <span class="ico">📈</span><span>REYTING</span>
+      <span class="ico">📈</span><span>Reyting</span>
+    </button>
+    <button class="nav-btn" id="nav-ustoz_ai" onclick="switchTab('ustoz_ai')">
+      <span class="ico">👨‍🏫</span><span>Ustoz AI</span>
     </button>
     <button class="nav-btn" id="nav-profil" onclick="switchTab('profil')">
       <span class="ico">👨‍🎓</span><span>Profil</span>
@@ -678,10 +614,13 @@
   </nav>
 
 <script>
-  /* ================= 1. SECURITY & ACCESS CONTROL ================= */
+  /* ================= 1. SECURITY, CLOUD SYNC & ACCESS CONTROL ================= */
   const ADMIN_ID = 7768899470;
   const CDN_BASE = 'https://cdn.jsdelivr.net/gh/rozimboyevjamshid706-star/tarix-app@main/';
+  // Firebase Realtime Database REST endpoint (ustoz Admin paneldan yoki shu o'zgaruvchidan sozlaydi)
+  let FIREBASE_DB_URL = (localStorage.getItem('tp_firebase_db_url') || '').trim().replace(/\/+$/, '');
   let ALLOWED_IDS = JSON.parse(localStorage.getItem('tp_allowed_ids') || '[7768899470]');
+  let BLOCKED_IDS = JSON.parse(localStorage.getItem('tp_blocked_ids') || '[]');
   if (!ALLOWED_IDS.includes(ADMIN_ID)) ALLOWED_IDS.unshift(ADMIN_ID);
 
   document.addEventListener('contextmenu', e => e.preventDefault());
@@ -698,6 +637,8 @@
 
   const tgUser = tg && tg.initDataUnsafe && tg.initDataUnsafe.user ? tg.initDataUnsafe.user : null;
   const currentUserId = tgUser ? Number(tgUser.id) : 0;
+  const SESSION_LOGIN_ISO = sessionStorage.getItem('tp_login_iso_' + currentUserId) || new Date().toISOString();
+  sessionStorage.setItem('tp_login_iso_' + currentUserId, SESSION_LOGIN_ISO);
 
   function checkSecurity() {
     const lock = document.getElementById('lock-screen');
@@ -706,7 +647,13 @@
       msg.innerText = 'Kirish rad etildi. Ushbu platforma faqat rasmiy Telegram bot orqali ochiladi.';
       return false;
     }
-    if (!ALLOWED_IDS.includes(currentUserId)) {
+    if (BLOCKED_IDS.includes(currentUserId) && currentUserId !== ADMIN_ID) {
+      lock.style.display = 'flex';
+      msg.innerText = `Siz ilovadan chiqarilgansiz va bloklangansiz (ID: ${currentUserId}). Qayta kirish uchun Bosh Ustozga murojaat qiling.`;
+      return false;
+    }
+    if (!ALLOWED_IDS.includes(currentUserId) && currentUserId !== ADMIN_ID) {
+      lock.style.display = 'flex';
       msg.innerText = `Sizga kirish ruxsati berilmagan (ID: ${currentUserId}). Ustozga murojaat qiling.`;
       return false;
     }
@@ -721,15 +668,25 @@
     localStorage.setItem('tp_theme', document.body.classList.contains('dark') ? 'dark' : 'light');
   }
 
-  /* ================= 3. UTF-8 BASE64 DECODER & FIELD NORMALIZER ================= */
+  /* ================= 3. STATE & DATABASES ================= */
   let LIB_CATALOG = [];
   let ALL_QUESTIONS = [];
-  let state = JSON.parse(localStorage.getItem('tp_user_state') || '{"xp":0,"mastered":0,"total":0,"wrong":[],"streak":1}');
+  let CERT_EXAMS = [];
+  let ATTEST_EXAMS = [];
+  let AI_BASE = [];
+  let activeContext = { section: 'Bosh sahifa', grade: '', topic: '' };
+
+  let state = JSON.parse(localStorage.getItem('tp_user_state') || '{"xp":0,"mastered":0,"total":0,"wrong":[],"streak":1,"topicResults":{}}');
+  if (!state.topicResults) state.topicResults = {};
+
   let zoomPct = 100;
   let activeBookFolder = '';
   let activeBookTotal = 1;
   let currentReaderPage = 1;
   let isScrubbing = false;
+
+  const USTOZ_AI_WARNING =
+    'Assalomu alaykum! Men Tarixchi Pedagog ilovasining sunʼiy intellekti — USTOZ AI boʻlaman. Menga faqat tarix fani boʻyicha, yaʼni Jahon tarixi va Oʻzbekiston tarixi boʻyicha savol bering! Savollaringizga aniq, toʻliq va tasdiqlangan tarix darsliklaridan maʼlumot beraman. Diqqat, hurmatli foydalanuvchi: mening imkoniyatim cheklangan — men faqat ilovaga yuklangan bazada bor darsliklardangina foydalanib savollaringizga javob beradigan sunʼiy intellektman!';
 
   function decodeUTF8Base64(b64) {
     const bin = atob(b64.trim());
@@ -748,6 +705,52 @@
     return [];
   }
 
+  function normalizeOpenParts(item) {
+    const src = item.openParts || item.bandlar || item.parts || item.subQuestions;
+    if (Array.isArray(src) && src.length) {
+      return src.map((p, i) => {
+        const lbl = (p.label === 'b' || p.band === 'b' || i === 1) ? 'b' : 'a';
+        const ansVal = p.expected ?? p.answer ?? p.javob ?? p.togri ?? '';
+        const expected = Array.isArray(ansVal) ? ansVal.map(String) : String(ansVal).split('|').map(s => s.trim()).filter(Boolean);
+        return { label: lbl, prompt: p.prompt || p.savol || p.q || `${lbl}) band javobi`, expected };
+      });
+    }
+    if (item.a_javob !== undefined || item.javob_a !== undefined || item.b_javob !== undefined || item.javob_b !== undefined) {
+      const out = [];
+      const aVal = item.a_javob ?? item.javob_a;
+      const bVal = item.b_javob ?? item.javob_b;
+      if (aVal !== undefined) out.push({ label: 'a', prompt: item.a_savol || item.savol_a || 'a) band javobi', expected: String(aVal).split('|').map(s => s.trim()).filter(Boolean) });
+      if (bVal !== undefined) out.push({ label: 'b', prompt: item.b_savol || item.savol_b || 'b) band javobi', expected: String(bVal).split('|').map(s => s.trim()).filter(Boolean) });
+      if (out.length) return out;
+    }
+    return null;
+  }
+
+  function normalizeQuestion(item, idx, defGrade, defTopic, defTuri) {
+    const sinfMatch = String(item.sinf || defGrade || '6').match(/\d+/);
+    const sinf = sinfMatch ? sinfMatch[0] : '6';
+    const rawA = item.a !== undefined ? item.a : (item.ans !== undefined ? item.ans : item.togri);
+    let a = Number(rawA);
+    if (Number.isNaN(a)) {
+      const mapIdx = { A: 0, B: 1, C: 2, D: 3 };
+      a = mapIdx[String(rawA || '').trim().toUpperCase()] ?? 0;
+    }
+    return {
+      id: item.id !== undefined ? item.id : `${defTuri || 'mavzu'}_${sinf}_${idx}`,
+      sinf,
+      mavzu: String(item.mavzu || item.topic || defTopic || `${Math.floor(idx / 50) + 1}-mavzu`),
+      turi: item.turi || defTuri || 'mavzu',
+      q: item.q || item.question || item.savol || '',
+      matn: item.matn || '',
+      qismlar: item.qismlar || [],
+      image: item.image || item.rasm || '',
+      o: item.o || item.options || item.variantlar || [],
+      a,
+      openParts: normalizeOpenParts(item),
+      izoh: item.izoh || ''
+    };
+  }
+
   async function loadDatabases() {
     try {
       const kRes = await fetch('kutubxona/katalog.dat?v=' + Date.now());
@@ -759,31 +762,82 @@
           sinf: b.sinf || 'Maktab darsligi',
           jami_sahifa: Number(b.jami_sahifa || b.pages || b.betlar || 1),
           papka: b.papka || b.folder || `kutubxona/kitob_${i + 1}`,
-          bolim: b.bolim || 'maktab'
+          bolim: b.bolim || 'maktab',
+          muallif: b.muallif || ''
         }));
       }
-    } catch (e) {}
+    } catch {}
 
     try {
       const qRes = await fetch('questions.dat?v=' + Date.now());
       if (qRes.ok) {
         const rawQ = parseDatUniversal(await qRes.text());
         const arr = Array.isArray(rawQ) ? rawQ : (rawQ.questions || rawQ.items || []);
-        ALL_QUESTIONS = arr.map((item, idx) => ({
-          id: item.id !== undefined ? item.id : idx,
-          sinf: '6',
-          mavzu: item.mavzu || `${Math.floor(idx / 50) + 1}-mavzu`,
-          turi: 'mavzu',
-          q: item.q || item.question || item.savol || '',
-          matn: item.matn || '',
-          qismlar: item.qismlar || [],
-          o: item.o || item.options || item.variantlar || [],
-          a: item.a !== undefined ? item.a : (item.ans !== undefined ? item.ans : item.togri),
-          izoh: item.izoh || ''
-        }));
+        ALL_QUESTIONS = arr.map((item, idx) => normalizeQuestion(item, idx, '6', '', 'mavzu'));
       }
-    } catch (e) {}
+    } catch {}
 
+    for (const aiPath of ['kutubxona/ai_baza.json', 'kutubxona/ai_baza.dat']) {
+      try {
+        const aRes = await fetch(aiPath + '?v=' + Date.now());
+        if (aRes.ok) {
+          const parsed = parseDatUniversal(await aRes.text());
+          const arr = Array.isArray(parsed) ? parsed : (parsed.items || parsed.entries || parsed.data || []);
+          if (arr.length) {
+            AI_BASE = arr.map((x, i) => ({
+              id: x.id || `ai_${i}`,
+              sarlavha: x.sarlavha || x.kitob || x.title || 'Tasdiqlangan darslik',
+              sinf: x.sinf || 'Umumiy',
+              muallif: x.muallif || '',
+              sahifa: x.sahifa || x.bet || x.page || 1,
+              mavzu: x.mavzu || x.topic || '',
+              matn: x.matn || x.text || x.content || '',
+              kalit_sozlar: x.kalit_sozlar || []
+            }));
+            break;
+          }
+        }
+      } catch {}
+    }
+
+    for (const mfPath of ['sertifikat_testlari/manifest.json', 'sertifikat_testlari/manifest.dat']) {
+      try {
+        const mRes = await fetch(mfPath + '?v=' + Date.now());
+        if (mRes.ok) {
+          const parsed = parseDatUniversal(await mRes.text());
+          const entries = Array.isArray(parsed) ? parsed : (parsed.tests || parsed.items || parsed.files || []);
+          if (entries.length) {
+            CERT_EXAMS = [];
+            ATTEST_EXAMS = [];
+            for (const ent of entries) {
+              const fileRel = typeof ent === 'string' ? ent : (ent.file || ent.fayl || '');
+              if (!fileRel) continue;
+              const fullUrl = fileRel.startsWith('sertifikat_testlari/') ? fileRel : `sertifikat_testlari/${fileRel}`;
+              try {
+                const fRes = await fetch(fullUrl + '?v=' + Date.now());
+                if (!fRes.ok) continue;
+                const fRaw = parseDatUniversal(await fRes.text());
+                const qArr = Array.isArray(fRaw) ? fRaw : (fRaw.questions || fRaw.savollar || fRaw.items || []);
+                const meta = (!Array.isArray(fRaw) && fRaw) ? fRaw : {};
+                const title = (typeof ent === 'object' && (ent.title || ent.sarlavha)) || meta.title || meta.sarlavha || fileRel.replace(/\.(json|dat)$/i, '');
+                const isAtt = (typeof ent === 'object' && (ent.category === 'attestatsiya' || ent.turi === 'attestatsiya')) ||
+                              title.toLowerCase().includes('attestatsiya') || fileRel.toLowerCase().includes('attestatsiya');
+                const cat = isAtt ? 'attestatsiya' : 'sertifikat';
+                const questions = qArr.map((qItem, qi) => normalizeQuestion(qItem, qi, ent.sinf || '10', title, cat));
+                const explicitTime = (typeof ent === 'object' && (ent.timeLimit ?? ent.vaqt)) ?? meta.timeLimit ?? meta.vaqt;
+                const timeLimit = typeof explicitTime === 'number' ? (explicitTime > 0 ? explicitTime : 0) : (questions.length > 45 ? 0 : 5400);
+                const pkg = { id: (typeof ent === 'object' && ent.id) || fileRel.replace(/[^a-zA-Z0-9]+/g, '_'), title, category: cat, sinf: ent.sinf || '', timeLimit, questions };
+                if (cat === 'attestatsiya') ATTEST_EXAMS.push(pkg); else CERT_EXAMS.push(pkg);
+              } catch {}
+            }
+            break;
+          }
+        }
+      } catch {}
+    }
+
+    initUstozAiChat();
+    await pullCloudSync();
     updateUI();
     renderFanRoot();
     renderTestRoot();
@@ -799,21 +853,88 @@
     return { g: 'C', idx: 0, title: 'Boshlovchi' };
   }
 
-  /* ================= 4. REALISTIC ROAD & UI SYNC ================= */
+  function formatExactDateTime(iso) {
+    const d = new Date(iso);
+    if (Number.isNaN(d.getTime())) return '—';
+    return `${String(d.getDate()).padStart(2,'0')}.${String(d.getMonth()+1).padStart(2,'0')}.${d.getFullYear()} ${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`;
+  }
+
+  /* ================= 4. CLOUD SYNC (FIREBASE RTDB REST + LOCALSTORAGE) ================= */
+  async function pullCloudSync() {
+    if (!FIREBASE_DB_URL) return;
+    try {
+      const res = await fetch(`${FIREBASE_DB_URL}/tarix_radar.json?t=${Date.now()}`);
+      if (!res.ok) return;
+      const data = await res.json();
+      if (!data) return;
+      if (Array.isArray(data.allowedIds)) {
+        ALLOWED_IDS = Array.from(new Set([ADMIN_ID, ...data.allowedIds.map(Number).filter(Boolean)]));
+        localStorage.setItem('tp_allowed_ids', JSON.stringify(ALLOWED_IDS));
+      }
+      if (Array.isArray(data.blockedIds)) {
+        BLOCKED_IDS = Array.from(new Set(data.blockedIds.map(Number).filter(id => id && id !== ADMIN_ID)));
+        localStorage.setItem('tp_blocked_ids', JSON.stringify(BLOCKED_IDS));
+      }
+      if (data.roster && typeof data.roster === 'object') {
+        const localR = JSON.parse(localStorage.getItem('tp_roster') || '[]');
+        const map = new Map(localR.map(u => [u.id, u]));
+        Object.values(data.roster).forEach(u => { if (u && u.id) map.set(Number(u.id), u); });
+        localStorage.setItem('tp_roster', JSON.stringify(Array.from(map.values())));
+      }
+      checkSecurity();
+    } catch {}
+  }
+
+  async function syncTelemetry(name, photo, grade) {
+    if (!currentUserId) return;
+    let roster = JSON.parse(localStorage.getItem('tp_roster') || '[]');
+    const now = new Date();
+    const nowStr = now.toLocaleTimeString('uz-UZ', { hour: '2-digit', minute: '2-digit' });
+    const todayKey = now.toISOString().slice(0, 10);
+    const idx = roster.findIndex(u => u.id === currentUserId);
+    const record = {
+      id: currentUserId,
+      name,
+      firstName: tgUser ? tgUser.first_name : '',
+      lastName: tgUser ? tgUser.last_name : '',
+      photo,
+      xp: state.xp,
+      grade,
+      total: state.total,
+      mastered: state.mastered,
+      loginAt: SESSION_LOGIN_ISO,
+      lastSeenAt: now.toISOString(),
+      lastDate: todayKey,
+      lastTime: nowStr,
+      activeSection: activeContext.section,
+      activeGrade: activeContext.grade,
+      activeTopic: activeContext.topic,
+      fastFlag: state.fastFlag || false,
+      blocked: BLOCKED_IDS.includes(currentUserId),
+      topicResults: state.topicResults || {}
+    };
+    if (idx >= 0) roster[idx] = record; else roster.push(record);
+    localStorage.setItem('tp_roster', JSON.stringify(roster));
+
+    if (FIREBASE_DB_URL) {
+      try {
+        await fetch(`${FIREBASE_DB_URL}/tarix_radar/roster/${currentUserId}.json`, {
+          method: 'PUT',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(record)
+        });
+      } catch {}
+    }
+  }
+
+  /* ================= 5. REALISTIC ROAD & UI SYNC ================= */
   function updateWavyRoad(avHTML) {
-    const coords = [
-      { x: 16, y: 52 },
-      { x: 92, y: 44 },
-      { x: 168, y: 50 },
-      { x: 244, y: 46 },
-      { x: 304, y: 48 }
-    ];
+    const coords = [{ x: 16, y: 52 }, { x: 92, y: 44 }, { x: 168, y: 50 }, { x: 244, y: 46 }, { x: 304, y: 48 }];
     let stageIdx = 0;
     if (state.mastered >= 800) stageIdx = 4;
     else if (state.mastered >= 500) stageIdx = 3;
     else if (state.mastered >= 200) stageIdx = 2;
     else if (state.mastered >= 20) stageIdx = 1;
-    else stageIdx = 0;
 
     const segPaths = [
       '',
@@ -823,17 +944,14 @@
       'M 16 52 C 52 66, 68 42, 92 44 C 122 46, 140 58, 168 50 C 196 42, 216 36, 244 46 C 268 54, 286 52, 304 48'
     ];
     document.getElementById('road-path-done').setAttribute('d', segPaths[stageIdx] || '');
-
-    const nodesG = document.getElementById('road-svg-nodes');
-    nodesG.innerHTML = coords.map((pt, i) => {
+    document.getElementById('road-svg-nodes').innerHTML = coords.map((pt, i) => {
       if (i < stageIdx) {
         return `<circle cx="${pt.x}" cy="${pt.y}" r="8" fill="#34D399" stroke="#FFFFFF" stroke-width="2" />
                 <text x="${pt.x}" y="${pt.y + 3.5}" text-anchor="middle" fill="#064E3B" font-size="10" font-weight="900">✓</text>`;
       } else if (i === stageIdx) {
         return `<circle cx="${pt.x}" cy="${pt.y}" r="7" fill="#FFFFFF" stroke="#34D399" stroke-width="3" />`;
-      } else {
-        return `<circle cx="${pt.x}" cy="${pt.y}" r="6.5" fill="#064E3B" stroke="rgba(255,255,255,0.5)" stroke-width="2.5" />`;
       }
+      return `<circle cx="${pt.x}" cy="${pt.y}" r="6.5" fill="#064E3B" stroke="rgba(255,255,255,0.5)" stroke-width="2.5" />`;
     }).join('');
 
     const curr = coords[stageIdx];
@@ -841,17 +959,18 @@
     pin.style.left = ((curr.x / 320) * 100).toFixed(1) + '%';
     pin.style.top = ((curr.y / 78) * 100 - 8).toFixed(1) + '%';
     document.getElementById('pin-avatar-inner').innerHTML = avHTML;
-
-    const lbls = document.querySelectorAll('#road-labels span');
-    lbls.forEach((sp, i) => sp.classList.toggle('active-lbl', i === stageIdx));
+    document.querySelectorAll('#road-labels span').forEach((sp, i) => sp.classList.toggle('active-lbl', i === stageIdx));
   }
 
   function updateUI() {
-    const fullName = tgUser ? [tgUser.first_name, tgUser.last_name].filter(Boolean).join(' ') : 'Jamshid';
+    const fullName = tgUser ? [tgUser.first_name, tgUser.last_name].filter(Boolean).join(' ') : 'Foydalanuvchi';
     const photo = tgUser && tgUser.photo_url ? tgUser.photo_url : '';
-    const initials = fullName.split(' ').map(w => w[0]).join('').slice(0, 2).toUpperCase();
+    const initials = fullName.split(' ').filter(Boolean).map(w => w[0]).join('').slice(0, 2).toUpperCase() || 'TP';
 
-    const dateStr = new Date().toLocaleDateString('uz-UZ', { weekday: 'long', day: 'numeric', month: 'long' });
+    const uzDays = ['Yakshanba','Dushanba','Seshanba','Chorshanba','Payshanba','Juma','Shanba'];
+    const uzMonths = ['yanvar','fevral','mart','aprel','may','iyun','iyul','avgust','sentabr','oktabr','noyabr','dekabr'];
+    const nd = new Date();
+    const dateStr = `${uzDays[nd.getDay()]}, ${nd.getDate()}-${uzMonths[nd.getMonth()]}`;
     document.getElementById('user-sub').innerText = `${fullName} • ${dateStr}`;
     document.getElementById('prof-name').innerText = fullName;
     document.getElementById('prof-id').innerText = `Telegram ID: ${currentUserId} ${currentUserId === ADMIN_ID ? '(Bosh Ustoz)' : ''}`;
@@ -861,9 +980,9 @@
     document.getElementById('prof-avatar').innerHTML = avHTML;
     updateWavyRoad(avHTML);
 
-    const totalQ = ALL_QUESTIONS.length || 1000;
-    const pct = Math.min(100, Math.round((state.mastered / totalQ) * 100));
-    const acc = state.total > 0 ? Math.round(((state.total - state.wrong.length) / state.total) * 100) : 0;
+    const totalQ = ALL_QUESTIONS.length + CERT_EXAMS.reduce((s,e)=>s+e.questions.length,0) + ATTEST_EXAMS.reduce((s,e)=>s+e.questions.length,0);
+    const pct = totalQ > 0 ? Math.min(100, Math.round((state.mastered / totalQ) * 100)) : 0;
+    const acc = state.total > 0 ? Math.max(0, Math.round(((state.total - state.wrong.length) / state.total) * 100)) : 0;
     const gradeObj = calcGrade(state.xp);
 
     document.getElementById('st-mastered').innerText = state.mastered;
@@ -878,36 +997,14 @@
     document.getElementById('wrong-count-lbl').innerText = `${state.wrong.length} ta xato yig‘ilgan`;
 
     if (LIB_CATALOG.length) document.getElementById('dash-book-cnt').innerText = `${LIB_CATALOG.length} ta darslik va qo‘llanmalar`;
-    if (ALL_QUESTIONS.length) document.getElementById('dash-test-cnt').innerText = `6-sinf bazasi (${ALL_QUESTIONS.length} ta savol)`;
+    if (ALL_QUESTIONS.length) document.getElementById('dash-test-cnt').innerText = `${ALL_QUESTIONS.length}+ mavzulashtirilgan & sertifikat savollari`;
 
-    const steps = document.querySelectorAll('#grade-bars .g-step');
-    steps.forEach((el, i) => el.classList.toggle('active', i <= gradeObj.idx));
-
+    document.querySelectorAll('#grade-bars .g-step').forEach((el, i) => el.classList.toggle('active', i <= gradeObj.idx));
     syncTelemetry(fullName, photo, gradeObj.g);
     if (currentUserId === ADMIN_ID) renderTeacherRadar();
   }
 
-  function syncTelemetry(name, photo, grade) {
-    let roster = JSON.parse(localStorage.getItem('tp_roster') || '[]');
-    const nowStr = new Date().toLocaleTimeString('uz-UZ', { hour: '2-digit', minute: '2-digit' });
-    const todayKey = new Date().toISOString().slice(0, 10);
-    const idx = roster.findIndex(u => u.id === currentUserId);
-    const record = {
-      id: currentUserId,
-      name,
-      photo,
-      xp: state.xp,
-      grade,
-      total: state.total,
-      lastDate: todayKey,
-      lastTime: nowStr,
-      fastFlag: state.fastFlag || false
-    };
-    if (idx >= 0) roster[idx] = record; else roster.push(record);
-    localStorage.setItem('tp_roster', JSON.stringify(roster));
-  }
-
-  /* ================= 5. NAVIGATION ================= */
+  /* ================= 6. NAVIGATION ================= */
   function switchTab(tab) {
     document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
     document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
@@ -916,187 +1013,94 @@
     if (tab === 'fan') renderFanRoot();
     if (tab === 'test') renderTestRoot();
     if (tab === 'oquvchilar') renderStudents();
+    if (tab === 'ustoz_ai') initUstozAiChat();
+    if (tab === 'profil' && currentUserId === ADMIN_ID) {
+      pullCloudSync().then(renderTeacherRadar);
+    }
   }
 
-  /* ================= 6. FAN SECTION (STRICT GRADE & EDITION SORTING) ================= */
-  function extractGradeNum(book) {
-    const m = String(book.sinf || book.sarlavha).match(/\b(5|6|7|8|9|10|11)\b/);
-    return m ? m[1] : '';
-  }
-
-  function extractYearNum(book) {
-    const m = String(book.sarlavha).match(/\b(20\d{2})\b/);
-    return m ? Number(m[1]) : 9999;
-  }
-
-  function isJahonBook(book) {
-    return String(book.sarlavha).toLowerCase().includes('jahon');
-  }
+  /* ================= 7. FAN & READER ================= */
+  function extractGradeNum(book) { const m = String(book.sinf || book.sarlavha).match(/\b(5|6|7|8|9|10|11)\b/); return m ? m[1] : ''; }
+  function extractYearNum(book) { const m = String(book.sarlavha).match(/\b(20\d{2})\b/); return m ? Number(m[1]) : 9999; }
+  function isJahonBook(book) { return String(book.sarlavha).toLowerCase().includes('jahon'); }
 
   function renderFanRoot() {
     const maktabBooks = LIB_CATALOG.filter(b => !b.bolim || b.bolim === 'maktab');
-    const c = document.getElementById('fan-container');
-    c.innerHTML = `
+    document.getElementById('fan-container').innerHTML = `
       <div class="list-item" onclick="renderMaktabGrades()">
-        <div class="list-left">
-          <div class="list-badge">🏫</div>
-          <div class="list-info">
-            <h4>1. Maktab darsliklari</h4>
-            <span>5–11-sinflar kesimida (${maktabBooks.length} ta kitob)</span>
-          </div>
-        </div>
-        <span>›</span>
+        <div class="list-left"><div class="list-badge">🏫</div><div class="list-info"><h4>1. Maktab darsliklari</h4><span>5–11-sinflar kesimida (${maktabBooks.length} ta kitob)</span></div></div><span>›</span>
       </div>
       <div class="list-item" onclick="renderOliyMenu()">
-        <div class="list-left">
-          <div class="list-badge">🎓</div>
-          <div class="list-info">
-            <h4>2. Oliy ta'lim darsliklari</h4>
-            <span>Jahon tarixi va O‘zbekiston tarixi</span>
-          </div>
-        </div>
-        <span>›</span>
+        <div class="list-left"><div class="list-badge">🎓</div><div class="list-info"><h4>2. Oliy ta'lim darsliklari</h4><span>Jahon tarixi va O‘zbekiston tarixi</span></div></div><span>›</span>
       </div>
       <div class="list-item" onclick="renderQollanmaMenu()">
-        <div class="list-left">
-          <div class="list-badge">📘</div>
-          <div class="list-info">
-            <h4>3. Qo‘llanmalar</h4>
-            <span>6–11-sinflar kesimida va Umumiy qo‘llanmalar</span>
-          </div>
-        </div>
-        <span>›</span>
-      </div>
-    `;
+        <div class="list-left"><div class="list-badge">📘</div><div class="list-info"><h4>3. Qo‘llanmalar</h4><span>6–11-sinflar kesimida va Umumiy qo‘llanmalar</span></div></div><span>›</span>
+      </div>`;
   }
 
   function renderMaktabGrades() {
     const grades = ['5', '6', '7', '8', '9', '10', '11'];
     const maktabBooks = LIB_CATALOG.filter(b => !b.bolim || b.bolim === 'maktab');
-    const c = document.getElementById('fan-container');
-    c.innerHTML = `<div class="back-bar"><button class="btn-back" onclick="renderFanRoot()">← Orqaga</button><b>Maktab darsliklari (5–11-sinf)</b></div>` +
+    document.getElementById('fan-container').innerHTML =
+      `<div class="back-bar"><button class="btn-back" onclick="renderFanRoot()">← Orqaga</button><b>Maktab darsliklari (5–11-sinf)</b></div>` +
       grades.map(g => {
         const cnt = maktabBooks.filter(b => extractGradeNum(b) === g).length;
-        return `
-          <div class="list-item" onclick="renderGradeBooks('${g}')">
-            <div class="list-left">
-              <div class="list-badge">${g}</div>
-              <div class="list-info">
-                <h4>${g}-sinf darsliklari</h4>
-                <span>${cnt > 0 ? cnt + ' ta darslik (Eski va yangi nashrlar)' : 'Tez orada yuklanadi'}</span>
-              </div>
-            </div>
-            <span>›</span>
-          </div>`;
+        return `<div class="list-item" onclick="renderGradeBooks('${g}')"><div class="list-left"><div class="list-badge">${g}</div><div class="list-info"><h4>${g}-sinf darsliklari</h4><span>${cnt > 0 ? cnt + ' ta darslik' : 'Tez orada yuklanadi'}</span></div></div><span>›</span></div>`;
       }).join('');
   }
 
   function renderGradeBooks(grade) {
     const maktabBooks = LIB_CATALOG.filter(b => (!b.bolim || b.bolim === 'maktab') && extractGradeNum(b) === String(grade));
-    maktabBooks.sort((a, b) => {
-      const yA = extractYearNum(a);
-      const yB = extractYearNum(b);
-      if (yA !== yB) return yA - yB;
-      const jA = isJahonBook(a) ? 0 : 1;
-      const jB = isJahonBook(b) ? 0 : 1;
-      return jA - jB;
-    });
-
-    const c = document.getElementById('fan-container');
-    c.innerHTML = `<div class="back-bar"><button class="btn-back" onclick="renderMaktabGrades()">← Sinflar</button><b>${grade}-sinf darsliklari (${maktabBooks.length} ta)</b></div>` +
+    maktabBooks.sort((a, b) => (extractYearNum(a) - extractYearNum(b)) || ((isJahonBook(a)?0:1) - (isJahonBook(b)?0:1)));
+    document.getElementById('fan-container').innerHTML =
+      `<div class="back-bar"><button class="btn-back" onclick="renderMaktabGrades()">← Sinflar</button><b>${grade}-sinf darsliklari (${maktabBooks.length} ta)</b></div>` +
       (maktabBooks.length ? maktabBooks.map((b, i) => `
         <div class="list-item" onclick="openBook(${LIB_CATALOG.indexOf(b)})">
-          <div class="list-left">
-            <div class="list-badge">${i + 1}</div>
-            <div class="list-info"><h4>${b.sarlavha}</h4><span>${b.jami_sahifa} bet • HD nusxa</span></div>
-          </div>
-          <span>Ochish ›</span>
+          <div class="list-left"><div class="list-badge">${i + 1}</div><div class="list-info"><h4>${b.sarlavha}</h4><span>${b.jami_sahifa} bet • HD nusxa</span></div></div><span>Ochish ›</span>
         </div>`).join('') : `<div class="card" style="cursor:default;"><h3>Tez orada</h3><p>${grade}-sinf darsliklari tez orada yuklanadi.</p></div>`);
   }
 
   function renderOliyMenu() {
-    const c = document.getElementById('fan-container');
-    c.innerHTML = `
+    document.getElementById('fan-container').innerHTML = `
       <div class="back-bar"><button class="btn-back" onclick="renderFanRoot()">← Orqaga</button><b>Oliy ta'lim darsliklari</b></div>
-      <div class="list-item" onclick="renderFilteredBooks('oliy', 'jahon', 'Jahon tarixi (Oliy ta\\'lim)')">
-        <div class="list-left"><div class="list-badge">🌍</div><div class="list-info"><h4>1. Jahon tarixi</h4><span>Oliy ta'lim o‘quv qo‘llanma va darsliklari</span></div></div><span>›</span>
-      </div>
-      <div class="list-item" onclick="renderFilteredBooks('oliy', 'uzb', 'O‘zbekiston tarixi (Oliy ta\\'lim)')">
-        <div class="list-left"><div class="list-badge">🇺🇿</div><div class="list-info"><h4>2. O‘zbekiston tarixi</h4><span>Oliy ta'lim o‘quv qo‘llanma va darsliklari</span></div></div><span>›</span>
-      </div>
-    `;
+      <div class="list-item" onclick="renderFilteredBooks('oliy', 'jahon', 'Jahon tarixi (Oliy ta\\'lim)')"><div class="list-left"><div class="list-badge">🌍</div><div class="list-info"><h4>1. Jahon tarixi</h4><span>Oliy ta'lim o‘quv qo‘llanma va darsliklari</span></div></div><span>›</span></div>
+      <div class="list-item" onclick="renderFilteredBooks('oliy', 'uzb', 'O‘zbekiston tarixi (Oliy ta\\'lim)')"><div class="list-left"><div class="list-badge">🇺🇿</div><div class="list-info"><h4>2. O‘zbekiston tarixi</h4><span>Oliy ta'lim o‘quv qo‘llanma va darsliklari</span></div></div><span>›</span></div>`;
   }
 
   function renderQollanmaMenu() {
     const sinflar = ['6', '7', '8', '9', '10', '11'];
-    const c = document.getElementById('fan-container');
-    c.innerHTML = `<div class="back-bar"><button class="btn-back" onclick="renderFanRoot()">← Orqaga</button><b>Qo‘llanmalar</b></div>` +
-      sinflar.map(s => `
-        <div class="list-item" onclick="renderFilteredBooks('qollanma', '${s}', '${s}-sinf qo‘llanmalari')">
-          <div class="list-left"><div class="list-badge">${s}</div><div class="list-info"><h4>${s}-sinf qo‘llanmasi</h4><span>Mavzulashtirilgan tayanch qo‘llanma</span></div></div><span>›</span>
-        </div>`).join('') +
-      `<div class="list-item" onclick="renderFilteredBooks('qollanma', 'umumiy', 'Umumiy qo‘llanmalar')">
-        <div class="list-left"><div class="list-badge">📚</div><div class="list-info"><h4>Umumiy qo‘llanmalar</h4><span>Xronologiya, atamalar va jadvallar</span></div></div><span>›</span>
-      </div>`;
+    document.getElementById('fan-container').innerHTML =
+      `<div class="back-bar"><button class="btn-back" onclick="renderFanRoot()">← Orqaga</button><b>Qo‘llanmalar</b></div>` +
+      sinflar.map(s => `<div class="list-item" onclick="renderFilteredBooks('qollanma', '${s}', '${s}-sinf qo‘llanmalari')"><div class="list-left"><div class="list-badge">${s}</div><div class="list-info"><h4>${s}-sinf qo‘llanmasi</h4><span>Mavzulashtirilgan tayanch qo‘llanma</span></div></div><span>›</span></div>`).join('') +
+      `<div class="list-item" onclick="renderFilteredBooks('qollanma', 'umumiy', 'Umumiy qo‘llanmalar')"><div class="list-left"><div class="list-badge">📚</div><div class="list-info"><h4>Umumiy qo‘llanmalar</h4><span>Xronologiya, atamalar va jadvallar</span></div></div><span>›</span></div>`;
   }
 
   function renderFilteredBooks(bolim, sub, title) {
     const books = LIB_CATALOG.filter(b => b.bolim === bolim && String(b.sinf) === String(sub));
-    const c = document.getElementById('fan-container');
-    c.innerHTML = `<div class="back-bar"><button class="btn-back" onclick="renderFanRoot()">← Orqaga</button><b>${title}</b></div>` +
+    document.getElementById('fan-container').innerHTML =
+      `<div class="back-bar"><button class="btn-back" onclick="renderFanRoot()">← Orqaga</button><b>${title}</b></div>` +
       (books.length ? books.map((b, i) => `
-        <div class="list-item" onclick="openBook(${LIB_CATALOG.indexOf(b)})">
-          <div class="list-left"><div class="list-badge">${i + 1}</div><div class="list-info"><h4>${b.sarlavha}</h4><span>${b.jami_sahifa} bet</span></div></div><span>Ochish ›</span>
-        </div>`).join('') : `<div class="card" style="cursor:default;"><h3>Tez orada</h3><p>Ushbu bo‘limga materiallar tez orada yuklanadi.</p></div>`);
+        <div class="list-item" onclick="openBook(${LIB_CATALOG.indexOf(b)})"><div class="list-left"><div class="list-badge">${i + 1}</div><div class="list-info"><h4>${b.sarlavha}</h4><span>${b.jami_sahifa} bet</span></div></div><span>Ochish ›</span></div>`).join('') : `<div class="card" style="cursor:default;"><h3>Tez orada</h3><p>Ushbu bo‘limga materiallar tez orada yuklanadi.</p></div>`);
   }
 
-  /* ================= 7. FAST CDN BOOK READER + JUMP-FREE ZOOM + 1:1 SCRUBBER ================= */
   let observer = null;
-  function getPageUrl(folder, p) {
-    return `${CDN_BASE}${folder}/${p}.jpg`;
-  }
-
+  function getPageUrl(folder, p) { return `${CDN_BASE}${folder}/${p}.jpg`; }
   function handlePageImgError(img, folder, p) {
     const step = parseInt(img.dataset.retry || '0', 10);
     const pad3 = String(p).padStart(3, '0');
-    const candidates = [
-      `${CDN_BASE}${folder}/${p}.JPG`,
-      `${CDN_BASE}${folder}/${p}.jpeg`,
-      `${CDN_BASE}${folder}/${p}.png`,
-      `${CDN_BASE}${folder}/${pad3}.jpg`,
-      `${folder}/${p}.jpg`,
-      `${folder}/${p}.JPG`
-    ];
-    if (step < candidates.length) {
-      img.dataset.retry = String(step + 1);
-      img.src = candidates[step];
-    } else {
-      img.style.display = 'none';
-      const lbl = img.parentElement.querySelector('.page-loader-txt');
-      if (lbl) lbl.textContent = `${p}-bet fayli topilmadi`;
-    }
+    const cands = [`${CDN_BASE}${folder}/${p}.JPG`, `${CDN_BASE}${folder}/${p}.jpeg`, `${CDN_BASE}${folder}/${p}.png`, `${CDN_BASE}${folder}/${pad3}.jpg`, `${folder}/${p}.jpg`, `${folder}/${p}.JPG`];
+    if (step < cands.length) { img.dataset.retry = String(step + 1); img.src = cands[step]; }
+    else { img.style.display = 'none'; const lbl = img.parentElement.querySelector('.page-loader-txt'); if (lbl) lbl.textContent = `${p}-bet fayli topilmadi`; }
   }
-
-  function loadSheetImage(sheet) {
-    if (!sheet) return;
-    const img = sheet.querySelector('img');
-    if (img && img.dataset.src && !img.src) {
-      img.src = img.dataset.src;
-    }
-  }
-
-  function openBook(idx) {
-    const book = LIB_CATALOG[idx];
-    if (!book) return;
+  function loadSheetImage(sheet) { if (!sheet) return; const img = sheet.querySelector('img'); if (img && img.dataset.src && !img.src) img.src = img.dataset.src; }
+  function openBook(idx, jumpPage = 1) {
+    const book = LIB_CATALOG[idx]; if (!book) return;
     activeBookTotal = book.jami_sahifa;
     activeBookFolder = book.papka.startsWith('kutubxona/') ? book.papka : 'kutubxona/' + book.papka;
-    currentReaderPage = 1;
-
+    currentReaderPage = jumpPage;
     document.getElementById('reader-title').innerText = book.sarlavha;
     const scroll = document.getElementById('reader-scroll');
-    scroll.innerHTML = '';
-    zoomPct = 100;
-
+    scroll.innerHTML = ''; zoomPct = 100;
     if (observer) observer.disconnect();
     observer = new IntersectionObserver(entries => {
       if (isScrubbing) return;
@@ -1104,33 +1108,24 @@
         if (en.isIntersecting) {
           loadSheetImage(en.target);
           const pNum = Number(en.target.dataset.page);
-          if (pNum) {
-            loadSheetImage(document.querySelector(`.book-sheet[data-page="${pNum + 1}"]`));
-            loadSheetImage(document.querySelector(`.book-sheet[data-page="${pNum + 2}"]`));
-          }
+          if (pNum) { loadSheetImage(document.querySelector(`.book-sheet[data-page="${pNum + 1}"]`)); loadSheetImage(document.querySelector(`.book-sheet[data-page="${pNum + 2}"]`)); }
         }
       });
     }, { root: scroll, rootMargin: '800px 0px' });
-
     for (let p = 1; p <= activeBookTotal; p++) {
       const sheet = document.createElement('div');
-      sheet.className = 'book-sheet';
-      sheet.dataset.page = p;
+      sheet.className = 'book-sheet'; sheet.dataset.page = p;
       const src = getPageUrl(activeBookFolder, p);
-      const initialSrcAttr = p <= 5 ? `src="${src}"` : `data-src="${src}"`;
-      sheet.innerHTML = `
-        <div class="sheet-head"><span>${p}-bet</span></div>
-        <img ${initialSrcAttr} alt="${p}-bet" onload="this.nextElementSibling.style.display='none'" onerror="handlePageImgError(this, '${activeBookFolder}', ${p})">
-        <span class="page-loader-txt">${p}-bet yuklanmoqda...</span>
-      `;
-      scroll.appendChild(sheet);
-      observer.observe(sheet);
+      const initialSrcAttr = Math.abs(p - jumpPage) <= 3 ? `src="${src}"` : `data-src="${src}"`;
+      sheet.innerHTML = `<div class="sheet-head"><span>${p}-bet</span></div><img ${initialSrcAttr} alt="${p}-bet" onload="this.nextElementSibling.style.display='none'" onerror="handlePageImgError(this, '${activeBookFolder}', ${p})"><span class="page-loader-txt">${p}-bet yuklanmoqda...</span>`;
+      scroll.appendChild(sheet); observer.observe(sheet);
     }
-    scroll.scrollTop = 0;
-    updateScrubberPos(1);
     document.getElementById('reader-view').classList.add('open');
+    updateScrubberPos(jumpPage);
+    if (jumpPage > 1) {
+      setTimeout(() => { const el = document.querySelector(`.book-sheet[data-page="${jumpPage}"]`); if (el) scroll.scrollTop = el.offsetTop - 10; }, 50);
+    } else scroll.scrollTop = 0;
   }
-
   const readerScrollEl = document.getElementById('reader-scroll');
   readerScrollEl.addEventListener('scroll', () => {
     if (isScrubbing) return;
@@ -1145,164 +1140,181 @@
       }
     }
   });
-
   function updateScrubberPos(page) {
     currentReaderPage = page;
-    const wrap = document.getElementById('pdf-scrubber-wrap');
-    const pill = document.getElementById('scrub-pill');
-    pill.textContent = `${page} / ${activeBookTotal}`;
+    document.getElementById('scrub-pill').textContent = `${page} / ${activeBookTotal}`;
     const ratio = activeBookTotal > 1 ? (page - 1) / (activeBookTotal - 1) : 0;
-    const topPct = 15 + ratio * 68;
-    wrap.style.top = `${topPct}%`;
+    document.getElementById('pdf-scrubber-wrap').style.top = `${15 + ratio * 68}%`;
   }
-
   const scrubberWrap = document.getElementById('pdf-scrubber-wrap');
-  scrubberWrap.addEventListener('touchstart', e => {
-    isScrubbing = true;
-  }, { passive: true });
-
+  scrubberWrap.addEventListener('touchstart', () => { isScrubbing = true; }, { passive: true });
   scrubberWrap.addEventListener('touchmove', e => {
     e.preventDefault();
-    const touch = e.touches[0];
-    const vh = window.innerHeight;
+    const touch = e.touches[0], vh = window.innerHeight;
     const ratio = Math.max(0, Math.min(1, (touch.clientY - vh * 0.15) / (vh * 0.68)));
     const targetPage = Math.max(1, Math.min(activeBookTotal, Math.round(1 + ratio * (activeBookTotal - 1))));
     updateScrubberPos(targetPage);
     const el = document.querySelector(`.book-sheet[data-page="${targetPage}"]`);
-    if (el) {
-      loadSheetImage(el);
-      loadSheetImage(document.querySelector(`.book-sheet[data-page="${targetPage + 1}"]`));
-      readerScrollEl.scrollTop = el.offsetTop - 10;
-    }
+    if (el) { loadSheetImage(el); loadSheetImage(document.querySelector(`.book-sheet[data-page="${targetPage + 1}"]`)); readerScrollEl.scrollTop = el.offsetTop - 10; }
   }, { passive: false });
-
-  scrubberWrap.addEventListener('touchend', () => {
-    setTimeout(() => { isScrubbing = false; }, 120);
-  });
-
-  function closeReader() {
-    document.getElementById('reader-view').classList.remove('open');
-    if (observer) observer.disconnect();
-  }
-
+  scrubberWrap.addEventListener('touchend', () => { setTimeout(() => { isScrubbing = false; }, 120); });
+  function closeReader() { document.getElementById('reader-view').classList.remove('open'); if (observer) observer.disconnect(); }
   function zoomBook(delta) {
     const newZoom = Math.max(70, Math.min(220, zoomPct + delta));
     if (newZoom === zoomPct) return;
-
     const anchorSheet = document.querySelector(`.book-sheet[data-page="${currentReaderPage}"]`);
-    const offsetInsideSheet = anchorSheet ? Math.max(0, readerScrollEl.scrollTop - anchorSheet.offsetTop) : 0;
-    const ratioInsideSheet = (anchorSheet && anchorSheet.offsetHeight > 0) ? (offsetInsideSheet / anchorSheet.offsetHeight) : 0;
-
+    const offsetInside = anchorSheet ? Math.max(0, readerScrollEl.scrollTop - anchorSheet.offsetTop) : 0;
+    const ratio = (anchorSheet && anchorSheet.offsetHeight > 0) ? (offsetInside / anchorSheet.offsetHeight) : 0;
     zoomPct = newZoom;
     document.querySelectorAll('.book-sheet').forEach(s => {
-      if (zoomPct === 100) {
-        s.style.width = '100%';
-        s.style.maxWidth = '680px';
-      } else {
-        s.style.maxWidth = 'none';
-        s.style.width = zoomPct + '%';
-      }
+      if (zoomPct === 100) { s.style.width = '100%'; s.style.maxWidth = '680px'; }
+      else { s.style.maxWidth = 'none'; s.style.width = zoomPct + '%'; }
     });
-
-    if (anchorSheet) {
-      readerScrollEl.scrollTop = anchorSheet.offsetTop + (anchorSheet.offsetHeight * ratioInsideSheet);
-    }
+    if (anchorSheet) readerScrollEl.scrollTop = anchorSheet.offsetTop + (anchorSheet.offsetHeight * ratio);
   }
 
-  /* ================= 8. IMTIHON SECTION (STRICT ISOLATION + PREP SCREEN) ================= */
+  /* ================= 8. IMTIHON SECTION (STRICT ISOLATION + UNIVERSAL COUNTER) ================= */
+  function groupTopicExams(grade) {
+    const gQs = ALL_QUESTIONS.filter(q => String(q.sinf) === String(grade));
+    const order = [], map = new Map();
+    gQs.forEach(q => {
+      const key = (q.mavzu || 'Umumiy mavzu').trim();
+      if (!map.has(key)) { map.set(key, []); order.push(key); }
+      map.get(key).push(q);
+    });
+    return order.map((title, i) => ({
+      id: `mavzu_${grade}_${i + 1}_${title.toLowerCase().replace(/[^a-z0-9]+/g, '_').slice(0, 40)}`,
+      title, category: 'mavzu', sinf: String(grade), timeLimit: 0, questions: map.get(title)
+    }));
+  }
+
+  function getProgressHtml(examKey, total) {
+    const rec = state.topicResults && state.topicResults[examKey];
+    if (!rec || !rec.attempts) return `<span class="prog-label prog-none">0/${total} (0%)</span>`;
+    const best = Math.min(total, Math.max(0, rec.bestCorrect || 0));
+    const pct = total > 0 ? Math.round((best / total) * 100) : 0;
+    if (total > 0 && best === total) return `<span class="prog-label prog-ok">${best}/${total} (100%) ✅</span>`;
+    return `<span class="prog-label prog-warn">${best}/${total} (${pct}%)</span>`;
+  }
+
+  function getAggregateHtml(exams, unitWord) {
+    if (!exams.length) return `<span class="prog-label prog-none">0/0 ${unitWord} • 0%</span>`;
+    let done = 0;
+    exams.forEach(ex => {
+      const rec = state.topicResults && state.topicResults[ex.id];
+      if (rec && ex.questions.length > 0 && rec.bestCorrect >= ex.questions.length) done++;
+    });
+    const pct = Math.round((done / exams.length) * 100);
+    const allOk = done === exams.length && exams.length > 0;
+    return `<span class="prog-label ${allOk ? 'prog-ok' : ''}">${done}/${exams.length} ${unitWord} • ${pct}%${allOk ? ' ✅' : ''}</span>`;
+  }
+
   function renderTestRoot() {
-    const c = document.getElementById('test-container');
-    c.innerHTML = `
+    const grades = ['5','6','7','8','9','10','11'];
+    const allMavzu = grades.flatMap(g => groupTopicExams(g));
+    document.getElementById('test-container').innerHTML = `
       <div class="list-item" onclick="renderMavzuGrades()">
-        <div class="list-left"><div class="list-badge">📖</div><div class="list-info"><h4>1. Mavzulashtirilgan testlar</h4><span>5–11-sinflar kesimida (6-sinf bazasi tayyor)</span></div></div><span>›</span>
+        <div class="list-left"><div class="list-badge">📖</div><div class="list-info"><h4>1. Mavzulashtirilgan testlar</h4><span>5–11-sinflar • Taymersiz to‘liq mavzular</span></div></div>
+        ${getAggregateHtml(allMavzu, 'mavzu')}
       </div>
-      <div class="list-item" onclick="openExamPrep('sertifikat', 'Milliy sertifikat imtihoni')">
-        <div class="list-left"><div class="list-badge">🏅</div><div class="list-info"><h4>2. Milliy sertifikat testlari</h4><span>Tez orada yuklanadi</span></div></div><span>›</span>
+      <div class="list-item" onclick="renderExamPackageList('sertifikat')">
+        <div class="list-left"><div class="list-badge">🏅</div><div class="list-info"><h4>2. Milliy sertifikat testlari</h4><span>45 savolli taymerli & sinf to‘plamlari</span></div></div>
+        ${getAggregateHtml(CERT_EXAMS, 'variant')}
       </div>
-      <div class="list-item" onclick="openExamPrep('attestatsiya', 'Attestatsiya imtihoni')">
-        <div class="list-left"><div class="list-badge">🎖</div><div class="list-info"><h4>3. Attestatsiya testlari</h4><span>Tez orada yuklanadi</span></div></div><span>›</span>
-      </div>
-    `;
+      <div class="list-item" onclick="renderExamPackageList('attestatsiya')">
+        <div class="list-left"><div class="list-badge">🎖</div><div class="list-info"><h4>3. Attestatsiya testlari</h4><span>O‘qituvchilar attestatsiya sinovlari</span></div></div>
+        ${getAggregateHtml(ATTEST_EXAMS, 'variant')}
+      </div>`;
   }
 
   function renderMavzuGrades() {
+    activeContext = { section: 'Mavzulashtirilgan testlar', grade: '', topic: '' };
     const grades = ['5', '6', '7', '8', '9', '10', '11'];
-    const c = document.getElementById('test-container');
-    c.innerHTML = `<div class="back-bar"><button class="btn-back" onclick="renderTestRoot()">← Orqaga</button><b>Mavzulashtirilgan testlar</b></div>` +
+    document.getElementById('test-container').innerHTML =
+      `<div class="back-bar"><button class="btn-back" onclick="renderTestRoot()">← Orqaga</button><b>Mavzulashtirilgan testlar</b></div>` +
       grades.map(g => {
-        const isSix = g === '6' && ALL_QUESTIONS.length > 0;
-        return `<div class="list-item" onclick="openExamPrep('${g}', '${g}-sinf tarix imtihoni')">
-          <div class="list-left"><div class="list-badge">${g}</div><div class="list-info"><h4>${g}-sinf tarix testlari</h4><span>${isSix ? ALL_QUESTIONS.length + ' ta savol tayyor' : 'Tez orada yuklanadi'}</span></div></div><span>›</span>
+        const topics = groupTopicExams(g);
+        const totalQ = topics.reduce((s, t) => s + t.questions.length, 0);
+        return `<div class="list-item" onclick="renderGradeTopics('${g}')">
+          <div class="list-left"><div class="list-badge">${g}</div><div class="list-info"><h4>${g}-sinf tarix mavzulari</h4><span>${topics.length} ta mavzu • ${totalQ} ta savol • Taymersiz</span></div></div>
+          ${getAggregateHtml(topics, 'mavzu')}
         </div>`;
       }).join('');
   }
 
-  let pendingExamPool = [];
-  let pendingExamTitle = '';
-
-  function openExamPrep(key, title) {
-    const c = document.getElementById('test-container');
-    const backFn = ['5','6','7','8','9','10','11'].includes(String(key)) ? 'renderMavzuGrades()' : 'renderTestRoot()';
-
-    if (String(key) === '6' && ALL_QUESTIONS.length > 0) {
-      pendingExamPool = ALL_QUESTIONS;
-      pendingExamTitle = title;
-      c.innerHTML = `
-        <div class="back-bar"><button class="btn-back" onclick="${backFn}">← Orqaga</button><b>Imtihon oldi tayyorgarlik</b></div>
-        <div class="prep-card">
-          <div style="font-size:40px;margin-bottom:8px;">🏹</div>
-          <h3 style="font-size:18px;margin-bottom:6px;">${title}</h3>
-          <p style="font-size:13px;color:var(--muted);line-height:1.45;">
-            Tayyor bo‘lganingizda quyidagi tugmani bosing. Vaqt faqat test boshlangandan so‘ng hisoblanadi.
-          </p>
-          <div class="prep-stats">
-            <div class="prep-stat-box"><strong>20 ta</strong><span>Sinov savoli</span></div>
-            <div class="prep-stat-box"><strong>${ALL_QUESTIONS.length} ta</strong><span>Umumiy baza</span></div>
-            <div class="prep-stat-box"><strong>+10 XP</strong><span>Har to‘g‘ri javob</span></div>
-          </div>
-          <button class="btn-primary" onclick="confirmStartExam()">🚀 Testni boshlash</button>
-        </div>
-      `;
-    } else {
-      c.innerHTML = `
-        <div class="back-bar"><button class="btn-back" onclick="${backFn}">← Orqaga</button><b>${title}</b></div>
-        <div class="prep-card">
-          <div style="font-size:40px;margin-bottom:8px;">⏳</div>
-          <h3 style="font-size:17px;margin-bottom:6px;">Tez orada yuklanadi</h3>
-          <p style="font-size:13px;color:var(--muted);line-height:1.45;">
-            Ushbu bo‘lim uchun maxsus savollar bazasi tayyorlanmoqda. Hozirda <b>6-sinf tarix testlari</b> bo‘limidagi 1000 ta savoldan foydalanishingiz mumkin.
-          </p>
-        </div>
-      `;
-    }
+  let currentExamListCache = [];
+  function renderGradeTopics(grade) {
+    activeContext = { section: 'Mavzulashtirilgan testlar', grade: `${grade}-sinf`, topic: '' };
+    const topics = groupTopicExams(grade);
+    currentExamListCache = topics;
+    document.getElementById('test-container').innerHTML =
+      `<div class="back-bar"><button class="btn-back" onclick="renderMavzuGrades()">← Sinflar</button><b>${grade}-sinf mavzulari (Taymersiz)</b></div>` +
+      (topics.length ? topics.map((ex, i) => `
+        <div class="list-item" onclick="launchCachedExam(${i})">
+          <div class="list-left"><div class="list-badge">${i + 1}</div><div class="list-info"><h4>${ex.title}</h4><span>${ex.questions.length} ta savol • Taymersiz</span></div></div>
+          ${getProgressHtml(ex.id, ex.questions.length)}
+        </div>`).join('') : `<div class="card" style="cursor:default;"><h3>Tez orada</h3><p>${grade}-sinf mavzulari yuklanmoqda.</p></div>`);
   }
 
-  function confirmStartExam() {
-    if (!pendingExamPool.length) return;
-    launchQuiz(pendingExamPool, pendingExamTitle);
+  function renderExamPackageList(cat) {
+    const list = cat === 'attestatsiya' ? ATTEST_EXAMS : CERT_EXAMS;
+    currentExamListCache = list;
+    activeContext = { section: cat === 'attestatsiya' ? 'Attestatsiya testlari' : 'Milliy sertifikat testlari', grade: '', topic: '' };
+    const title = cat === 'attestatsiya' ? '3. Attestatsiya testlari' : '2. Milliy sertifikat testlari';
+    document.getElementById('test-container').innerHTML =
+      `<div class="back-bar"><button class="btn-back" onclick="renderTestRoot()">← Orqaga</button><b>${title}</b></div>` +
+      (list.length ? list.map((ex, i) => `
+        <div class="list-item" onclick="launchCachedExam(${i})">
+          <div class="list-left"><div class="list-badge">${i + 1}</div><div class="list-info"><h4>${ex.title}</h4><span>${ex.questions.length} ta savol • ${ex.timeLimit > 0 ? 'Taymer: ' + formatTimer(ex.timeLimit) : 'Taymersiz'}</span></div></div>
+          ${getProgressHtml(ex.id, ex.questions.length)}
+        </div>`).join('') : `<div class="card" style="cursor:default;"><h3>Tez orada</h3><p>Ushbu bo‘lim uchun testlar manifesti yuklanmoqda.</p></div>`);
   }
 
-  /* ================= 9. QUIZ ENGINE ================= */
-  let quizPool = [], qIdx = 0, qScore = 0, qStartTime = 0, timerInt = null;
+  function launchCachedExam(idx) {
+    const ex = currentExamListCache[idx];
+    if (ex) launchExamPackage(ex);
+  }
+
+  /* ================= 9. QUIZ ENGINE (UNTIMED TOPICS, COUNTDOWN EXAMS, IMAGES & A/B OPEN) ================= */
+  let activeExam = null, quizPool = [], qIdx = 0, qScore = 0, qStartTime = 0, timerInt = null;
+  let sessionMastered = [], sessionWrong = [];
+
+  function formatTimer(sec) {
+    const s = Math.max(0, Math.floor(sec));
+    const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), r = s % 60;
+    return h > 0 ? `${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(r).padStart(2,'0')}` : `${String(m).padStart(2,'0')}:${String(r).padStart(2,'0')}`;
+  }
 
   function startWrongTest() {
     if (!state.wrong.length) return alert('Hozircha xato qilingan savollar yo‘q!');
-    const pool = ALL_QUESTIONS.filter(q => state.wrong.includes(q.id));
+    const all = [...ALL_QUESTIONS, ...CERT_EXAMS.flatMap(e=>e.questions), ...ATTEST_EXAMS.flatMap(e=>e.questions)];
+    const pool = all.filter(q => state.wrong.includes(q.id));
     if (!pool.length) return alert('Xato savollar topilmadi.');
-    launchQuiz(pool, 'Xatolar ustida ishlash');
+    launchExamPackage({ id: 'wrong_review', title: 'Xatolar ustida ishlash', category: 'mavzu', timeLimit: 0, questions: pool });
   }
 
-  function launchQuiz(pool, meta) {
-    if (!pool.length) return alert('Test bazasi topilmadi.');
-    quizPool = [...pool].sort(() => Math.random() - 0.5).slice(0, 20);
-    qIdx = 0; qScore = 0; qStartTime = Date.now();
-    document.getElementById('q-meta').innerText = meta;
+  function launchExamPackage(pkg) {
+    if (!pkg || !pkg.questions.length) return alert('Savollar topilmadi.');
+    activeExam = pkg;
+    quizPool = [...pkg.questions]; // Strict order, never sliced!
+    qIdx = 0; qScore = 0; sessionMastered = []; sessionWrong = []; qStartTime = Date.now();
+    activeContext.topic = pkg.title;
+    document.getElementById('q-meta').innerText = pkg.title;
     document.getElementById('quiz-view').classList.add('open');
     clearInterval(timerInt);
-    timerInt = setInterval(() => {
-      const sec = Math.floor((Date.now() - qStartTime) / 1000);
-      document.getElementById('q-timer').innerText = `${String(Math.floor(sec/60)).padStart(2,'0')}:${String(sec%60).padStart(2,'0')}`;
-    }, 1000);
+
+    const timerEl = document.getElementById('q-timer');
+    if (pkg.timeLimit > 0) {
+      let rem = pkg.timeLimit;
+      timerEl.innerText = formatTimer(rem);
+      timerInt = setInterval(() => {
+        rem--;
+        timerEl.innerText = formatTimer(rem);
+        if (rem <= 0) { clearInterval(timerInt); finishQuiz(true); }
+      }, 1000);
+    } else {
+      timerEl.innerText = '∞ Taymersiz';
+    }
     renderQuestion();
   }
 
@@ -1311,139 +1323,326 @@
     document.getElementById('q-progress').innerText = `${qIdx + 1} / ${quizPool.length}`;
     document.getElementById('q-text').innerText = q.q;
     document.getElementById('q-next-btn').style.display = 'none';
+    const exBox = document.getElementById('q-explain');
+    exBox.style.display = 'none'; exBox.innerText = '';
 
-    const extraBox = document.getElementById('q-extra-box');
+    const imgBox = document.getElementById('q-image-box');
+    imgBox.innerHTML = q.image ? `<div class="q-img-wrap" onclick="openImageModal('${q.image}')"><img src="${q.image}" alt="Savol rasmi"><div style="font-size:11px;color:var(--muted);margin-top:4px;">🔍 Kattalashtirish uchun bosing</div></div>` : '';
+
     let extraHTML = '';
     if (q.matn) extraHTML += `<div class="q-extra">${q.matn}</div>`;
-    if (Array.isArray(q.qismlar) && q.qismlar.length) {
-      extraHTML += `<div class="q-extra">${q.qismlar.join('\n')}</div>`;
-    }
-    extraBox.innerHTML = extraHTML;
+    if (Array.isArray(q.qismlar) && q.qismlar.length) extraHTML += `<div class="q-extra">${q.qismlar.join('\n')}</div>`;
+    document.getElementById('q-extra-box').innerHTML = extraHTML;
 
-    const opts = Array.isArray(q.o) ? q.o : [];
     const box = document.getElementById('q-options');
-    box.innerHTML = opts.map((o, i) => `<button class="opt-btn" onclick="selectOpt(${i}, this)">${o}</button>`).join('');
+    if (Array.isArray(q.openParts) && q.openParts.length) {
+      box.innerHTML = q.openParts.map(p => `
+        <div style="margin-bottom:10px;">
+          <div style="font-size:12.5px;font-weight:700;margin-bottom:5px;">${p.prompt}</div>
+          <input type="text" id="open-inp-${p.label}" class="text-input" placeholder="${p.label}) band javobini yozing...">
+          <div id="open-fb-${p.label}" style="font-size:12px;font-weight:700;"></div>
+        </div>`).join('') + `<button class="btn-primary" id="open-check-btn" onclick="checkOpenAnswer()">Javobni tekshirish</button>`;
+    } else {
+      const opts = Array.isArray(q.o) ? q.o : [];
+      box.innerHTML = opts.map((o, i) => `<button class="opt-btn" onclick="selectOpt(${i}, this)">${o}</button>`).join('');
+    }
+  }
+
+  function normOpenAns(s) { return String(s || '').toLowerCase().replace(/[ʻ‘’`′']/g, "'").replace(/\s+/g, ' ').replace(/[.,;:!?]+$/g, '').trim(); }
+
+  function checkOpenAnswer() {
+    const q = quizPool[qIdx];
+    const parts = q.openParts || [];
+    let allOk = parts.length > 0;
+    state.total++;
+    parts.forEach(p => {
+      const inp = document.getElementById(`open-inp-${p.label}`);
+      const fb = document.getElementById(`open-fb-${p.label}`);
+      inp.disabled = true;
+      const ok = p.expected.some(exp => normOpenAns(exp) === normOpenAns(inp.value));
+      if (!ok) allOk = false;
+      fb.innerHTML = ok ? '<span style="color:#16A34A;">✅ To‘g‘ri</span>' : `<span style="color:#DC2626;">❌ To‘g‘ri javob: ${p.expected[0] || ''}</span>`;
+    });
+    const chkBtn = document.getElementById('open-check-btn');
+    if (chkBtn) chkBtn.style.display = 'none';
+    if (allOk) { qScore++; state.xp += 10; state.mastered++; sessionMastered.push(q.id); state.wrong = state.wrong.filter(id => id !== q.id); }
+    else { sessionWrong.push(q.id); if (!state.wrong.includes(q.id)) state.wrong.push(q.id); }
+    localStorage.setItem('tp_user_state', JSON.stringify(state));
+    if (q.izoh) { const ex = document.getElementById('q-explain'); ex.innerText = 'Izoh: ' + q.izoh; ex.style.display = 'block'; }
+    document.getElementById('q-next-btn').style.display = 'block';
   }
 
   function selectOpt(i, btn) {
-    const q = quizPool[qIdx];
-    const correctIdx = Number(q.a);
+    const q = quizPool[qIdx], correctIdx = Number(q.a);
     const btns = document.querySelectorAll('.opt-btn');
     btns.forEach(b => b.disabled = true);
     state.total++;
     if (i === correctIdx) {
-      btn.classList.add('correct');
-      qScore++;
-      state.xp += 10;
-      state.mastered++;
+      btn.classList.add('correct'); qScore++; state.xp += 10; state.mastered++; sessionMastered.push(q.id);
       state.wrong = state.wrong.filter(id => id !== q.id);
     } else {
-      btn.classList.add('wrong');
-      if (btns[correctIdx]) btns[correctIdx].classList.add('correct');
-      if (!state.wrong.includes(q.id)) state.wrong.push(q.id);
+      btn.classList.add('wrong'); if (btns[correctIdx]) btns[correctIdx].classList.add('correct');
+      sessionWrong.push(q.id); if (!state.wrong.includes(q.id)) state.wrong.push(q.id);
     }
     localStorage.setItem('tp_user_state', JSON.stringify(state));
+    if (q.izoh) { const ex = document.getElementById('q-explain'); ex.innerText = 'Izoh: ' + q.izoh; ex.style.display = 'block'; }
     document.getElementById('q-next-btn').style.display = 'block';
   }
 
-  function nextQuestion() {
-    qIdx++;
-    if (qIdx < quizPool.length) renderQuestion();
-    else finishQuiz();
-  }
+  function nextQuestion() { qIdx++; if (qIdx < quizPool.length) renderQuestion(); else finishQuiz(false); }
 
-  function finishQuiz() {
+  function finishQuiz(timedOut) {
     clearInterval(timerInt);
     const elapsed = Math.floor((Date.now() - qStartTime) / 1000);
     if (quizPool.length >= 10 && elapsed < quizPool.length * 1.5) state.fastFlag = true;
+    if (activeExam && activeExam.id !== 'wrong_review') {
+      const prev = state.topicResults[activeExam.id];
+      const bestCorrect = Math.max(prev ? (prev.bestCorrect || 0) : 0, qScore);
+      const bestPct = quizPool.length > 0 ? Math.round((bestCorrect / quizPool.length) * 100) : 0;
+      state.topicResults[activeExam.id] = {
+        examKey: activeExam.id, title: activeExam.title, section: activeExam.category, sinf: activeExam.sinf || '',
+        bestCorrect, total: quizPool.length, bestPct, attempts: (prev ? prev.attempts : 0) + 1, lastAttemptAt: new Date().toISOString()
+      };
+    }
     localStorage.setItem('tp_user_state', JSON.stringify(state));
     document.getElementById('quiz-view').classList.remove('open');
-    updateUI();
-    renderStudents();
-    alert(`Imtihon yakunlandi!\nNatija: ${qScore} / ${quizPool.length}\nSarflangan vaqt: ${elapsed} soniya`);
+    updateUI(); renderTestRoot(); renderStudents();
+    alert(`${timedOut ? '⏰ Vaqt tugadi! ' : ''}Imtihon yakunlandi!\nNatija: ${qScore} / ${quizPool.length}\nSarflangan vaqt: ${formatTimer(elapsed)}`);
   }
-  function closeQuiz() { clearInterval(timerInt); document.getElementById('quiz-view').classList.remove('open'); updateUI(); }
 
-  /* ================= 10. REYTING & 24/7 RADAR ================= */
+  function closeQuiz() { clearInterval(timerInt); document.getElementById('quiz-view').classList.remove('open'); updateUI(); }
+  function openImageModal(src) { document.getElementById('img-modal-src').src = src; document.getElementById('img-modal').classList.add('open'); }
+  function closeImageModal() { document.getElementById('img-modal').classList.remove('open'); }
+
+  /* ================= 10. USTOZ AI (STRICTLY GROUNDED IN LOADED TEXTBOOKS) ================= */
+  let aiInitialized = false;
+  function initUstozAiChat() {
+    document.getElementById('ai-warning-box').innerText = USTOZ_AI_WARNING;
+    if (aiInitialized) return;
+    aiInitialized = true;
+    appendAiMessage('bot', USTOZ_AI_WARNING);
+  }
+
+  function normUz(s) {
+    return String(s || '').toLowerCase().replace(/[ʻ‘’`′']/g, "'").replace(/o'/g, 'oʻ').replace(/g'/g, 'gʻ').replace(/[^\p{L}\p{N}\sʻ]/gu, ' ').replace(/\s+/g, ' ').trim();
+  }
+
+  function searchAiDatabase(query) {
+    const stop = new Set(['va','ham','bilan','uchun','haqida','nima','kim','qachon','qayerda','qanday','qaysi','tarix','tarixi','yilda','yil']);
+    const tokens = normUz(query).split(' ').filter(t => t.length >= 2 && !stop.has(t));
+    if (!tokens.length) return { found: false, answer: 'Iltimos, aniqroq tarixiy atama, shaxs yoki sana yozing.', sources: [] };
+    const scored = AI_BASE.map(entry => {
+      const hTop = normUz(entry.mavzu), hTxt = normUz(entry.matn), hKw = normUz((entry.kalit_sozlar || []).join(' '));
+      let score = 0, hits = 0;
+      tokens.forEach(tok => {
+        let hit = false;
+        if (hTop.includes(tok)) { score += 6; hit = true; }
+        if (hKw.includes(tok)) { score += 5; hit = true; }
+        if (hTxt.includes(tok)) { score += 3; hit = true; }
+        if (hit) hits++;
+      });
+      return { entry, score, hits };
+    }).filter(x => x.score >= 4 && x.hits >= 1).sort((a, b) => b.score - a.score);
+
+    if (!scored.length) {
+      return {
+        found: false,
+        answer: 'Kechirasiz, siz so‘ragan mavzu ilovaga yuklangan tasdiqlangan darsliklar bazasida topilmadi. Men faqat yuklangan bazadan javob beraman va taxminiy maʼlumot to‘qimayman. Qo‘shimcha maʼlumot uchun boshqa kuchli sunʼiy intellekt tizimlaridan so‘rashingiz mumkin.',
+        sources: []
+      };
+    }
+    const top = scored.slice(0, 3);
+    const body = top.map((x, i) => `${top.length > 1 ? (i+1)+'. ' : ''}${x.entry.mavzu || x.entry.sarlavha}:\n${x.entry.matn}`).join('\n\n');
+    const note = 'Eslatma: Bazada mavjud bo‘lgan barcha maʼlumotlar keltirildi. Agar maʼlumot yetarli bo‘lmasa, boshqa kuchli sunʼiy intellekt tizimlaridan ham so‘rashingiz mumkin.';
+    return { found: true, answer: `${body}\n\n${note}`, sources: top.map(x => x.entry) };
+  }
+
+  function appendAiMessage(role, text, sources = []) {
+    const list = document.getElementById('ai-chat-list');
+    const div = document.createElement('div');
+    div.className = `chat-msg ${role}`;
+    let srcHtml = '';
+    if (sources.length) {
+      srcHtml = `<div class="ai-sources"><b>Manbalar roʻyxati:</b><br>` +
+        sources.map(s => `• <b>${s.sarlavha}</b> (${s.sinf}${s.muallif ? ', ' + s.muallif : ''}, ${s.sahifa}-bet)`).join('<br>') +
+        `</div>`;
+    }
+    div.innerHTML = `${text.replace(/</g, '&lt;').replace(/>/g, '&gt;')}${srcHtml}`;
+    list.appendChild(div);
+    div.scrollIntoView({ behavior: 'smooth', block: 'end' });
+  }
+
+  function sendAiQuestion() {
+    const inp = document.getElementById('ai-input');
+    const q = inp.value.trim();
+    if (!q) return;
+    appendAiMessage('user', q);
+    inp.value = '';
+    const res = searchAiDatabase(q);
+    appendAiMessage('bot', res.answer, res.sources);
+  }
+
+  /* ================= 11. REYTING & ADMIN-ONLY 24/7 RADAR ================= */
+  const LEGACY_DEMO_IDS = new Set([551029384, 612938471, 709182736]);
+  function isLegacyDemoRecord(u) {
+    return (
+      LEGACY_DEMO_IDS.has(Number(u.id)) ||
+      (u.id === ADMIN_ID && u.xp === 1620 && u.total === 145)
+    );
+  }
+
+  function loadCleanRoster() {
+    const raw = JSON.parse(localStorage.getItem('tp_roster') || '[]');
+    const cleaned = Array.isArray(raw) ? raw.filter(u => u && !isLegacyDemoRecord(u)) : [];
+    if (cleaned.length !== raw.length) localStorage.setItem('tp_roster', JSON.stringify(cleaned));
+    return cleaned;
+  }
+
   function renderStudents() {
-    let roster = JSON.parse(localStorage.getItem('tp_roster') || '[]');
+    let roster = loadCleanRoster().filter(u => !u.blocked);
     roster.sort((a, b) => b.xp - a.xp);
     const medals = ['🥇', '🥈', '🥉'];
-    document.getElementById('students-list').innerHTML = roster.map((u, i) => {
+    const el = document.getElementById('students-list');
+    if (!roster.length) {
+      el.innerHTML = `<div class="card" style="cursor:default;"><h3>Hozircha reyting bo‘sh</h3><p>Haqiqiy o‘quvchilar ilovaga kirib test ishlagach, natijalar shu yerda ko‘rinadi.</p></div>`;
+      return;
+    }
+    el.innerHTML = roster.map((u, i) => {
       const init = (u.name || 'U').slice(0, 2).toUpperCase();
       const av = u.photo ? `<img src="${u.photo}">` : init;
-      return `
-        <div class="rank-row ${u.id === currentUserId ? 'me' : ''}">
-          <div style="display:flex;align-items:center;gap:10px;">
-            <strong style="width:24px;text-align:center;">${medals[i] || (i + 1)}</strong>
-            <div class="avatar" style="width:38px;height:38px;font-size:13px;">${av}</div>
-            <div>
-              <div style="font-size:14px;font-weight:700;">${u.name}</div>
-              <div style="font-size:11px;color:var(--muted);">${u.xp} XP • ${u.total} ta savol</div>
-            </div>
-          </div>
-          <span class="grade-pill">${u.grade}</span>
-        </div>`;
+      return `<div class="rank-row ${u.id === currentUserId ? 'me' : ''}"><div style="display:flex;align-items:center;gap:10px;"><strong style="width:24px;text-align:center;">${medals[i] || (i + 1)}</strong><div class="avatar" style="width:38px;height:38px;font-size:13px;">${av}</div><div><div style="font-size:14px;font-weight:700;">${u.name}</div><div style="font-size:11px;color:var(--muted);">${u.xp} XP • ${u.total || 0} ta savol</div></div></div><span class="grade-pill">${u.grade}</span></div>`;
     }).join('');
   }
 
+  function evalMastery(u) {
+    const res = Object.values(u.topicResults || {});
+    const avg = res.length ? Math.round(res.reduce((s, r) => s + (r.bestPct || 0), 0) / res.length) : (u.total > 0 ? Math.min(100, Math.round(((u.mastered || 0) / u.total) * 100)) : 0);
+    const weak = res.filter(r => r.bestPct < 70);
+    let tier = 'tier-red', label = 'Past / Nofaol';
+    if (u.blocked || BLOCKED_IDS.includes(u.id)) { tier = 'tier-red'; label = 'Bloklangan'; }
+    else if (avg >= 80 && (u.total || 0) >= 5) { tier = 'tier-green'; label = 'Yuqori o‘zlashtirish'; }
+    else if (avg >= 40 || (u.total || 0) >= 3) { tier = 'tier-yellow'; label = 'Jarayonda'; }
+    return { avg, tier, label, weak, res };
+  }
+
   function renderTeacherRadar() {
+    if (currentUserId !== ADMIN_ID) return;
     const box = document.getElementById('teacher-radar');
     box.style.display = 'block';
-    const roster = JSON.parse(localStorage.getItem('tp_roster') || '[]');
-    const todayKey = new Date().toISOString().slice(0, 10);
+    const roster = loadCleanRoster();
+    roster.sort((a, b) => evalMastery(b).avg - evalMastery(a).avg || (b.xp || 0) - (a.xp || 0));
 
     box.innerHTML = `
       <div class="radar-card">
         <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
           <h3 style="font-size:15px;">🛡️ Ustoz Nazorati (24/7 Radar)</h3>
-          <span style="font-size:11px;color:var(--emerald-mid);font-weight:700;">Maxfiy panel</span>
+          <button class="btn-back" style="padding:5px 10px;font-size:11.5px;" onclick="pullCloudSync().then(renderTeacherRadar)">↻ Yangilash</button>
         </div>
-        ${roster.map(u => {
-          const isToday = u.lastDate === todayKey;
+        <div style="margin-bottom:12px;">
+          <div style="font-size:12px;font-weight:700;margin-bottom:6px;">Telegram ID orqali 1 tugma bilan ruxsat berish:</div>
+          <div style="display:flex;gap:6px;">
+            <input type="number" id="new-id-inp" class="text-input" placeholder="Telegram ID" style="margin:0;">
+            <button class="btn-back" onclick="addAllowedId()">+ Ruxsat berish</button>
+          </div>
+          <div style="font-size:11px;color:var(--muted);margin-top:5px;">Ruxsatlar: ${ALLOWED_IDS.join(', ')}</div>
+        </div>
+        ${roster.length === 0
+          ? `<div style="font-size:12px;color:var(--muted);padding:10px 0;text-align:center;">Hozircha faol o‘quvchilar ro‘yxati bo‘sh. Haqiqiy foydalanuvchilar kirgach, ularning statistikasi shu yerda ko‘rinadi.</div>`
+          : roster.map(u => {
+          const m = evalMastery(u);
           const init = (u.name || 'U').slice(0, 2).toUpperCase();
           const av = u.photo ? `<img src="${u.photo}">` : init;
+          const isBlk = u.blocked || BLOCKED_IDS.includes(u.id);
           return `
-            <div style="display:flex;align-items:center;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--border);">
-              <div style="display:flex;align-items:center;gap:9px;">
-                <div class="avatar" style="width:36px;height:36px;font-size:12px;">${av}</div>
-                <div>
-                  <div style="font-size:13px;font-weight:700;">
-                    <span class="${isToday ? 'dot-online' : 'dot-offline'}"></span> ${u.name}
-                  </div>
-                  <div style="font-size:11px;color:var(--muted);">
-                    ${isToday ? 'Bugun faol: ' + u.lastTime : 'Oxirgi faollik: ' + u.lastDate} • ${u.total} test
-                    ${u.fastFlag ? '<b style="color:var(--danger);"> ⚠️ Tez bosgan</b>' : ''}
+            <div class="radar-stu ${m.tier}">
+              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:8px;">
+                <div style="display:flex;gap:9px;min-width:0;">
+                  <div class="avatar" style="width:40px;height:40px;font-size:12px;">${av}</div>
+                  <div style="min-width:0;">
+                    <div style="font-size:13.5px;font-weight:800;">${u.name} <span style="font-size:11px;">(${m.label} • ${m.avg}%)</span></div>
+                    <div style="font-size:11px;color:var(--muted);">ID: ${u.id} • ${u.grade} • ${u.xp} XP • ${u.total || 0} test ${u.fastFlag ? '• ⚠️ Tez bosgan' : ''}</div>
+                    <div style="font-size:11px;margin-top:3px;">Kirish: <b>${formatExactDateTime(u.loginAt)}</b> • Chiqish: <b>${formatExactDateTime(u.lastSeenAt)}</b></div>
+                    <div style="font-size:11px;margin-top:2px;">Bo‘lim: <b>${u.activeSection || '—'}</b> ${u.activeGrade || ''} ${u.activeTopic || ''}</div>
                   </div>
                 </div>
+                ${u.id !== ADMIN_ID ? (isBlk
+                  ? `<button class="btn-back" onclick="restoreAllowedId(${u.id})">✅ Tiklash</button>`
+                  : `<button class="btn-danger" onclick="kickBlockId(${u.id})">🚫 Ilovadan chiqarish</button>`) : ''}
               </div>
-              <span class="grade-pill">${u.grade}</span>
+              ${m.res.length ? `<div style="margin-top:7px;font-size:11px;">${m.res.map(r => `<span style="display:inline-block;background:var(--surface);padding:2px 6px;border-radius:6px;margin:2px;">${r.title}: ${r.bestCorrect}/${r.total} (${r.bestPct}%)</span>`).join('')}</div>` : ''}
+              ${m.weak.length ? `<div style="margin-top:5px;font-size:11px;color:#DC2626;font-weight:700;">Yordam kerak: ${m.weak.map(w => w.title + ' (' + w.bestPct + '%)').join(', ')}</div>` : ''}
             </div>`;
         }).join('')}
-        <div style="margin-top:12px;">
-          <div style="font-size:12px;font-weight:700;margin-bottom:6px;">Ruxsat etilgan o‘quvchi ID qo‘shish:</div>
+        <div style="margin-top:10px;">
+          <div style="font-size:11.5px;font-weight:700;margin-bottom:4px;">Firebase RTDB URL (Bulutli sinxronizatsiya):</div>
           <div style="display:flex;gap:6px;">
-            <input type="number" id="new-id-inp" class="text-input" placeholder="Telegram ID (masalan: 123456789)" style="margin:0;">
-            <button class="btn-back" onclick="addAllowedId()">+ Qo‘shish</button>
+            <input type="url" id="fb-url-inp" class="text-input" value="${FIREBASE_DB_URL}" placeholder="https://project-id-default-rtdb.firebaseio.com" style="margin:0;font-size:12px;">
+            <button class="btn-back" onclick="saveFirebaseUrl()">Saqlash</button>
           </div>
-          <div style="font-size:11px;color:var(--muted);margin-top:6px;">Ruxsatlar: ${ALLOWED_IDS.join(', ')}</div>
         </div>
-      </div>
-    `;
+      </div>`;
   }
 
-  function addAllowedId() {
-    const val = Number(document.getElementById('new-id-inp').value);
-    if (!val) return;
-    if (!ALLOWED_IDS.includes(val)) {
-      ALLOWED_IDS.push(val);
-      localStorage.setItem('tp_allowed_ids', JSON.stringify(ALLOWED_IDS));
-      renderTeacherRadar();
-      alert(`ID ${val} ruxsat ro‘yxatiga qo‘shildi.`);
+  async function saveFirebaseUrl() {
+    FIREBASE_DB_URL = document.getElementById('fb-url-inp').value.trim().replace(/\/+$/, '');
+    localStorage.setItem('tp_firebase_db_url', FIREBASE_DB_URL);
+    await pullCloudSync();
+    renderTeacherRadar();
+    alert('Bulutli sinxronizatsiya manzili saqlandi!');
+  }
+
+  async function syncAccessListsToCloud() {
+    localStorage.setItem('tp_allowed_ids', JSON.stringify(ALLOWED_IDS));
+    localStorage.setItem('tp_blocked_ids', JSON.stringify(BLOCKED_IDS));
+    if (FIREBASE_DB_URL) {
+      try {
+        await fetch(`${FIREBASE_DB_URL}/tarix_radar/allowedIds.json`, { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(ALLOWED_IDS) });
+        await fetch(`${FIREBASE_DB_URL}/tarix_radar/blockedIds.json`, { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(BLOCKED_IDS) });
+      } catch {}
     }
   }
 
-  if (checkSecurity()) loadDatabases();
+  async function addAllowedId() {
+    const val = Number(document.getElementById('new-id-inp').value);
+    if (!val) return;
+    if (!ALLOWED_IDS.includes(val)) ALLOWED_IDS.push(val);
+    BLOCKED_IDS = BLOCKED_IDS.filter(id => id !== val);
+    await syncAccessListsToCloud();
+    renderTeacherRadar();
+    alert(`ID ${val} ruxsat ro‘yxatiga qo‘shildi.`);
+  }
+
+  async function kickBlockId(targetId) {
+    if (!targetId || targetId === ADMIN_ID) return;
+    if (!BLOCKED_IDS.includes(targetId)) BLOCKED_IDS.push(targetId);
+    ALLOWED_IDS = ALLOWED_IDS.filter(id => id !== targetId);
+    let roster = JSON.parse(localStorage.getItem('tp_roster') || '[]');
+    roster = roster.map(u => u.id === targetId ? { ...u, blocked: true } : u);
+    localStorage.setItem('tp_roster', JSON.stringify(roster));
+    await syncAccessListsToCloud();
+    if (FIREBASE_DB_URL) {
+      try { await fetch(`${FIREBASE_DB_URL}/tarix_radar/roster/${targetId}/blocked.json`, { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: 'true' }); } catch {}
+    }
+    renderTeacherRadar();
+  }
+
+  async function restoreAllowedId(targetId) {
+    BLOCKED_IDS = BLOCKED_IDS.filter(id => id !== targetId);
+    if (!ALLOWED_IDS.includes(targetId)) ALLOWED_IDS.push(targetId);
+    let roster = JSON.parse(localStorage.getItem('tp_roster') || '[]');
+    roster = roster.map(u => u.id === targetId ? { ...u, blocked: false } : u);
+    localStorage.setItem('tp_roster', JSON.stringify(roster));
+    await syncAccessListsToCloud();
+    if (FIREBASE_DB_URL) {
+      try { await fetch(`${FIREBASE_DB_URL}/tarix_radar/roster/${targetId}/blocked.json`, { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: 'false' }); } catch {}
+    }
+    renderTeacherRadar();
+  }
+
+  if (checkSecurity()) {
+    loadDatabases();
+    setInterval(() => { pullCloudSync(); }, 15000);
+  }
 </script>
 </body>
 </html>
