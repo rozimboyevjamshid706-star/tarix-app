@@ -1,0 +1,1767 @@
+{
+  "title": "7-sinf. Oʻzbekiston tarixi (Milliy sertifikat)",
+  "grade": "7",
+  "timeLimit": 5400,
+  "questions": [
+    {
+      "id": 1,
+      "type": "test",
+      "source": "2026-yil 18-yanvar",
+      "q": "Tarixiy davlatni aniqlang.\nBu davlat IV asrning 70-yillaridan V asrning ikkinchi yarmigacha mavjud boʻlgan. IV asrda turkiy qabilalar dastlab Zarafshon vohasini egallab, soʻngra janub tomonga yurib, Kushon podsholigi hududida hukmronlik qilgan. Ular markazi Toxariston boʻlgan, Shimoliy Hindiston, Afgʻoniston va Xurosonning bir qismini ham oʻz ichiga olgan katta davlat tuzgan. Ayrim tadqiqotchilar bu qabilalarning asli vatanini Orol dengizi boʻyida deb hisoblaydi, Gʻarb tarixchilari esa ularni xunnlarga qarindosh hisoblab, «oq xunnlar» deb ataydi. Ular bu hududda 120 yildan ortiq hukmronlik qilgan.",
+      "o": [
+        "A) Kushon podsholigi",
+        "B) Xioniylar davlati",
+        "C) Kidariylar davlati",
+        "D) Turk xoqonligi"
+      ],
+      "a": 1
+    },
+    {
+      "id": 2,
+      "type": "test",
+      "source": "BMBA birinchi rasmiy namunaviy testi",
+      "q": "Quyida berilgan maʼlumotlar qaysi tarixiy davlat haqida ekanligini aniqlang.\nUshbu davlat IV asrning 70-yillaridan V asrning ikkinchi yarmigacha Oʻrta Osiyoda hukmronlik qilgan. Bu davlatga turkiy qabilalardan biri asos solgan boʻlib, davlatning markazi Zarafshon vohasida boʻlgan. Dastlab Zarafshon vohasini egallab, Janubga harakat qilgan va ancha zaiflashib qolgan Kushon podsholigi oʻrnini egallagan. Bu davlat 120 yildan oshiqroq faoliyat yuritgan.",
+      "o": [
+        "A) Tohiriylar davlati",
+        "B) Somoniylar davlati",
+        "C) Xioniylar davlati",
+        "D) Eftallar davlati"
+      ],
+      "a": 2
+    },
+    {
+      "id": 3,
+      "type": "test",
+      "source": "2025-yil 23-may, 1-smena",
+      "q": "Milodiy I asrda Shimoliy Hindistondan Afgʻoniston va Oʻzbekistonning janubiy hududlarigacha boʻlgan yerlarda tashkil topgan davlatga qaysi qabilalar asos solgan?",
+      "o": [
+        "A) eftaliylar",
+        "B) xioniylar",
+        "C) massagetlar",
+        "D) yuechjilar"
+      ],
+      "a": 3
+    },
+    {
+      "id": 4,
+      "type": "test",
+      "source": "2025-yil 24-may, 4-smena",
+      "q": "Jadvalda harflar bilan belgilangan kataklarga quyida berilgan maʼlumotlardan moslarini qoʻyib toʻgʻri javobni toping.\n\n| Asr | Oʻzbekiston tarixidagi voqea | Jahon tarixidagi voqea |\n| --- | --- | --- |\n| a | Sosoniy shoh Peroʻzning eftaliylar bilan jangda halok boʻlishi | b |\n| VI | c | Vizantiyada Yustinian qonunlar toʻplamining tuzilishi |\n| XVI | d | e |\n| XVIII | f | g |\n| h | Qoʻqon xonligining tugatilishi | i |\n| XX | j | Ikkinchi jahon urushining boshlanishi |\n\nMaʼlumotlar: 1) Abdullaxon II ning pul islohoti; 2) Angliyada «Shonli inqilob»; 3) Amir Temurning Movarounnahr taxtiga chiqishi; 4) Turk xoqonligining tashkil topishi; 5) XIX asr; 6) AQSHda Mustaqillik deklaratsiyasining qabul qilinishi; 7) V asr; 8) Buxoroda amir Shohmurod hukmronligining boshlanishi; 9) Abdulazizxonning taxtdan voz kechishi; 10) XX asr; 11) Oʻzbekiston SSRning tashkil topishi; 12) Gʻarbiy Rim imperiyasining qulashi; 13) VI asr; 14) Rossiyada bolsheviklarning hokimiyatni egallashi; 15) Germaniya imperiyasining tashkil topishi; 16) Rossiyada Ivan IV ning podsho unvonini olishi; 17) IV asr.",
+      "o": [
+        "A) a-17, b-16, c-4, d-1, e-12, f-11, g-6, h-10, i-15, j-8",
+        "B) a-17, b-12, c-1, d-4, e-16, f-8, g-15, h-10, i-6, j-11",
+        "C) a-7, b-16, c-1, d-4, e-12, f-11, g-15, h-5, i-6, j-8",
+        "D) a-7, b-12, c-4, d-1, e-16, f-8, g-6, h-5, i-15, j-11"
+      ],
+      "a": 3
+    },
+    {
+      "id": 5,
+      "type": "test",
+      "source": "2026-yil 18-yanvar",
+      "q": "Braxmiy yozuvida «Kidara Kushonsha» degan soʻzlar bitilgan tangalar qaysi davlatga tegishli boʻlgan?",
+      "o": [
+        "A) Kidariylar davlati",
+        "B) Xioniylar davlati",
+        "C) Eftaliylar davlati",
+        "D) Kushon podsholigi"
+      ],
+      "a": 0
+    },
+    {
+      "id": 6,
+      "type": "test",
+      "source": "2023-yil 3-dekabr",
+      "q": "Tarixiy davlatni aniqlang.\nUshbu davlat asoschilari V asr boshida sharqdan Oʻrta Osiyoga kirib kelgan. Davlatning poytaxtlari Poykand va Varaxsha shaharlari boʻlgan. U uzoq yillar sosoniylar bilan kurash olib borgan, VI asrning 60-yillarida esa Sosoniylar davlati va Turk xoqonligi zarbasi ostida parchalanib ketgan.",
+      "o": [
+        "A) Kidariylar davlati",
+        "B) Xioniylar davlati",
+        "C) Eftallar davlati",
+        "D) Turk xoqonligi"
+      ],
+      "a": 2
+    },
+    {
+      "id": 7,
+      "type": "test",
+      "source": "2024-yil 7-aprel",
+      "q": "Tarixiy davlatni aniqlang.\nUshbu davlat V asrning ikkinchi yarmi – VI asr boshida Oʻrta Osiyo, Afgʻoniston, Pokiston, Shimoliy Hindiston va Sharqiy Turkiston hududlarini egallagan. Uning dastlabki poytaxtlari Poykand va Varaxsha shaharlari boʻlgan. Sosoniylar bilan 484-yilgi urush sosoniy shoh Peroʻzning halokati bilan tugagan.",
+      "o": [
+        "A) Kidariylar davlati",
+        "B) Eftallar davlati",
+        "C) Xioniylar davlati",
+        "D) Kushon podsholigi"
+      ],
+      "a": 1
+    },
+    {
+      "id": 8,
+      "type": "test",
+      "source": "2025-yil 23-may, 3-smena",
+      "q": "Eftaliylar davlatida mahalliy hokimlar tomonidan chiqarilgan chaqa tangalar qaysi hududlarda zarb etilganini toping.\n1) Elok;\n2) Buxoro;\n3) Poykand;\n4) Fargʻona;\n5) Marv;\n6) Naxshab;\n7) Suyob;\n8) Samarqand.",
+      "o": [
+        "A) 2, 3, 6, 8",
+        "B) 1, 2, 6, 7",
+        "C) 1, 3, 4, 6",
+        "D) 3, 4, 5, 8"
+      ],
+      "a": 0
+    },
+    {
+      "id": 9,
+      "type": "test",
+      "source": "2026-yil 31-oktyabr, 3-smena",
+      "q": "Quyidagilardan Somoniylar davrida Samarqand vohasidagi shahar va qishloqlarni suv bilan taʼminlagan kanallarni toping.\n1) Barsh;\n2) Barmish;\n3) Shohrud;\n4) Buzmajon;\n5) Ishtixon;\n6) Boʻzsuv.",
+      "o": [
+        "A) 1, 3, 4, 6",
+        "B) 1, 2, 4, 5",
+        "C) 2, 3, 5, 6",
+        "D) 1, 2, 3, 6"
+      ],
+      "a": 1
+    },
+    {
+      "id": 10,
+      "type": "test",
+      "source": "2026-yil 5-aprel, 3-smena",
+      "q": "Quyidagilardan somoniylar davrida Buxoro vohasini suv bilan taʼminlagan kanallarni toping.\n1) Shohrud;\n2) Polvon;\n3) Poykand;\n4) Qilichniyozboy;\n5) Tuyatortar.",
+      "o": [
+        "A) 3, 4",
+        "B) 1, 5",
+        "C) 2, 4",
+        "D) 1, 3"
+      ],
+      "a": 3
+    },
+    {
+      "id": 11,
+      "type": "test",
+      "source": "2025-yil 22-fevral, 1-smena",
+      "q": "Tarixiy davlatni aniqlang.\nUshbu davlat VI asr oʻrtalarida Oltoy va Janubiy Sibirda yashagan turkiy qabilalarning birlashuvi natijasida vujudga kelgan. 552-yilda uning asoschisi oliy hukmdor deb eʼlon qilingan, Oltoy esa davlatning markazi qilib belgilangan. Gʻarbga qilingan yurishlar natijasida 555-yildayoq Sirdaryo va Orol dengizi boʻylarigacha choʻzilgan keng oʻlkalar egallangan. Sosoniylar bilan tuzilgan harbiy ittifoq koʻmagida eftallar davlatiga barham berilgan. Buyuk Ipak yoʻli ustidan nazorat uchun Vizantiya, Xitoy va Eron bilan raqobat olib borgan.",
+      "o": [
+        "A) Kidariylar davlati",
+        "B) Turk xoqonligi",
+        "C) Uygʻur xoqonligi",
+        "D) Xioniylar davlati"
+      ],
+      "a": 1
+    },
+    {
+      "id": 12,
+      "type": "test",
+      "source": "BMBA rasmiy namunaviy testi (T-357)",
+      "q": "Quyidagi maʼlumotlar asosida tarixiy davlatni aniqlang.\nIlk oʻrta asrlarga oid bu davlatning markazi Oltoy boʻlgan. VI asr ikkinchi yarmida Eftaliylar davlatini tor-mor keltirib, katta davlatga asos solgan. Ushbu davlat hukmdorlari Oʻrta Osiyoni oʻzlariga boʻysundirib, mahalliy hokimliklardan har yili belgilangan miqdorda oʻlpon olib turgan. Boʻysundirilgan hududlarni mahalliy hokimlar orqali boshqarish tartibi hamda Vizantiya, Xitoy va Eron bilan doimiy raqobati natijasida davlat zaiflashib, sharqiy va gʻarbiy qismlarga boʻlinib ketgan.",
+      "o": [
+        "A) Xioniylar davlati",
+        "B) Tohiriylar davlati",
+        "C) Kidariylar davlati",
+        "D) Turk xoqonligi"
+      ],
+      "a": 3
+    },
+    {
+      "id": 13,
+      "type": "test",
+      "source": "2024-yil 12-oktyabr",
+      "q": "Tarixiy davlatni aniqlang.\nUshbu davlat aholisining katta qismi oʻtroq dehqonchilik, hunarmandchilik va savdo bilan shugʻullangan. VII asrning birinchi yarmida davlatda boshqaruv islohoti oʻtkazilib, mahalliy hukmdorlarga yabgʻu unvoni berilgan, ular ustidan nazorat qilish uchun tudunlar yuborilgan.",
+      "o": [
+        "A) Eftaliylar davlati",
+        "B) Sharqiy Turk xoqonligi",
+        "C) Gʻarbiy Turk xoqonligi",
+        "D) Turgash xoqonligi"
+      ],
+      "a": 2
+    },
+    {
+      "id": 14,
+      "type": "test",
+      "source": "2025-yil 5-dekabr; 2025-yil 6-dekabr, 2-smena",
+      "q": "Tarixiy davlatni aniqlang.\nUshbu davlat VI asr oxirida Turk xoqonligining ikkiga boʻlinishi natijasida vujudga kelgan. Ushbu davlatda Suyab (Oq Beshim), Beshbaliq (Turfan), Ektogʻ (Sharqiy Turkiston) kabi shaharlar qarorgoh vazifasini bajargan. Davlat oʻz ehtiyoji va hayotiy zaruratidan kelib chiqib «oʻnlik» tizimini yaratgan, vassal hokimliklar hududida oʻz qarorgohlarini barpo etgan. Davlat boshqaruvining barcha boʻgʻinlarida lavozim egalari harbiy unvonga ega boʻlishi shart hisoblangan. Toʻn yabgʻu davrida (618‒630) davlat eng qudratli davriga erishgan.",
+      "o": [
+        "A) Gʻarbiy Turk xoqonligi",
+        "B) Eftaliylar davlati",
+        "C) Qoraxoniylar davlati",
+        "D) Sharqiy Turk xoqonligi"
+      ],
+      "a": 0
+    },
+    {
+      "id": 15,
+      "type": "test",
+      "source": "2025-yil 23-may, 1-smena",
+      "q": "VII asrning birinchi yarmida Gʻarbiy Turk xoqonligi bilan Xitoy oʻrtasida iqtisodiy aloqalar faollashdi. Bir yilning oʻzida qaysi hududlardan Xitoyga birlashgan savdo karvoni yetib borganini aniqlang.\n1) Choch;\n2) Buxoro;\n3) Samarqand;\n4) Xorazm;\n5) Ishtixon;\n6) Fargʻona;\n7) Ustrushona;\n8) Termiz.",
+      "o": [
+        "A) 2, 3, 5, 7",
+        "B) 1, 3, 5, 8",
+        "C) 3, 6, 7, 8",
+        "D) 1, 2, 4, 5"
+      ],
+      "a": 0
+    },
+    {
+      "id": 16,
+      "type": "test",
+      "source": "2025-yil 24-may, 4-smena",
+      "q": "VII asrning birinchi yarmida (627-yil) bir yilning oʻzida Xitoyga birlashgan juda katta savdo karvoni yuborilgan hududlarni toping.\n1) Poykand;\n2) Buxoro;\n3) Samarqand;\n4) Xorazm;\n5) Fargʻona;\n6) Ishtixon;\n7) Ustrushona.",
+      "o": [
+        "A) 2, 3, 4, 5",
+        "B) 2, 3, 6, 7",
+        "C) 2, 3, 5, 6",
+        "D) 1, 4, 6, 7"
+      ],
+      "a": 1
+    },
+    {
+      "id": 17,
+      "type": "test",
+      "source": "2026-yil 19-yanvar",
+      "q": "Quyida berilgan mualliflar va ularning asarlari toʻgʻri moslashtirilgan javobni toping.\n1) Ahmadali Asqarov; 2) Usmon Turon; 3) Abu Bakr Narshaxiy; 4) Azamat Ziyo.\na) «Oʻzbek davlatchiligi tarixi»;\nb) «Zafarnoma»;\nc) «Turkiy xalqlar mafkurasi»;\nd) «Buxoro tarixi»;\ne) «Devonu lugʻotit turk»;\nf) «Oʻzbek xalqining etnogenezi va etnik tarixi».",
+      "o": [
+        "A) 1-e, 2-d, 3-c, 4-a",
+        "B) 1-f, 2-c, 3-d, 4-a",
+        "C) 1-f, 2-d, 3-e, 4-b",
+        "D) 1-e, 2-c, 3-d, 4-f"
+      ],
+      "a": 1
+    },
+    {
+      "id": 18,
+      "type": "test",
+      "source": "2026-yil 19-yanvar",
+      "q": "Tarixiy davlatni aniqlang.\nBu davlat VI asr oʻrtalarida tashkil topgan boʻlib, 563‒567-yillarda Sosoniylar bilan ittifoqda Eftaliylar davlatini tor-mor etgan. VI asr oxirida Buxoroda Abruy boshchiligida qoʻzgʻolon koʻtarildi. Qoʻzgʻolondan vahimaga tushgan mulkdor dehqonlar va boy savdogarlar Buxoro viloyatini tark etib, Turkiston va Taroz atrofiga borib oʻrnashdilar va ushbu davlat hukmdoriga murojaat qilib, qoʻzgʻolonchilarga qarshi kurashda yordam soʻradilar. Hukmdor oʻz oʻgʻli boshchiligida qoʻshin yuborib, qoʻzgʻolonni bostirdi. Qoʻzgʻolon bostirilgach, hukmdorning oʻgʻli Buxoroda hokim etib qoldirilgan.",
+      "o": [
+        "A) Eftaliylar davlati",
+        "B) Kidariylar davlati",
+        "C) Turk xoqonligi",
+        "D) Sosoniylar davlati"
+      ],
+      "a": 2
+    },
+    {
+      "id": 19,
+      "type": "test",
+      "source": "2025-yil 24-may, 4-smena",
+      "q": "Quyida berilgan tarixchi olimlar va ularning asarlari toʻgʻri moslashtirilgan javobni toping.\n1) Ahmadali Asqarov; 2) A. Sagdullayev; 3) Akbar Zamonov; 4) Azamat Ziyo.\na) «Qadimgi Oʻzbekiston ilk yozma manbalarda»;\nb) «Siyosatnoma»;\nc) «Oʻzbek davlatchiligi tarixi»;\nd) «Oʻzbek xalqining kelib chiqish tarixi»;\ne) «Ilk oʻrta asrlardagi Choch tarixidan»;\nf) «Oʻrta asr tarixiy shaxslari hayotining ayrim nomaʼlum sahifalari».",
+      "o": [
+        "A) 1-d, 2-a, 3-f, 4-c",
+        "B) 1-e, 2-d, 3-b, 4-a",
+        "C) 1-d, 2-e, 3-f, 4-b",
+        "D) 1-e, 2-a, 3-b, 4-c"
+      ],
+      "a": 0
+    },
+    {
+      "id": 20,
+      "type": "test",
+      "source": "2024-yil 1-dekabr, 2-smena",
+      "q": "Choch hududida qaysi hukmdorlarning tangalari muomalada boʻlganligi aniqlangan?",
+      "o": [
+        "A) Tardu xoqon va Toʻn yabgʻu",
+        "B) Tardu xoqon va Tegin Tyanchji",
+        "C) Toʻn yabgʻu va Varxuman",
+        "D) Varxuman va Tegin Tyanchji"
+      ],
+      "a": 0
+    },
+    {
+      "id": 21,
+      "type": "test",
+      "source": "2025-yil 22-fevral, 2-smena",
+      "q": "Turkiyalik olim Usmon Turonning «Turkiy xalqlar mafkurasi» kitobida turkiylar haqida keltirilgan toʻgʻri mulohazalar koʻrsatilgan javobni aniqlang.\n1) egar-jabduq, uzangi va tizgin kabi anjomlarni kashf etganlar;\n2) turklar chinliklardan otga minish va uzun qilichdan foydalanishni oʻrganib olganlar;\n3) qogʻoz ishlab chiqarishni birinchi boʻlib oʻzlashtirib, uni chinliklarga oʻrgatganlar;\n4) chinliklar turklardan otga minishni, uzun qilichdan foydalanishni va jangovar kiyim yasashni oʻrganib olganlar;\n5) jangda otdan faqat yuk tashish vositasi sifatida foydalanganlar.",
+      "o": [
+        "A) 1, 4",
+        "B) 2, 4",
+        "C) 1, 3",
+        "D) 2, 5"
+      ],
+      "a": 0
+    },
+    {
+      "id": 22,
+      "type": "test",
+      "source": "2025-yil 23-may, 3-smena",
+      "q": "Quyida berilgan olimlar va ularning asarlari toʻgʻri moslashtirilgan javobni toping.\n1) Abu Rayhon Beruniy; 2) Ahmad al-Fargʻoniy; 3) Abu Nasr Forobiy; 4) Muhammad ibn Muso al-Xorazmiy.\na) «Kitob ar-ruhoma»;\nb) «Manoqib al-atrok»;\nc) «Kitob at-tafhim»;\nd) «Urush va tinch turmush haqida kitob»;\ne) «Adab an-nafs»;\nf) «Yetti iqlimni hisoblash haqida».",
+      "o": [
+        "A) 1-c, 2-a, 3-e, 4-f",
+        "B) 1-c, 2-f, 3-d, 4-a",
+        "C) 1-b, 2-a, 3-d, 4-f",
+        "D) 1-e, 2-f, 3-b, 4-a"
+      ],
+      "a": 1
+    },
+    {
+      "id": 23,
+      "type": "test",
+      "source": "2026-yil 5-aprel, 3-smena",
+      "q": "Quyidagilardan Zarafshon vodiysida devoriy suratlar va haykallar topilgan yodgorliklarni toping.\n1) Afrosiyob;\n2) Bolaliktepa;\n3) Panjikent;\n4) Quva;\n5) Varaxsha;\n6) Tuproqqalʼa.",
+      "o": [
+        "A) 1, 3, 4",
+        "B) 1, 3, 5",
+        "C) 3, 4, 5",
+        "D) 1, 2, 6"
+      ],
+      "a": 1
+    },
+    {
+      "id": 24,
+      "type": "test",
+      "source": "2026-yil 17-yanvar",
+      "q": "Tarixiy voqea (sabab) va uning natijasi NOMUVOFIQ berilgan qatorlarni aniqlang.\n\n| № | Sabab | Natija |\n| --- | --- | --- |\n| 1 | Yaponiyaning Manchjuriyani bosib olishi | Yaponiya Millatlar Ligasiga aʼzo boʻldi |\n| 2 | AQSHda hindu qabilalarining oq tanli koʻchmanchilarga qarshi kurashining magʻlubiyat bilan tugashi | AQSHda fuqarolar urushi boshlandi |\n| 3 | 1558-yilda «Moskva kompaniyasi» elchisi Antoni Jenkinsonning Buxoroga kelishi | Rossiya va Buxoro xonligi oʻrtasida savdo va diplomatik aloqalar yoʻlga qoʻyildi |\n| 4 | A. Linkolnning AQSH prezidenti etib saylanishi | qulchilik tarafdorlari mamlakatda hokimiyatni qoʻlga oldi |\n| 5 | S. Bolivarning Yangi Granada ozod boʻlishiga yordam berishi | Buyuk Kolumbiya respublikasi tashkil topdi |\n| 6 | Qutayba ibn Muslimning Xurosonga noib etib tayinlanishi | abbosiylar xalifalikda hokimiyatga keldi |\n| 7 | 1924-yilgi milliy-hududiy chegaralanish | Turkiston ASSR, Buxoro va Xorazm respublikalari tuzildi |",
+      "o": [
+        "A) 1, 2, 3, 4, 5",
+        "B) 3, 4, 5, 6, 7",
+        "C) 1, 2, 4, 6, 7",
+        "D) 1, 2, 5, 6, 7"
+      ],
+      "a": 2
+    },
+    {
+      "id": 25,
+      "type": "test",
+      "source": "BMBA birinchi rasmiy namunaviy testi",
+      "q": "Quyidagi tarixiy voqealar (maʼlumotlar) toʻgʻri xronologik ketma-ketlikda koʻrsatilgan javobni toping.\n1) Movarounnahrda Shayboniylar sulolasi hokimiyat tepasiga keldi;\n2) Gʻaznaviylar davlati Sharqning eng qudratli davlatlaridan biriga aylandi;\n3) Buxoro amirligiga asos solindi;\n4) Qutayba ibn Muslim boshliq arab qoʻshinlari Movarounnahrga harbiy yurishini boshladi;\n5) Safforiylar davlatiga asos solindi;\n6) Tohiriylar davlatiga asos solindi.",
+      "o": [
+        "A) 2, 1, 3, 4, 6, 5",
+        "B) 4, 6, 5, 2, 1, 3",
+        "C) 5, 2, 1, 3, 4, 6",
+        "D) 1, 3, 4, 6, 5, 2"
+      ],
+      "a": 1
+    },
+    {
+      "id": 26,
+      "type": "test",
+      "source": "2024-yil 7-aprel",
+      "q": "Jadvalda harflar bilan belgilangan kataklarga quyida berilgan maʼlumotlardan moslarini qoʻyib toʻgʻri javobni toping.\n\n| Asr | Oʻzbekiston tarixidagi voqea | Jahon tarixidagi voqea |\n| --- | --- | --- |\n| a | Sugʻdda Gʻurak va Devashtich boshchiligidagi qoʻzgʻolon | b |\n| XVI | c | Iso jamiyati (iyezuitlar ordeni)ning tuzilishi |\n| d | e | Xitoyda min sulolasi hukmronligining tugashi |\n| XVIII | Norboʻtabiyning «fals» deb atalgan tangalar zarb ettirishi | f |\n| g | Amir Nasrullaning Qoʻqon xonligini egallashi | h |\n| XV | i | j |\n\nMaʼlumotlar: 1) Qurdoba amirligining tashkil topishi; 2) XIX asr; 3) Buxoroda mangʻitlar sulolasi hukmronligining boshlanishi; 4) VIII asr; 5) AQSHda fuqarolar urushining boshlanishi; 6) XIV asr; 7) Buxoro xonligida ashtarxoniylar sulolasi hukmronligining oʻrnatilishi; 8) Koreyada qirol Yongjo hukmronligi; 9) IX asr; 10) shayboniylar sulolasining hokimiyatga kelishi; 11) Rossiyada Pyotr I ning taxtga chiqishi; 12) XVII asr; 13) Mirzo Ulugʻbekning Movarounnahr hokimi etib tayinlanishi; 14) Koreyada Li sulolasining hokimiyatga kelishi; 15) Konstantinopolning usmoniy turklar tomonidan egallanishi; 16) XX asr; 17) Qoʻqon xonligining tashkil topishi; 18) Amir Temur davlatining tashkil topishi.",
+      "o": [
+        "A) a-4, b-1, c-10, d-12, e-7, f-8, g-2, h-5, i-13, j-15",
+        "B) a-9, b-1, c-17, d-2, e-3, f-8, g-16, h-15, i-10, j-5",
+        "C) a-9, b-11, c-17, d-2, e-7, f-1, g-16, h-15, i-10, j-5",
+        "D) a-4, b-11, c-10, d-12, e-3, f-1, g-2, h-5, i-13, j-15"
+      ],
+      "a": 0
+    },
+    {
+      "id": 27,
+      "type": "test",
+      "source": "2026-yil 31-oktyabr, 1-smena",
+      "q": "Ashras ibn Abdulloh Xuroson noibi boʻlgan davrda arab xalifaligini boshqargan xalifani aniqlang.",
+      "o": [
+        "A) Valid ibn Abdulmalik",
+        "B) Umar ibn Abdulaziz",
+        "C) Hishom ibn Abdulmalik",
+        "D) Yazid ibn Abdulmalik"
+      ],
+      "a": 2
+    },
+    {
+      "id": 28,
+      "type": "test",
+      "source": "2025-yil 22-fevral, 1-smena",
+      "q": "751-yilda Talas yaqinidagi jangda asir tushgan xitoylik jangchilar mahalliy hunarmandlarga qanday mahsulot ishlab chiqarish sirini oʻrgatgan?",
+      "o": [
+        "A) porox",
+        "B) chinni",
+        "C) qogʻoz",
+        "D) kompas"
+      ],
+      "a": 2
+    },
+    {
+      "id": 29,
+      "type": "test",
+      "source": "2026-yil 19-yanvar",
+      "q": "Quyidagilardan Buyuk Ipak yoʻlida joylashgan shaharni aniqlang.",
+      "o": [
+        "A) Tombuktu",
+        "B) Bogʻot",
+        "C) Koshgʻar",
+        "D) Nagasaki"
+      ],
+      "a": 2
+    },
+    {
+      "id": 30,
+      "type": "test",
+      "source": "2026-yil 31-oktyabr, 2-smena",
+      "q": "751-yil iyulda Talas daryosi boʻyida arablar bilan Xitoy qoʻshinlari oʻrtasida boʻlgan jangda Xitoy qoʻshini tarkibidagi qaysi xalq jangchilari arablarga qarshi kurashdan bosh tortib, xitoyliklar qoʻshinining ort qismiga zarba bergan?",
+      "o": [
+        "A) fargʻonaliklar",
+        "B) qarluqlar",
+        "C) qashqarliklar",
+        "D) kucharliklar"
+      ],
+      "a": 1
+    },
+    {
+      "id": 31,
+      "type": "test",
+      "source": "BMBA rasmiy namunaviy testi (T-357)",
+      "q": "Movarounnahrdagi ichki ziddiyatlardan foydalanib, Xitoy imperatorining qoʻshinlari 751-yilda Turkistonga bostirib kiradi. Talas yaqinidagi jangda asir tushgan xitoylik jangchilar hunarmandchilikdan xabardor boʻlib, oʻz hayotlarini saqlab qolish niyatida ular mahalliy hunarmandlarga qaysi mahsulotni tayyorlash sir-sinoatlarini oʻrgatishgan?",
+      "o": [
+        "A) sopol idishlar tayyorlashni",
+        "B) rangli shisha tayyorlashni",
+        "C) kimxob va gilamlar toʻqishni",
+        "D) qogʻoz ishlab chiqarishni"
+      ],
+      "a": 3
+    },
+    {
+      "id": 32,
+      "type": "test",
+      "source": "2025-yil 23-may, 2-smena",
+      "q": "Jadvalda harflar bilan belgilangan kataklarga quyida berilgan maʼlumotlardan moslarini qoʻyib toʻgʻri javobni toping.\n\n| Asr | Oʻzbekiston tarixidagi voqea | Jahon tarixidagi voqea |\n| --- | --- | --- |\n| a | Muqanna boshchiligidagi «Oq kiyimlilar» qoʻzgʻoloni | b |\n| IX | c | d |\n| e | moʻgʻullarning Movarounnahrni istilo qilishi | Toʻrtinchi salib yurishi |\n| XIV | f | Yuz yillik urush |\n| g | Abdullaxon II ning pul islohoti | h |\n| i | j | Koreyada qirol Yonjo hukmronligi |\n\nMaʼlumotlar: 1) Tohiriylar davlatining tashkil topishi; 2) XV asr; 3) XIII asr; 4) Mahmud Torobiy qoʻzgʻoloni; 5) XVIII asr; 6) Sarbadorlar harakati; 7) XVI asr; 8) Muqaddas Rim imperiyasining tashkil topishi; 9) XVII asr; 10) Rossiyada Ivan IV ning podsho unvonini olishi; 11) Qoʻqon xonligining tashkil topishi; 12) VIII asr; 13) Ashtarxoniylar sulolasining Buxoroda hokimiyatga kelishi; 14) Verden shartnomasining tuzilishi; 15) Ispaniyada Kordova amirligining tashkil topishi; 16) Angliyada «Shonli inqilob»; 17) VII asr; 18) XII asr.",
+      "o": [
+        "A) a-12, b-15, c-1, d-14, e-3, f-6, g-7, h-10, i-5, j-11",
+        "B) a-17, b-14, c-1, d-15, e-18, f-4, g-7, h-16, i-5, j-11",
+        "C) a-12, b-15, c-11, d-14, e-18, f-4, g-2, h-16, i-9, j-13",
+        "D) a-17, b-14, c-11, d-15, e-3, f-6, g-2, h-10, i-9, j-13"
+      ],
+      "a": 0
+    },
+    {
+      "id": 33,
+      "type": "test",
+      "source": "2025-yil 6-dekabr, 1-smena",
+      "q": "Tarixiy shaxsni aniqlang.\nUning asl ismi Hoshim ibn Hakim boʻlib, u arab va fors tillarini yaxshi bilgan. Mazdakiylik gʻoyalariga asoslangan taʼlimotni targʻib qilib, «oq kiyimlilar» harakatiga boshchilik qilgan. U boshchilik qilgan qoʻzgʻolon 776-yilda boshlanib, Movarounnahrning katta qismini qamrab olgan. 783-yilda Som qalʼasidagi qarorgohi qamal qilinib, qoʻzgʻolonchilar taslim boʻlgan. Istilochilarga taslim boʻlishni istamagan bu yoʻlboshchi oʻzini yonib turgan tandirga tashlab halok boʻlgan.",
+      "o": [
+        "A) Muqanna",
+        "B) Mahmud Torobiy",
+        "C) Rofe ibn Lays",
+        "D) Abu Muslim"
+      ],
+      "a": 0
+    },
+    {
+      "id": 34,
+      "type": "test",
+      "source": "2026-yil 31-oktyabr, 1-smena",
+      "q": "Movarounnahrda Muqanna boshchiligidagi qoʻzgʻolon davom etgan yillarda sodir boʻlgan voqeani aniqlang.",
+      "o": [
+        "A) Puate yaqinidagi jangda franklarning arablar yurishini toʻxtatishi",
+        "B) Ronseval darasidagi jangda graf Rolandning halok boʻlishi",
+        "C) Buyuk Karlning Rimda imperator deb eʼlon qilinishi",
+        "D) Rofe ibn Lays boshchiligida xalifalikka qarshi qoʻzgʻolon koʻtarilishi"
+      ],
+      "a": 1
+    },
+    {
+      "id": 35,
+      "type": "test",
+      "source": "2024-yil 1-dekabr, 2-smena",
+      "q": "Tarixiy davlatni aniqlang.\nUshbu davlatga asos solgan turkiy qabilalar dastlab Oltoyning gʻarbida, soʻngra Irtish daryosining oʻrta oqimida yashagan. VI‒VII asrlarda ular Turk xoqonligi tarkibiga kirgan. 751-yilgi Talas jangida bu qabilalar Tan armiyasi tarkibida boʻlsa-da, arablarga qarshi kurashdan bosh tortib, xitoyliklar qoʻshinining ort qismiga zarba bergan. Davlat VIII asr oʻrtalarida Yettisuv oʻlkasida tashkil topgan, uning poytaxti Chu daryosidan shimolroqda joylashgan Suyob shahri boʻlgan. Hukmdori «yabgʻu» («jabgʻu») deb yuritilgan, X asr oʻrtalariga borganda aholisining kattagina qismi islom dinini qabul qilgan.",
+      "o": [
+        "A) Qarluqlar davlati",
+        "B) Qoraxoniylar davlati",
+        "C) Oʻgʻuz yabgʻuligi",
+        "D) Kimaklar xoqonligi"
+      ],
+      "a": 0
+    },
+    {
+      "id": 36,
+      "type": "test",
+      "source": "2025-yil 24-may, 4-smena",
+      "q": "Tarixiy davlatni aniqlang.\nUshbu davlat Sharqiy Turkiston, Yettisuv va Tyanshanning janubida tashkil topgan. Unda turkiy sulola hukmronlik qilgan, davlatning tashkil topishida qarluq, chigil va yagʻmo qabilalari yetakchi rol oʻynagan. Davlatning poytaxtlari Bolasogʻun va Qashqar shaharlari boʻlgan. 999-yilda bu davlat qoʻshinlari Buxoroni egallab, Somoniylar davlatiga barham bergan. 1006‒1008-yillarda bu davlat qoʻshinlari Xurosonga bostirib kirgan, biroq Mahmud Gʻaznaviy ularni haydab chiqargan.",
+      "o": [
+        "A) Qoraxitoylar davlati",
+        "B) Qoraxoniylar davlati",
+        "C) Saljuqiylar davlati",
+        "D) Gʻarbiy Turk xoqonligi"
+      ],
+      "a": 1
+    },
+    {
+      "id": 37,
+      "type": "test",
+      "source": "BMBA birinchi rasmiy namunaviy testi",
+      "q": "Jadvalda harflar bilan belgilangan kataklarga quyida berilgan maʼlumotlardan moslarini qoʻyib toʻgʻri javobni toping.\n\n| Asr | Oʻzbekiston tarixidagi voqea | Jahon tarixidagi voqea |\n| --- | --- | --- |\n| a | Yettisuv oʻlkasida Qarluqlar davlatining tashkil topishi | b |\n| c | d | Angliyada «Qizil va oq gullar» urushi |\n| X | e | f |\n| g | Anushteginiylar sulolasidan boʻlgan xorazmshoh Takash hukmronligining boshlanishi | h |\n| i | j | Angliyaning Respublika deb eʼlon qilinishi |\n| XIX | k | l |\n\nMaʼlumotlar: 1) Xorazmda afrigʻiylar sulolasi hukmronligining barham topishi; 2) VIII asr; 3) Simonoseki sulhining imzolanishi; 4) XII asr; 5) Buyuk Karlning Ispaniyaga qarshi yurishining muvaffaqiyatsiz tugashi; 6) Abulgʻozi Bahodirxonning Xiva xonligi taxtiga chiqishi; 7) XVIII asr; 8) Angliya qiroli Ioann hukmronligining boshlanishi; 9) XV asr; 10) Said Olimxonning Buxoro amirligi taxtini egallashi; 11) Angliya va Shotlandiya oʻrtasidagi uniya (ittifoq)ning parlament tomonidan qonuniylashtirilishi; 12) XVII asr; 13) Yettisuvgacha boʻlgan yerlarning Xorazmshohlar davlati tasarrufiga oʻtishi; 14) Muhammad Aminxonning Xiva xonligi taxtiga chiqishi; 15) XVI asr; 16) Abu Said Mirzoning turkmanlarga qarshi jangda halok boʻlishi; 17) Xitoyda Min sulolasi hukmronligining boshlanishi; 18) Chexiya davlatining tashkil topishi; 19) Angliya taxtida turgan oranyelar sulolasining oxirgi vakilining vafot etishi.",
+      "o": [
+        "A) a-2, b-1, c-15, d-16, e-5, f-19, g-4, h-3, i-12, j-6, k-6, l-11",
+        "B) a-4, b-8, c-9, d-16, e-1, f-17, g-2, h-5, i-12, j-6, k-10, l-3",
+        "C) a-4, b-18, c-7, d-6, e-13, f-5, g-2, h-8, i-15, j-16, k-14, l-11",
+        "D) a-2, b-5, c-9, d-16, e-1, f-18, g-4, h-8, i-12, j-6, k-14, l-3"
+      ],
+      "a": 3
+    },
+    {
+      "id": 38,
+      "type": "test",
+      "source": "2024-yil 1-dekabr, 1-smena",
+      "q": "Jadvalda harflar bilan belgilangan kataklarga quyida berilgan maʼlumotlardan moslarini qoʻyib toʻgʻri javobni toping.\n\n| Asr | Oʻzbekiston tarixidagi voqea | Jahon tarixidagi voqea |\n| --- | --- | --- |\n| a | b | Alarix boshchiligidagi gotlarning Rimni egallashi |\n| VI | c | d |\n| e | Buxoro, Samarqand va Ustrushonadan birlashgan savdo karvonining Xitoyga yetib borishi | f |\n| g | arablarning Movarounnahrni bosib olishi | h |\n| IX | Tohiriylar davlatining tashkil topishi | i |\n| j | Somoniylar davlatining qulashi | Muqaddas Rim imperiyasining tashkil topishi |\n\nMaʼlumotlar: 1) franklarning Puate jangida arablarni yengishi; 2) Verden shartnomasining tuzilishi; 3) VIII asr; 4) Muhammad paygʻambarning Makkadan Madinaga hijrati; 5) Turk xoqonligining tashkil topishi; 6) Birinchi salib yurishining boshlanishi; 7) Dandanaqon jangi; 8) X asr; 9) VI asr; 10) eftaliylarning Xitoyga ilk bor elchi yuborishi; 11) V asr; 12) Vizantiyada Yustinian qonunlar majmuasining tuzilishi; 13) IX asr; 14) frank qiroli Xlodvigning xristianlikni qabul qilishi; 15) VII asr; 16) Muqanna qoʻzgʻoloni.",
+      "o": [
+        "A) a-9, b-5, c-10, d-12, e-15, f-1, g-3, h-4, i-14, j-13",
+        "B) a-11, b-5, c-10, d-14, e-3, f-4, g-15, h-1, i-6, j-13",
+        "C) a-11, b-10, c-5, d-12, e-15, f-4, g-3, h-1, i-2, j-8",
+        "D) a-9, b-10, c-5, d-14, e-3, f-1, g-15, h-4, i-2, j-8"
+      ],
+      "a": 2
+    },
+    {
+      "id": 39,
+      "type": "test",
+      "source": "2023-yil 21-may",
+      "q": "Tarixiy davlatni aniqlang.\nUshbu davlat asoschisi VIII asr oxiri – IX asr boshlarida xalifalikdagi taxt uchun kurashda faol qatnashib, Abbosiylar siyosatini oʻzgartirishga erishgan. Natijada xalifalikning Xuroson va Movarounnahrdagi bevosita hukmronligi tugagan. Davlatning poytaxti avval Marv, keyinroq Nishopur shahri boʻlgan.",
+      "o": [
+        "A) Safforiylar davlati",
+        "B) Tohiriylar davlati",
+        "C) Somoniylar davlati",
+        "D) Gʻaznaviylar davlati"
+      ],
+      "a": 1
+    },
+    {
+      "id": 40,
+      "type": "test",
+      "source": "2026-yil 18-yanvar",
+      "q": "Tarixiy shaxsni aniqlang.\nU somoniylar sulolasining nufuzli vakili boʻlib, dastlab Buxoroda hokimlik qilgan. Akasi bilan hokimiyat uchun boʻlgan kurashda 888-yilgi jangda gʻolib chiqqan, akasi vafotidan soʻng esa butun Movarounnahrni boshqara boshlagan. 900-yilda Balx yaqinidagi jangda safforiylar qoʻshinini tor-mor etib, ularning davlatiga barham bergan va Movarounnahr bilan Xurosonni yagona davlatga birlashtirgan. Uning davrida Buxoro davlat poytaxtiga aylangan. Uning vafotidan soʻng hokimiyat oʻgʻli Ahmadga oʻtgan.",
+      "o": [
+        "A) Nasr ibn Ahmad",
+        "B) Ahmad ibn Asad",
+        "C) Nasr II",
+        "D) Ismoil Somoniy"
+      ],
+      "a": 3
+    },
+    {
+      "id": 41,
+      "type": "test",
+      "source": "BMBA rasmiy namunaviy testi (T-357)",
+      "q": "Jadvalning harflar bilan belgilangan katakchalariga mos keluvchi maʼlumotlar toʻgʻri koʻrsatilgan javobni belgilang.\n\n| Asr | Oʻzbekiston tarixiga oid voqea | Jahon tarixiga oid voqea |\n| --- | --- | --- |\n| XII | a | b |\n| c | Mahmud Torobiyning moʻgʻullarga qarshi qoʻzgʻolonining boshlanishi | d |\n| e | f | Eronda Safaviylar sulolasi hukmronligining yakunlanishi |\n| XIX | g | h |\n| i | Xurosonda Safforiylar sulolasining hokimiyatga kelishi | j |\n| VIII | k | l |\n\nMaʼlumotlar: 1) Orenburg-Toshkent temiryoʻli qurilishining yakunlanishi; 2) VII asr; 3) Gʻaznaviylar davlatining butunlay tugatilishi; 4) XVIII asr; 5) normannlar tomonidan Londonning bosib olinishi va yoqib yuborilishi; 6) Xorazmda Anushteginlar sulolasining hukmronligi tugatilishi; 7) XI asr; 8) Angliyada birinchi parlamentning chaqirilishi; 9) Buxoro amirining buyrugʻiga koʻra Ost-Indiya kompaniyasi vakillari polkovnik Charlz Stoddart va kapitan Artur Konollining qatl qilinishi; 10) Gʻurak va Divashtich qoʻzgʻolonining boshlanishi; 11) ikkinchi salib yurishining boshlanishi; 12) XIII asr; 13) Koryo sulolasi hukmronligining boshlanishi; 14) Angliyada «Umumiy saylov huquqi uchun kurash ishchi assotsiatsiyasi»ning tuzilishi; 15) XVII asr; 16) A. Bekovich-Cherkasskiy boshchiligidagi ekspeditsiyasining Rossiyadan Xivaga joʻnatilishi; 17) Xitoyda Tan sulolasining hokimiyatga kelishi; 18) IX asr; 19) Italiyada Rim papalari davlati – Papa viloyati tashkil topishi; 20) Rossiya elchisi I. D. Xoxlovning Buxoroga kelishi.",
+      "o": [
+        "A) a-6, b-17, c-7, d-8, e-15, f-16, g-1, h-14, i-18, j-2, k-3, l-19",
+        "B) a-3, b-11, c-12, d-8, e-4, f-16, g-9, h-14, i-18, j-5, k-10, l-19",
+        "C) a-3, b-17, c-7, d-13, e-15, f-20, g-1, h-19, i-18, j-2, k-10, l-14",
+        "D) a-6, b-11, c-12, d-13, e-4, f-20, g-9, h-19, i-15, j-5, k-3, l-14"
+      ],
+      "a": 1
+    },
+    {
+      "id": 42,
+      "type": "test",
+      "source": "2025-yil 23-may, 1-smena",
+      "q": "Jadvalda harflar bilan belgilangan kataklarga quyida berilgan maʼlumotlardan moslarini qoʻyib toʻgʻri javobni toping.\n\n| Asr | Oʻzbekiston tarixidagi voqea | Jahon tarixidagi voqea |\n| --- | --- | --- |\n| IX | Tohiriylar davlati quladi | Buyuk Karl imperiyasi parchalandi |\n| XII | a | b |\n| c | Amir Temur Movarounnahr taxtiga chiqdi | d |\n| XVI | Shayboniylar davlati Buxoro xonligi deb atala boshladi | Ivan IV ning oprichnina siyosati |\n| XVIII | e | f |\n| g | Qoʻqon xonligi tugatildi | Germaniya imperiyasi tashkil topdi |\n\nMaʼlumotlar: 1) XIV asr; 2) Muqaddas Rim imperiyasi tashkil topdi; 3) Fransiyada Jakeriya qoʻzgʻoloni boʻlib oʻtdi; 4) XIII asr; 5) Angliyada «Shonli inqilob» boʻlib oʻtdi; 6) Chingizxon Movarounnahrni bosib oldi; 7) AQSHda Mustaqillik deklaratsiyasi qabul qilindi; 8) XIX asr; 9) Buxoroda mangʻitlar sulolasi hokimiyatga keldi; 10) Germaniyada Fridrix I Barbarossa hukmronligi boshlandi; 11) XVII asr; 12) qoraxitoylar Movarounnahrni boʻysundirdi; 13) Buxoroda ashtarxoniylar sulolasi hokimiyatga keldi.",
+      "o": [
+        "A) a-12, b-2, c-4, d-3, e-13, f-5, g-11",
+        "B) a-6, b-10, c-4, d-5, e-9, f-2, g-8",
+        "C) a-6, b-2, c-1, d-5, e-13, f-7, g-11",
+        "D) a-12, b-10, c-1, d-3, e-9, f-7, g-8"
+      ],
+      "a": 3
+    },
+    {
+      "id": 43,
+      "type": "test",
+      "source": "2025-yil 23-may, 2-smena",
+      "q": "Quyida berilgan tarixchi olimlar va ularning asarlari toʻgʻri moslashtirilgan javobni toping.\n1) Azamat Ziyo; 2) Ahmadali Asqarov; 3) Akbar Zamonov; 4) S. P. Tolstov.\na) «Oʻzbek xalqining kelib chiqish tarixi»;\nb) «Qadimiy Xorazm sivilizatsiyasini izlab»;\nc) «Ilk oʻrta asrlardagi Choch tarixidan»;\nd) «Oʻzbek davlatchiligi tarixi»;\ne) «Turkiy xalqlar mafkurasi»;\nf) «Oʻrta asr tarixiy shaxslari hayotining ayrim nomaʼlum sahifalari».",
+      "o": [
+        "A) 1-d, 2-c, 3-e, 4-b",
+        "B) 1-d, 2-a, 3-f, 4-b",
+        "C) 1-a, 2-d, 3-e, 4-c",
+        "D) 1-e, 2-a, 3-f, 4-c"
+      ],
+      "a": 1
+    },
+    {
+      "id": 44,
+      "type": "test",
+      "source": "2025-yil 22-fevral, 2-smena",
+      "q": "Quyida berilgan mualliflar va ularning asarlari toʻgʻri moslashtirilgan javobni toping.\n1) Istaxriy; 2) Nizomulmulk; 3) Rashiduddin; 4) Imom Termiziy.\na) «Kitob masolik al-mamolik»;\nb) «Siyar al-muluk» («Siyosatnoma»);\nc) «Jomeʼ at-tavorix»;\nd) «Ash-Shamoil an-nabaviya»;\ne) «Tarixi Buxoro»;\nf) «Zayn ul-axbor».",
+      "o": [
+        "A) 1-a, 2-f, 3-c, 4-e",
+        "B) 1-e, 2-b, 3-f, 4-d",
+        "C) 1-a, 2-b, 3-c, 4-d",
+        "D) 1-e, 2-f, 3-d, 4-c"
+      ],
+      "a": 2
+    },
+    {
+      "id": 45,
+      "type": "test",
+      "source": "2025-yil 24-may, 4-smena",
+      "image": "test_rasmlari/7_sinf_ozbekiston_bet_17.jpg",
+      "q": "Quyida berilgan maʼlumotlarni tahlil qilib, Eyler–Venn diagrammasiga mos keladigan javobni aniqlang.\nSaljuqiylar davlati (I) | Gʻaznaviylar davlati (II)\na) Xorazm hududini oʻz tarkibiga qoʻshib olgan;\nb) siyosiy nufuzi Sabuktegin davrida ortib, Somoniylar tomonidan eʼtirof etilgan;\nc) 1006‒1008-yillarda Xurosonga bostirib kirgan qoraxoniylarni haydab chiqargan;\nd) 1025-yilda Mahmud Gʻaznaviy roziligi bilan Xuroson yerlariga koʻchib oʻtgan;\ne) XI asrda Shimoliy Hindistonni egallagan;\nf) 1071-yilda Manzikert yaqinida Vizantiya qoʻshinini tor-mor etgan;\ng) turkiy sulola tomonidan asos solingan;\nh) poytaxti Bolasogʻun shahri boʻlgan;\ni) 1040-yilda Dandanaqon jangida gʻalaba qozongan.",
+      "o": [
+        "A) I – a, b, e; II – d, f, i; III – c, g",
+        "B) I – d, f, i; II – b, c, e; III – a, g",
+        "C) I – a, b, d; II – e, f, i; III – c, h",
+        "D) I – e, f, i; II – b, c, d; III – a, h"
+      ],
+      "a": 1
+    },
+    {
+      "id": 46,
+      "type": "test",
+      "source": "2026-yil 31-oktyabr, 3-smena",
+      "image": "test_rasmlari/7_sinf_ozbekiston_bet_18.jpg",
+      "q": "Quyida berilgan maʼlumotlarni tahlil qilib, Eyler–Venn diagrammasiga mos keladigan javobni aniqlang.\nGʻaznaviylar davlati (I) | Saljuqiylar davlati (II)\na) asoschisi Somoniylar davrida Gʻazna viloyatining noibi va lashkar amiri boʻlgan;\nb) Xurosonni oʻz tasarrufiga olgan;\nc) hukmdori Kichik Osiyoda Vizantiya imperatori Roman IV Diogenni yenggan;\nd) Sotuq Bugʻroxon hukmronligi davrida sulola islomni qabul qilgan;\ne) hukmdori Hazorasp yonidagi jangda Xorazm qoʻshinini yengib, olimlarni oʻz poytaxtiga koʻchirgan;\nf) hukmdori Bagʻdod xalifasidan faxriy unvon olgan;\ng) XII asr boshida sharqiy va gʻarbiy qismlarga boʻlinib ketgan;\nh) hukmdori Hindiston va boshqa yurtlardan keltirilgan oʻljalarni obodonchilik va qurilishga sarflagan;\ni) qoraxitoylarga qarshi qoraxoniylar bilan birgalikda lashkar tortib, magʻlubiyatga uchragan.",
+      "o": [
+        "A) I – c, e, h; II – a, b, g; III – d, f",
+        "B) I – c, f, h; II – a, e, i; III – b, g",
+        "C) I – a, e, h; II – c, g, i; III – b, f",
+        "D) I – a, d, f; II – c, e, i; III – b, g"
+      ],
+      "a": 2
+    },
+    {
+      "id": 47,
+      "type": "test",
+      "source": "2025-yil 22-fevral, 2-smena",
+      "q": "Tarixiy davlatni aniqlang.\nUshbu davlatga X asr oxirida somoniylarning turkiy sarkardalari asos solgan. Uning eng qudratli hukmdori 1017-yilda Xorazmni oʻz davlatiga qoʻshib olgan. Hukmdorlari Hindistonga koʻp marta yurish qilib, katta oʻljalar bilan qaytgan. Davlatda X‒XII asrlarda Gardiziy, Beruniy va Bayhaqiy kabi olimlar ijod qilgan. Bu davlat 1186-yilda gʻuriylar tomonidan tugatilgan.",
+      "o": [
+        "A) Somoniylar davlati",
+        "B) Gʻaznaviylar davlati",
+        "C) Saljuqiylar davlati",
+        "D) Qoraxoniylar davlati"
+      ],
+      "a": 1
+    },
+    {
+      "id": 48,
+      "type": "test",
+      "source": "2024-yil 1-dekabr, 1-smena",
+      "q": "Tarixiy davlatni aniqlang.\nUshbu davlat X‒XII asrlarda mavjud boʻlgan, uning nomi poytaxti nomidan kelib chiqqan. Davlatda viloyat hukmdori voliy, shahar hokimi rais deb yuritilgan. Viloyatda boshqaruv ishlari amid, shaharlarda esa kutvol tomonidan olib borilgan.",
+      "o": [
+        "A) Gʻaznaviylar davlati",
+        "B) Qoraxoniylar davlati",
+        "C) Somoniylar davlati",
+        "D) Buyuk Saljuqiylar davlati"
+      ],
+      "a": 0
+    },
+    {
+      "id": 49,
+      "type": "test",
+      "source": "2025-yil 23-may, 3-smena",
+      "q": "Quyida berilganlardan Gʻaznaviylar davlatida mavjud boʻlgan devonlarni toping.\n1) savdo-tijorat devoni;\n2) harbiy ishlar devoni;\n3) elchilik va rasmiy tadbirlar devoni;\n4) maorif devoni;\n5) mulkchilik va soliq ishlari devoni;\n6) moliya devoni;\n7) xat-xabar devoni.",
+      "o": [
+        "A) 2, 3, 6, 7",
+        "B) 1, 2, 4, 6",
+        "C) 3, 4, 5, 7",
+        "D) 1, 3, 6, 7"
+      ],
+      "a": 0
+    },
+    {
+      "id": 50,
+      "type": "test",
+      "source": "2026-yil 17-yanvar",
+      "q": "Yusuf Xos Hojib «Qutadgʻu bilig» asarini qaysi hukmdorga bagʻishlagan?",
+      "o": [
+        "A) Nasr Elakxon",
+        "B) Tavgʻach Bugʻroxon",
+        "C) Satuq Bugʻroxon",
+        "D) Ibrohim Tamgʻachxon"
+      ],
+      "a": 1
+    },
+    {
+      "id": 51,
+      "type": "test",
+      "source": "2025-yil 6-dekabr, 1-smena",
+      "q": "Yusuf Xos Hojib «Qutadgʻu bilig» asarini qaysi hukmdorga taqdim etgan?",
+      "o": [
+        "A) Tavgʻoch Bugʻroxon",
+        "B) Ibrohim Tamgʻachxon",
+        "C) Satuq Bugʻroxon",
+        "D) Arslonxon Muhammad"
+      ],
+      "a": 0
+    },
+    {
+      "id": 52,
+      "type": "test",
+      "source": "2025-yil 6-dekabr, 2-smena",
+      "q": "Mahmud Koshgʻariyning «Devonu lugʻotit turk» asari qaysi abbosiy xalifaga bagʻishlangan?",
+      "o": [
+        "A) al-Qodir",
+        "B) al-Muqtadiy",
+        "C) al-Qoim",
+        "D) al-Mustazhir"
+      ],
+      "a": 1
+    },
+    {
+      "id": 53,
+      "type": "test",
+      "source": "2024-yil 12-oktyabr",
+      "q": "Jadvalda harflar bilan belgilangan kataklarga quyida berilgan maʼlumotlardan moslarini qoʻyib toʻgʻri javobni toping.\n\n| Asr | Oʻzbekiston tarixidagi voqea | Jahon tarixidagi voqea |\n| --- | --- | --- |\n| IX | a | Verden shartnomasining tuzilishi |\n| X | b | Germaniyada Genrix I hukmronligining boshlanishi |\n| c | d | Marokash sultonining Gana davlatini istilo qilishi |\n| XII | e | f |\n| g | moʻgʻullarning Movarounnahrni istilo qilishi | h |\n| XIV | Amir Temurning Movarounnahr taxtiga chiqishi | i |\n\nMaʼlumotlar: 1) qoraxitoylarning Movarounnahrni boʻysundirishi; 2) Mahmud Torobiy qoʻzgʻoloni; 3) Toʻrtinchi salib yurishi; 4) XIII asr; 5) Dandanaqon jangi; 6) Muqanna qoʻzgʻoloni; 7) Tohiriylar davlatining tashkil topishi; 8) X asr; 9) XII asr; 10) Muqaddas Rim imperiyasining tashkil topishi; 11) XI asr; 12) Yuz yillik urushning boshlanishi; 13) Birinchi salib yurishining boshlanishi; 14) Ikkinchi salib yurishining boshlanishi; 15) Maʼmuniylar davlatining tashkil topishi.",
+      "o": [
+        "A) a-15, b-7, c-9, d-5, e-1, f-13, g-11, h-12, i-3",
+        "B) a-15, b-7, c-9, d-1, e-5, f-14, g-11, h-3, i-12",
+        "C) a-7, b-15, c-11, d-1, e-5, f-13, g-4, h-12, i-3",
+        "D) a-7, b-15, c-11, d-5, e-1, f-14, g-4, h-3, i-12"
+      ],
+      "a": 3
+    },
+    {
+      "id": 54,
+      "type": "test",
+      "source": "2024-yil 1-dekabr, 2-smena",
+      "q": "Jadvalda harflar bilan belgilangan kataklarga quyida berilgan maʼlumotlardan moslarini qoʻyib toʻgʻri javobni toping.\n\n| Asr | Oʻzbekiston tarixidagi voqea | Jahon tarixidagi voqea |\n| --- | --- | --- |\n| X | a | Muqaddas Rim imperiyasining tashkil topishi |\n| b | c | xristian cherkovining katolik va pravoslav mazhablariga rasman boʻlinishi |\n| XII | d | e |\n| XIII | f | g |\n| h | Amir Temurning Movarounnahr taxtiga chiqishi | i |\n| j | Ulugʻbek rasadxonasining bunyod etilishi | Konstantinopolning usmoniy turklar tomonidan egallanishi |\n\nMaʼlumotlar: 1) Toʻrtinchi salib yurishi; 2) Chingizxon qoʻshinlarining Movarounnahrga bostirib kirishi; 3) Birinchi salib yurishining boshlanishi; 4) Tohiriylar davlatining tashkil topishi; 5) Vasko da Gama ekspeditsiyasining Hindistonga yetib borishi; 6) XIII asr; 7) Maʼmuniylar davlatining tashkil topishi; 8) XIV asr; 9) XII asr; 10) qoraxitoylarning Movarounnahrni boʻysundirishi; 11) Mahmud Torobiy qoʻzgʻoloni; 12) XI asr; 13) Ikkinchi salib yurishining boshlanishi; 14) XV asr; 15) Dandanaqon jangi; 16) Fransiyada Jakeriya qoʻzgʻoloni.",
+      "o": [
+        "A) a-7, b-12, c-15, d-10, e-13, f-2, g-1, h-8, i-16, j-14",
+        "B) a-7, b-9, c-11, d-2, e-3, f-10, g-13, h-8, i-5, j-14",
+        "C) a-4, b-9, c-15, d-2, e-13, f-10, g-1, h-14, i-5, j-8",
+        "D) a-4, b-12, c-11, d-10, e-3, f-2, g-13, h-14, i-16, j-8"
+      ],
+      "a": 0
+    },
+    {
+      "id": 55,
+      "type": "test",
+      "source": "2025-yil 22-fevral, 1-smena",
+      "q": "Jadvalda harflar bilan belgilangan kataklarga quyida berilgan maʼlumotlardan moslarini qoʻyib toʻgʻri javobni toping.\n\n| Asr | Oʻzbekiston tarixidagi voqea | Jahon tarixidagi voqea |\n| --- | --- | --- |\n| X | Maʼmuniylar davlati tashkil topdi | a |\n| b | c | xristian cherkovi katolik va pravoslav cherkovlariga boʻlindi |\n| XII | d | e |\n| f | moʻgʻullar Movarounnahrni istilo qildi | Ispaniyada Granada amirligi tashkil topdi |\n| XIV | g | Yuz yillik urush boshlandi |\n| XV | Ulugʻbek rasadxonasi bunyod etildi | h |\n\nMaʼlumotlar: 1) XI asr; 2) XII asr; 3) saljuqiylar Dandanaqon jangida gʻaznaviylarni yengdi; 4) Toʻrtinchi salib yurishi boʻlib oʻtdi; 5) Konstantinopol usmoniy turklar tomonidan egallandi; 6) XIII asr; 7) Amir Temur Movarounnahr taxtiga chiqdi; 8) Birinchi salib yurishi boʻlib oʻtdi; 9) Somoniylar davlati tugatildi; 10) Ikkinchi salib yurishi boʻlib oʻtdi; 11) Muqaddas Rim imperiyasi tashkil topdi; 12) X asr; 13) Tohiriylar davlati quladi; 14) Gʻaznaviylar davlati tugatildi.",
+      "o": [
+        "A) a-8, b-1, c-13, d-14, e-4, f-2, g-7, h-10",
+        "B) a-11, b-2, c-3, d-9, e-4, f-12, g-13, h-5",
+        "C) a-11, b-1, c-3, d-14, e-10, f-6, g-7, h-5",
+        "D) a-8, b-2, c-13, d-9, e-10, f-6, g-3, h-4"
+      ],
+      "a": 2
+    },
+    {
+      "id": 56,
+      "type": "test",
+      "source": "2025-yil 23-may, 1-smena",
+      "q": "Tarixiy davlatni aniqlang.\nUshbu davlat 1038‒1308-yillarda mavjud boʻlgan. Davlat eng qudratli davrida Hindukushdan Gʻarbiy Anadolugacha, Oʻrta Osiyodan Fors koʻrfazigacha boʻlgan hududlarni egallagan. Uning qoʻshini 1071-yilda Manzikert jangida Vizantiya imperatori qoʻshinini tor-mor etgan. Davlat Alp Arslon va Malikshoh hukmronligi yillarida yuksalgan. Davlat vaziri Nizomulmulk «Siyosatnoma» asarini yozgan.",
+      "o": [
+        "A) Saljuqiylar davlati",
+        "B) Xorazmshoh-anushteginlar davlati",
+        "C) Qoraxoniylar davlati",
+        "D) Gʻaznaviylar davlati"
+      ],
+      "a": 0
+    },
+    {
+      "id": 57,
+      "type": "test",
+      "source": "2025-yil 23-may, 2-smena",
+      "q": "Tarixiy davlatni aniqlang.\nUshbu davlatga Shimoliy Xitoydan koʻchib kelgan kidanlar asos solgan. Davlat XII‒XIII asrlarda mavjud boʻlgan, uning poytaxti Bolasogʻun shahri boʻlgan. 1137-yilda bu davlat qoʻshinlari Xoʻjand yaqinida Samarqand hukmdori elikxon Mahmudga qattiq zarba bergan. 1141-yilda Katvon jangida saljuqiy sulton Sanjar qoʻshinini tor-mor etgan. 1211-yilda bu davlatda hokimiyatni naymanlar xoni Kuchluk egallab olgan.",
+      "o": [
+        "A) Qoraxoniylar davlati",
+        "B) Gʻaznaviylar davlati",
+        "C) Qoraxitoylar davlati",
+        "D) Saljuqiylar davlati"
+      ],
+      "a": 2
+    },
+    {
+      "id": 58,
+      "type": "test",
+      "source": "2025-yil 23-may, 3-smena",
+      "q": "Tarixiy davlatni aniqlang.\nUshbu davlatga sulton Toʻgʻrulbek asos solgan. Uning asoschisi 1055-yilda Bagʻdodni egallab, abbosiy xalifadan sulton unvonini olgan. Davlat Malikshoh (1072‒1092) davrida eng yuksak choʻqqiga koʻtarilgan. 1071-yilda bu davlat qoʻshinlari Manzikert yaqinida Vizantiya qoʻshinini tor-mor etgan. XII asr boshida davlat sharqiy va gʻarbiy qismlarga boʻlinib ketgan.",
+      "o": [
+        "A) Qoraxoniylar davlati",
+        "B) Gʻaznaviylar davlati",
+        "C) Saljuqiylar davlati",
+        "D) Xorazmshohlar davlati"
+      ],
+      "a": 2
+    },
+    {
+      "id": 59,
+      "type": "test",
+      "source": "2026-yil 31-oktyabr, 1-smena",
+      "q": "Abu Ali Hasan at-Tusiyga «Nizomulmulk» («davlat tartibi») unvonini bergan saljuqiy sultonni aniqlang.",
+      "o": [
+        "A) Tugʻrulbek",
+        "B) Alp Arslon",
+        "C) Barkiyoruq",
+        "D) Sulton Sanjar"
+      ],
+      "a": 1
+    },
+    {
+      "id": 60,
+      "type": "test",
+      "source": "2024-yil 1-dekabr, 1-smena",
+      "q": "Sulton Malikshoh sharq va gʻarb yoʻnalishlari oʻrtasidagi savdoni jonlantirish maqsadida qaysi oʻlkalar savdogarlarini baʼzi savdo toʻlovlaridan ozod etgan?",
+      "o": [
+        "A) Movarounnahr va Xorazm",
+        "B) Suriya va Misr",
+        "C) Xuroson va Iroq",
+        "D) Fors va Kirmon"
+      ],
+      "a": 2
+    },
+    {
+      "id": 61,
+      "type": "test",
+      "source": "2025-yil 6-dekabr, 1-smena",
+      "q": "Tarixiy davlatni aniqlang.\nBu davlatning mustaqilligi Otsiz nomi bilan bogʻliq: u dastavval turkman va qipchoqlarni oʻziga boʻysundirgan, iqtisodiy jihatdan bogʻliq boʻlgan Sirdaryo etaklari va Mangʻishloq yarimorolini egallagan. Davlat poytaxti Gurganj (Urganch) shahri boʻlgan. Keyinchalik hukmdor Takash davrida Nishopur, Ray va Marv zabt etilgan. 1194-yilda Takash saljuqiy sulton Toʻgʻrul III ni yengib, Eronni boʻysundirgan. XIII asr boshida davlat eng yuksak qudratiga erishgan, biroq 1220-yilda moʻgʻullar tomonidan bosib olingan.",
+      "o": [
+        "A) Gʻaznaviylar davlati",
+        "B) Saljuqiylar davlati",
+        "C) Qoraxoniylar davlati",
+        "D) Xorazmshohlar davlati"
+      ],
+      "a": 3
+    },
+    {
+      "id": 62,
+      "type": "test",
+      "source": "2026-yil 17-yanvar",
+      "q": "Tarixiy davlatni aniqlang.\nUshbu davlat hukmdorlaridan biri dastavval turkman va qipchoqlarni oʻziga boʻysundirib, iqtisodiy jihatdan bogʻliq boʻlgan Sirdaryo etaklari va Mangʻishloq yarimorolini egallagan. U saljuqiylar sultoni Sanjarga qaramlikdan bosh tortib, Kaspiy dengizi sohillaridan Sirdaryoning oʻrta oqimigacha boʻlgan yerlarda davlat poydevorini barpo etgan. Keyinroq hukmronlik qilgan hukmdorlardan biri Nishopur, Ray va Marv shaharlarini zabt etib, Gʻarbiy Eronning bir qismi va Kirmonni boʻysundirgan. Davlat poytaxti Gurganj (Urganch) shahri boʻlgan. 1220-yilda bu davlat moʻgʻullar tomonidan bosib olingan.",
+      "o": [
+        "A) Qoraxoniylar davlati",
+        "B) Gʻaznaviylar davlati",
+        "C) Xorazmshohlar davlati",
+        "D) Saljuqiylar davlati"
+      ],
+      "a": 2
+    },
+    {
+      "id": 63,
+      "type": "test",
+      "source": "2026-yil 18-yanvar",
+      "q": "Jadvalda harflar bilan belgilangan kataklarga quyida berilgan maʼlumotlardan moslarini qoʻyib toʻgʻri javobni toping.\n\n| Asr | Oʻzbekiston tarixidagi voqea | Jahon tarixidagi voqea |\n| --- | --- | --- |\n| XII | a | b |\n| c | Samarqanddagi sarbadorlar harakati (Abu Bakr Kalaviy, Xurdak Buxoriy, Mavlonozoda) | d |\n| XV | Ulugʻbek rasadxonasining bunyod etilishi | e |\n| f | Boburning Kobulni egallashi | Rossiyada oprichninaning bekor qilinishi |\n| XVIII | Qoʻqon xonligining tashkil topishi | g |\n| XX | h | Nyurnberg xalqaro sud jarayoni |\n\nMaʼlumotlar: 1) Germaniya imperiyasining tashkil topishi; 2) Konstantinopolning usmoniy turklar tomonidan egallanishi; 3) Oʻzbekiston SSRning tashkil topishi; 4) Birinchi salib yurishining boshlanishi; 5) Fransiyada Jakeriya qoʻzgʻoloni; 6) XIII asr; 7) qoraxitoylarning Movarounnahrni boʻysundirishi; 8) XIV asr; 9) Mahmud Torobiy qoʻzgʻoloni; 10) XVI asr; 11) Fransiyada Bastiliyaning olinishi; 12) XV asr; 13) Toshkentda «Vabo isyoni»; 14) Ikkinchi salib yurishining boshlanishi.",
+      "o": [
+        "A) a-7, b-14, c-8, d-2, e-5, f-10, g-1, h-13",
+        "B) a-7, b-14, c-8, d-2, e-5, f-12, g-11, h-13",
+        "C) a-7, b-14, c-8, d-5, e-2, f-10, g-11, h-3",
+        "D) a-9, b-4, c-6, d-5, e-2, f-10, g-1, h-3"
+      ],
+      "a": 2
+    },
+    {
+      "id": 64,
+      "type": "test",
+      "source": "2025-yil 6-dekabr, 2-smena",
+      "q": "Tarixiy shaxsni aniqlang.\nUning asl ismi Ahmad ibn Umar boʻlgan. U 1145‒1221-yillarda yashagan. Anushteginiylar davrida Xorazmda faoliyat koʻrsatib, oʻz nomi bilan ataluvchi tasavvuf tariqatiga asos solgan va koʻplab shogirdlar tayyorlagan. Moʻgʻul bosqinchilari Urganchga hujum qilganida ularga qarshi mardonavor kurashib halok boʻlgan. U «Shayx valitarosh» («avliyolar yetishtiruvchi») laqabi bilan mashhur boʻlgan.",
+      "o": [
+        "A) Bahouddin Naqshband",
+        "B) Ahmad Yassaviy",
+        "C) Abdulxoliq Gʻijduvoniy",
+        "D) Najmiddin Kubro"
+      ],
+      "a": 3
+    },
+    {
+      "id": 65,
+      "type": "test",
+      "source": "2026-yil 19-yanvar",
+      "q": "Tarixiy shaxsni aniqlang.\nUning hukmronligi davrida davlat oʻz qudratining choʻqqisiga erishgan: davlat sarhadlari Afgʻoniston va Shimoliy Hindistonni oʻz ichiga olgan. U poytaxtni Baqtriyadan Peshovarga koʻchirgan. Uning davrida Hindiston, Xitoy va Rim bilan savdo aloqalari rivojlangan.",
+      "o": [
+        "A) Kudzula Kadfiz",
+        "B) Vima Kadfiz",
+        "C) Vasudeva",
+        "D) Kanishka"
+      ],
+      "a": 3
+    },
+    {
+      "id": 66,
+      "type": "test",
+      "source": "2026-yil 31-oktyabr, 2-smena",
+      "q": "Quyida berilgan allomalar va ularning asarlari toʻgʻri moslashtirilgan javobni toping.\nI. Abu Homid Gʻazzoliy; II. Imom Termiziy; III. Hakim Termiziy; IV. Mahmud Zamaxshariy.\na) «Navodir al-usul fi maʼrifat axbor ar-Rasul»;\nb) «Kitob at-tavhid»;\nc) «Ihyou ulumid-din»;\nd) «Al-Mufassal»;\ne) «Ash-Shamoil an-nabaviya»;\nf) «Al-Adab al-mufrad».",
+      "o": [
+        "A) I-c, II-e, III-a, IV-d",
+        "B) I-b, II-a, III-e, IV-d",
+        "C) I-c, II-a, III-e, IV-f",
+        "D) I-b, II-e, III-a, IV-f"
+      ],
+      "a": 0
+    },
+    {
+      "id": 67,
+      "type": "test",
+      "source": "2024-yil 7-aprel",
+      "q": "Quyida berilgan asarlar va ularning mualliflari toʻgʻri moslashtirilgan javobni toping.\n1) «Ihyou ulumid-din»; 2) «Kitob fitoyi val xurub»; 3) «Ash-Shamoil an-nabaviya»; 4) «Navodir al-usul fi maʼrifat axbor ar-Rasul».\na) Hakim Termiziy;\nb) Imom Buxoriy;\nc) Imom Gʻazzoliy;\nd) Abu Nasr Forobiy;\ne) Abu Muin Nasafiy;\nf) Imom Termiziy.",
+      "o": [
+        "A) 1-c, 2-d, 3-f, 4-a",
+        "B) 1-f, 2-b, 3-e, 4-d",
+        "C) 1-f, 2-d, 3-e, 4-a",
+        "D) 1-c, 2-b, 3-f, 4-d"
+      ],
+      "a": 0
+    },
+    {
+      "id": 68,
+      "type": "test",
+      "source": "2024-yil 12-oktyabr",
+      "q": "Quyida berilgan asarlar va ularning mualliflari toʻgʻri moslashtirilgan javobni toping.\nI. «Ihyou ulum id-din»; II. «Navodir al-usul fi maʼrifat axbor ar-Rasul»; III. «Gʻarib hadislar haqida ajoyib asar»; IV. «Kitob fitoyi val xurub».\na) Abu Nasr Forobiy;\nb) Abu Iso Termiziy;\nc) Abu Hamid Gʻazzoliy;\nd) Mahmud Zamaxshariy;\ne) Hakim Termiziy;\nf) Abu Mansur Moturidiy.",
+      "o": [
+        "A) I-c, II-b, III-d, IV-a",
+        "B) I-c, II-e, III-d, IV-a",
+        "C) I-c, II-e, III-f, IV-b",
+        "D) I-f, II-e, III-d, IV-a"
+      ],
+      "a": 1
+    },
+    {
+      "id": 69,
+      "type": "test",
+      "source": "2025-yil 22-fevral, 1-smena",
+      "q": "Quyida berilgan mualliflar va ularning asarlari toʻgʻri moslashtirilgan javobni toping.\n1) Hakim at-Termiziy; 2) Mahmud Zamaxshariy; 3) Abu Ali ibn Sino; 4) Abu Nasr Forobiy.\na) «Kitob haqiqat al-odamiya»;\nb) Vorislik huquqi ilmi boʻyicha asar;\nc) «Risolatun fi taqsim al-mavjudot»;\nd) «As-siyosat al-madaniya»;\ne) «Al-Jomeʼ as-sahih»;\nf) «Devonu lugʻotit turk».",
+      "o": [
+        "A) 1-a, 2-f, 3-d, 4-c",
+        "B) 1-a, 2-b, 3-c, 4-d",
+        "C) 1-e, 2-b, 3-d, 4-c",
+        "D) 1-e, 2-f, 3-c, 4-d"
+      ],
+      "a": 1
+    },
+    {
+      "id": 70,
+      "type": "test",
+      "source": "2025-yil 22-fevral, 2-smena",
+      "q": "Mahmud Zamaxshariyning «Muqaddimat ul-adab» asari qaysi hukmdorga bagʻishlangan?",
+      "o": [
+        "A) Elarslon",
+        "B) Otsiz",
+        "C) Sulton Sanjar",
+        "D) Takash"
+      ],
+      "a": 1
+    },
+    {
+      "id": 71,
+      "type": "test",
+      "source": "2025-yil 23-may, 2-smena",
+      "q": "Mahmud Zamaxshariyning «Muqaddimat ul-adab» asari qaysi hukmdorga bagʻishlangan?",
+      "o": [
+        "A) Otsiz",
+        "B) Takash",
+        "C) Alouddin Muhammad",
+        "D) Il-Arslon"
+      ],
+      "a": 0
+    },
+    {
+      "id": 72,
+      "type": "test",
+      "source": "BMBA rasmiy namunaviy testi (T-357)",
+      "q": "Quyida keltirilgan mualliflarning yozgan asarlari toʻgʻri moslashtirilgan javobni toping.\n1) Hakim Termiziy; 2) Abul Qosim Mahmud ibn Umar ibn Muhammad (Zamaxshariy); 3) Abu Ali ibn Sino; 4) Abu Nasr Muhammad ibn Muhammad ibn Uzlugʻ tarxon.\na) «Usturlob yasash haqida kitob»;\nb) «Kitob haqiqat al-odamiya»;\nc) «Kitob at-tarix»;\nd) «Risolatun fi taqsim al-mavjudot»;\ne) «Vorislik huquqi ilmi boʻyicha mashq»;\nf) «As-siyosat an-madaniya»;\ng) «Kitob surat-al-arz»;\nh) «Tahqiqi viloyati Buxoro».",
+      "o": [
+        "A) 1-a, 2-h, 3-e, 4-f",
+        "B) 1-b, 2-c, 3-d, 4-e",
+        "C) 1-a, 2-e, 3-h, 4-g",
+        "D) 1-b, 2-e, 3-d, 4-f"
+      ],
+      "a": 3
+    },
+    {
+      "id": 73,
+      "type": "test",
+      "source": "2025-yil 6-dekabr, 2-smena",
+      "q": "Quyida berilgan mualliflar va ularning asarlari toʻgʻri moslashtirilgan javobni toping.\n1) Ibn Sino; 2) Beruniy; 3) Xorazmiy; 4) Forobiy (Abu Nasr ibn Uzlugʻ Tarxon).\na) «Navodir al-usul fi maʼrifat axbor Rasul»;\nb) «Saydana»;\nc) «Risolatun fi taqsim al-mavjudot»;\nd) «Usturlob yordamida azimutni aniqlash haqida»;\ne) «Risola fi-t tanbeh ola asbob as-saodat»;\nf) «Tarixi Buxoro».",
+      "o": [
+        "A) 1-c, 2-b, 3-d, 4-e",
+        "B) 1-c, 2-f, 3-e, 4-d",
+        "C) 1-a, 2-f, 3-d, 4-e",
+        "D) 1-a, 2-b, 3-e, 4-d"
+      ],
+      "a": 0
+    },
+    {
+      "id": 74,
+      "type": "test",
+      "source": "2024-yil 1-dekabr, 1-smena",
+      "q": "Quyida berilgan mualliflar va ularning asarlari toʻgʻri moslashtirilgan javobni toping.\nI. Abu Nasr Forobiy; II. Muso al-Xorazmiy; III. Johiz; IV. Abu Rayhon Beruniy.\na) «Ihyou ulum id-din»;\nb) «Kitob ar-ruhoma»;\nc) «Manoqib al-atrok»;\nd) «Saydana»;\ne) «Adab an-nafs»;\nf) «Asashrat al-Fazila».",
+      "o": [
+        "A) I-f, II-b, III-c, IV-d",
+        "B) I-a, II-b, III-c, IV-d",
+        "C) I-f, II-d, III-c, IV-b",
+        "D) I-f, II-b, III-e, IV-d"
+      ],
+      "a": 0
+    },
+    {
+      "id": 75,
+      "type": "test",
+      "source": "2025-yil 23-may, 1-smena",
+      "q": "Quyida berilgan olimlar va ularning asarlari toʻgʻri moslashtirilgan javobni toping.\n1) Abu Rayhon Beruniy; 2) Ahmad al-Fargʻoniy; 3) Abu Nasr Forobiy; 4) Muhammad al-Xorazmiy.\na) «Kitob fitoyii val xurub»;\nb) «Donishnoma»;\nc) «Kitob at-tafhim»;\nd) «Al-Qonun fi-t-tibb»;\ne) «Yetti iqlimni hisoblash haqida»;\nf) «Kitob ar-ruhoma».",
+      "o": [
+        "A) 1-d, 2-b, 3-c, 4-a",
+        "B) 1-c, 2-e, 3-a, 4-f",
+        "C) 1-c, 2-b, 3-a, 4-f",
+        "D) 1-d, 2-e, 3-b, 4-f"
+      ],
+      "a": 1
+    },
+    {
+      "id": 76,
+      "type": "test",
+      "source": "2026-yil 18-yanvar",
+      "q": "Quyida berilgan mualliflar va ularning asarlari toʻgʻri moslashtirilgan javobni toping.\n1) Mahmud Chagʻminiy; 2) Ismoil Jurjoniy; 3) Muhammad ibn Muso al-Xorazmiy; 4) Abu Nasr Forobiy.\na) «As-siyosat al-madaniya»;\nb) «Al-Qonun al-Masʼudiy»;\nc) «Al-Mulaxxas fi-l-hayʼa»;\nd) «Hind hisobi haqida risola»;\ne) «Al-Xufiy al-Aloiy»;\nf) «Tib qonunlari».",
+      "o": [
+        "A) 1-c, 2-e, 3-d, 4-a",
+        "B) 1-c, 2-e, 3-b, 4-f",
+        "C) 1-e, 2-c, 3-d, 4-f",
+        "D) 1-e, 2-c, 3-b, 4-a"
+      ],
+      "a": 0
+    },
+    {
+      "id": 77,
+      "type": "test",
+      "source": "2024-yil 12-oktyabr",
+      "q": "Ahmad al-Fargʻoniy Sinjor dashtida va ar-Raqqa oraligʻida Yer meridiani bir darajasining uzunligini oʻlchashda qatnashgan paytda arab xalifasi kim boʻlgan?",
+      "o": [
+        "A) Muʼtasim",
+        "B) Amin",
+        "C) Maʼmun",
+        "D) Horun ar-Rashid"
+      ],
+      "a": 2
+    },
+    {
+      "id": 78,
+      "type": "test",
+      "source": "2024-yil 1-dekabr, 2-smena",
+      "q": "Ahmad al-Fargʻoniy Sinjor dashtida Yer meridiani bir darajasining uzunligini oʻlchagan paytda arab xalifasi kim boʻlgan?",
+      "o": [
+        "A) Amin",
+        "B) Maʼmun",
+        "C) Muʼtasim",
+        "D) Horun ar-Rashid"
+      ],
+      "a": 1
+    },
+    {
+      "id": 79,
+      "type": "test",
+      "source": "2026-yil 31-oktyabr, 1-smena",
+      "q": "Tarixiy shaxsni aniqlang.\nBu vatandoshimiz avval Bagʻdoddagi rasadxonada ish olib borgan, soʻngra xalifa Maʼmun topshirigʻiga binoan Damashqdagi rasadxonada osmon jismlari harakati va oʻrnini aniqlash, yangicha zij (astronomik jadval) yaratish ishlariga rahbarlik qilgan. Yer meridiani uzunligini oʻlchash ishlarida ham faol qatnashgan.",
+      "o": [
+        "A) Muhammad ibn Muso al-Xorazmiy",
+        "B) Ahmad al-Fargʻoniy",
+        "C) Abu Bakr ar-Roziy",
+        "D) Abu Nasr Forobiy"
+      ],
+      "a": 1
+    },
+    {
+      "id": 80,
+      "type": "test",
+      "source": "2026-yil 5-aprel, 2-smena",
+      "q": "Quyidagilardan Abu Nasr Forobiy qalamiga mansub asarni aniqlang.",
+      "o": [
+        "A) «Kitob at-tafhim»",
+        "B) «Risola fi-t tanbeh ola asbob as-saodat»",
+        "C) «Kitob al-jabr val-muqobala»",
+        "D) «Risolatun fi taqsim al-mavjudot»"
+      ],
+      "a": 1
+    },
+    {
+      "id": 81,
+      "type": "test",
+      "source": "2026-yil 5-aprel, 3-smena",
+      "q": "Quyida berilgan olimlar va ularning asarlari toʻgʻri moslashtirilgan javobni toping.\n1) Abu Rayhon Beruniy; 2) Abu Ali ibn Sino; 3) Abu Nasr Forobiy; 4) Ahmad al-Fargʻoniy.\na) «Kitob al-jabr val-muqobala»;\nb) «Fazilatli xulqlar»;\nc) «Kitob at-tafhim»;\nd) «Ziji jadidi Koʻragoniy»;\ne) «Yetti iqlimni hisoblash haqida»;\nf) «Risolatun fi taqsim al-mavjudot».",
+      "o": [
+        "A) 1-c, 2-b, 3-f, 4-d",
+        "B) 1-a, 2-f, 3-b, 4-d",
+        "C) 1-a, 2-b, 3-f, 4-e",
+        "D) 1-c, 2-f, 3-b, 4-e"
+      ],
+      "a": 3
+    },
+    {
+      "id": 82,
+      "type": "test",
+      "source": "2026-yil 5-aprel, 1-smena",
+      "q": "1029 ta yulduzning koordinatalari jamlangan jadvalni tuzgan olimni aniqlang.",
+      "o": [
+        "A) Ahmad al-Fargʻoniy",
+        "B) Muhammad al-Xorazmiy",
+        "C) Mirzo Ulugʻbek",
+        "D) Abu Rayhon Beruniy"
+      ],
+      "a": 3
+    },
+    {
+      "id": 83,
+      "type": "test",
+      "source": "2026-yil 31-oktyabr, 2-smena",
+      "q": "Tarixiy shaxsni aniqlang.\nOlim Xorazmda tahsil olgan, keyinchalik Xorazmshoh saroyida toʻplangan olimlar bilan birgalikda ijod qilgan. Bu vatandoshimiz 150 dan ortiq asar yaratgan. Uning ilmiy merosi astronomiya, geografiya, matematika, mineralogiya va tarix sohalarini qamrab olgan. U 1029 ta yulduzning koordinatalari va yulduz kattaliklari qayd etilgan yulduzlar jadvalini hamda dunyoning geografik xaritasini tuzgan. Mustaqillik yillarida olim tavalludining 1050 yilligi YUNESKO hamkorligida keng nishonlangan.",
+      "o": [
+        "A) Abu Nasr Forobiy",
+        "B) Ahmad al-Fargʻoniy",
+        "C) Mirzo Ulugʻbek",
+        "D) Abu Rayhon Beruniy"
+      ],
+      "a": 3
+    },
+    {
+      "id": 84,
+      "type": "test",
+      "source": "2026-yil 31-oktyabr, 3-smena",
+      "q": "Oʻrta asrlarga oid quyidagi voqealardan qay biri boshqalariga nisbatan ENG KEYIN sodir boʻlgan?",
+      "o": [
+        "A) Buyuk Karlning imperator deb eʼlon qilinishi",
+        "B) Boloniya universitetining tashkil topishi",
+        "C) Ibn Sinoning «Tib qonunlari» asarini yozishi",
+        "D) Foma Akvinskiy taʼlimotining yaratilishi"
+      ],
+      "a": 3
+    },
+    {
+      "id": 85,
+      "type": "written",
+      "source": "2024-yil 7-aprel",
+      "context": "Gʻarbiy Turk xoqonligi davrida Movarounnahr va unga qoʻshni mulklarda boshqaruv asosan mahalliy sulolalar qoʻlida qolgan.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "Buxoroda oliy hukmdor qanday nomlangan?",
+          "answers": ["xudot", "buxorxudot"]
+        },
+        {
+          "label": "b",
+          "question": "Keshda oliy hukmdor qanday nomlangan?",
+          "answers": ["ixrid"]
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "type": "written",
+      "source": "2025-yil 22-fevral, 1-smena",
+      "context": "Turk xoqonligi davrida Movarounnahr va unga qoʻshni viloyatlardagi mulklarda mahalliy sulolalar hukmronlik qilib, xoqonga boʻysungan.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "Fargʻonadagi mahalliy hukmdor qanday unvon bilan atalgan?",
+          "answers": ["ixshid"]
+        },
+        {
+          "label": "b",
+          "question": "Ustrushonadagi mahalliy hukmdor qanday unvon bilan atalgan?",
+          "answers": ["afshin"]
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "type": "written",
+      "source": "2026-yil 5-aprel, 2-smena",
+      "context": "X asrda Kiyev Rusi knyazlari qoʻshni koʻchmanchi davlatlarga qarshi yurishlar uyushtirdilar. Ulardan biri Volga boʻyidagi Xazar xoqonligini tor-mor etdi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "22 yoshida taxtga oʻtirib, Xazar xoqonligiga qarshi kurashgan rus knyazining nomini yozing.",
+          "answers": ["Svyatoslav"]
+        },
+        {
+          "label": "b",
+          "question": "Xazar xoqonligi qaysi davlat parchalanib ketgach tashkil topgan?",
+          "answers": ["Gʻarbiy Turk xoqonligi", "G'arbiy Turk xoqonligi"]
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "type": "written",
+      "source": "2025-yil 22-fevral, 2-smena",
+      "context": "VII asrda Gʻarbiy Turk xoqonligi Xitoy bilan uzoq vaqt raqobat qilib, gʻarbiy oʻlkalar ustidan nazorat uchun kurash olib bordi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "xoqonlik kuchaygan davrda Xitoyda hukmron sulola zaiflashib, quladi. Ushbu sulolaning nomini yozing.",
+          "answers": ["suy", "suy sulolasi"]
+        },
+        {
+          "label": "b",
+          "question": "xoqonlik keyinroq boshqa bir Xitoy sulolasi bilan 20 yildan ortiq kurash olib borib, oxiri magʻlub boʻldi. Ushbu sulolaning nomini yozing.",
+          "answers": ["tan", "tan sulolasi"]
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "type": "written",
+      "source": "BMBA rasmiy namunaviy testi (T-357)",
+      "context": "Fargʻona, Sugʻd, Choch, Tohariston, Xorazm va boshqa Gʻarbiy Turk xoqonligining mulklaridagi boshqaruv tartibi asosan mahalliy sulolalar qoʻlida boʻlgan.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "ushbu davrda Fargʻonada oliy hukmdor qanday atalganligining nomini yozing.",
+          "answers": ["ixshid"]
+        },
+        {
+          "label": "b",
+          "question": "ushbu davrda Ustrushonada oliy hukmdor qanday atalganligining nomini yozing.",
+          "answers": ["afshin"]
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "type": "written",
+      "source": "2025-yil 22-fevral, 2-smena",
+      "context": "Gʻarbiy Turk xoqonligining hukmdori Toʻn yabgʻu davrida xoqonlik eng qudratli davriga erishdi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "Toʻn yabgʻu oʻz qarorgohini Choch yaqinidagi qaysi mavzega koʻchirgan?",
+          "answers": ["Mingbuloq"]
+        },
+        {
+          "label": "b",
+          "question": "Chochga noib qilib tayinlangan shahzodaning nomini yozing.",
+          "answers": ["Tegin Tyanchji"]
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "type": "written",
+      "source": "BMBA birinchi rasmiy namunaviy testi",
+      "context": "Arab adibi Johiz turkiy xalqlarning xislatlari haqida bitilgan «Manoqib al-atrok» asarida: «Sosoniy-forslar barcha xalqlardan … (a) sohasida, xitoyliklar – hunarmandchilikda, yunonlar – ilm-fanda, turklar … (b) sohasida ustundirlar», – deb yozadi. Nuqtalar oʻrniga mos keluvchi javoblarni yozing.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "(a) oʻrniga mos keluvchi javobni yozing.",
+          "answers": ["davlatni boshqarish"]
+        },
+        {
+          "label": "b",
+          "question": "(b) oʻrniga mos keluvchi javobni yozing.",
+          "answers": ["harbiy ish"]
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "type": "written",
+      "source": "2026-yil 17-yanvar",
+      "context": "VIII asrda Movarounnahr arab istilochilari va Xitoy imperiyasi oʻrtasidagi kurash maydoniga aylandi, asr oxirida esa arablar hukmronligiga qarshi xalq qoʻzgʻolonlari boshlandi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "VIII asrning birinchi yarmida bir davlat Buyuk Ipak yoʻlini egallash uchun Movarounnahrda arablar bilan bir necha bor urushdi. Ushbu davlatning nomini yozing.",
+          "answers": ["Tan imperiyasi", "Tan"]
+        },
+        {
+          "label": "b",
+          "question": "Muqanna boshchiligidagi «Oq kiyimlilar» qoʻzgʻolonini bostirgan arab xalifasining nomini yozing.",
+          "answers": ["al-Mahdiy"]
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "type": "written",
+      "source": "2026-yil 31-oktyabr, 2-smena",
+      "context": "VII asrning ikkinchi yarmida xalifalikning Xurosondagi noiblari Amudaryodan kechib oʻtib, Movarounnahrga bir necha bor yurish qildi. Bu paytda Buxoroni yosh Tagʻshoda nomidan uning onasi – Xotun boshqarar edi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "673-yilda Buxoro vohasiga bostirib kirib, Poykand va Romitanni egallagan Xuroson noibi kim edi?",
+          "answers": ["Ubaydulloh ibn Ziyod"]
+        },
+        {
+          "label": "b",
+          "question": "676-yilda Buxoro hukmdori Xotunni boʻysunishga majbur etib, soʻngra Samarqandga yurish qilgan Xuroson noibi kim boʻlgan?",
+          "answers": ["Said ibn Usmon"]
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "type": "written",
+      "source": "2024-yil 1-dekabr, 2-smena",
+      "context": "VIII asr boshida arab sarkardasi Qutayba ibn Muslim Movarounnahrni bosib olishga kirishdi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "Qutaybani Xuroson noibi etib tayinlagan xalifaning nomini yozing.",
+          "answers": ["Abdulmalik ibn Marvon"]
+        },
+        {
+          "label": "b",
+          "question": "Qutayba Fargʻonada qaysi xalifaga qarshi isyon koʻtargan?",
+          "answers": ["Sulaymon"]
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "type": "written",
+      "source": "2024-yil 12-oktyabr",
+      "context": "720-yilda Sugʻdda arablarga qarshi kuchli qoʻzgʻolon koʻtarildi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "qoʻzgʻolonga rahbarlik qilgan Sugʻd hukmdorlarining nomini yozing (ikkalasini).",
+          "answers": [
+            "Gʻurak va Devashtich",
+            "G'urak va Devashtich",
+            "Devashtich va Gʻurak",
+            "Devashtich va G'urak",
+            "Gʻurak, Devashtich",
+            "G'urak, Devashtich",
+            "Devashtich, Gʻurak",
+            "Devashtich, G'urak",
+            "Gʻurak va Divashtich",
+            "G'urak va Divashtich",
+            "Divashtich va Gʻurak",
+            "Divashtich va G'urak",
+            "Gʻurak, Divashtich",
+            "G'urak, Divashtich"
+          ]
+        },
+        {
+          "label": "b",
+          "question": "qoʻzgʻolondan soʻng aholini tinchlantirish uchun islomni qabul qilganlardan xiroj va jizya olmaslikka qaror qilgan Xuroson noibi kim boʻlgan?",
+          "answers": ["Ashros"]
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "type": "written",
+      "source": "2026-yil 19-yanvar",
+      "context": "720-yilda Sugʻdda Samarqand ixshidi Gʻurak va Panjikent hokimi Divashtich boshchiligida arablarga qarshi qoʻzgʻolon koʻtarildi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "qoʻzgʻolon boshlangan paytda Xuroson noibi kim edi?",
+          "answers": ["Said ibn Abdulaziz"]
+        },
+        {
+          "label": "b",
+          "question": "qoʻzgʻolonni shafqatsizlik bilan bostirgan yangi Xuroson noibi kim boʻlgan?",
+          "answers": ["Said al-Harashiy"]
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "type": "written",
+      "source": "2026-yil 31-oktyabr, 1-smena",
+      "context": "720-yilda Sugʻd ixshidi Gʻurak va Panjikent hokimi Divashtich boshchiligida arablarga qarshi qoʻzgʻolon boshlandi. Sugʻdliklarga yordam berish uchun Yettisuvdan turk lashkarlari ham yetib kelgan.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "qoʻzgʻolon boshlangan paytda Xurosonda kim noiblik qilgan?",
+          "answers": ["Said ibn Abdulaziz"]
+        },
+        {
+          "label": "b",
+          "question": "ushbu noib qaysi umaviy xalifa davrida Xurosonga tayinlangan?",
+          "answers": ["Yazid II"]
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "type": "written",
+      "source": "2026-yil 5-aprel, 2-smena",
+      "context": "750-yilda Buxoroda abbosiylar hokimiyatiga qarshi qoʻzgʻolon koʻtarildi. Qoʻzgʻolonchilar shaharni egallab oldilar.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "qoʻzgʻolonga kim boshchilik qilgan?",
+          "answers": ["Sharik ibn Shayx"]
+        },
+        {
+          "label": "b",
+          "question": "qoʻzgʻolonni bostirish uchun Abu Muslim kim boshchiligida 10 ming kishilik qoʻshin yuborgan?",
+          "answers": ["Ziyod ibn Solih"]
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "type": "written",
+      "source": "2025-yil 23-may, 2-smena",
+      "context": "VIII‒IX asrlarda Arab xalifaligiga qarshi Movarounnahr va Ozarbayjonda yirik xalq qoʻzgʻolonlari boʻlib oʻtgan.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "Movarounnahrda Muqanna boshchiligida «Oq kiyimlilar» qoʻzgʻoloni boshlandi. Shu paytda hukmronlik qilgan xalifaning nomini yozing.",
+          "answers": ["al-Mansur"]
+        },
+        {
+          "label": "b",
+          "question": "Ozarbayjonda Bobak boshchiligida qoʻzgʻolon boshlandi. Shu paytda hukmronlik qilgan xalifaning nomini yozing.",
+          "answers": ["al-Maʼmun", "al-Ma'mun"]
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "type": "written",
+      "source": "2026-yil 19-yanvar",
+      "context": "VIII asr ikkinchi yarmi – IX asr boshida Movarounnahr va Xurosonda Arab xalifaligi hukmronligiga qarshi yirik xalq qoʻzgʻolonlari koʻtarildi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "Muqanna boshchiligidagi «Oq kiyimlilar» qoʻzgʻoloni bostirilgan paytda xalifa kim edi?",
+          "answers": ["al-Mahdiy"]
+        },
+        {
+          "label": "b",
+          "question": "Rofe ibn Lays qoʻzgʻolonini bostirish uchun xalifa Horun ar-Rashid kimni yuborgan?",
+          "answers": ["Harsama ibn Aʼyan", "Harsama ibn A'yan"]
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "type": "written",
+      "source": "2023-yil 21-may",
+      "context": "VIII‒IX asrlarda Arab xalifaligiga qarshi Movarounnahr va unga qoʻshni oʻlkalarda yirik xalq qoʻzgʻolonlari boʻlib oʻtdi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "Rofe ibn Lays qoʻzgʻoloni qaysi xalifa davrida boʻlgan?",
+          "answers": ["Horun ar-Rashid"]
+        },
+        {
+          "label": "b",
+          "question": "Bobak qoʻzgʻoloni qaysi xalifa davrida boshlangan?",
+          "answers": ["Maʼmun", "Ma'mun", "al-Maʼmun", "al-Ma'mun"]
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "type": "written",
+      "source": "2025-yil 23-may, 1-smena",
+      "context": "VIII asrning 70-yillarida Movarounnahrda Muqanna boshchiligida «Oq kiyimlilar» qoʻzgʻoloni boʻlib oʻtdi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "qoʻzgʻolonchilar Narshax va Samarqandda yengilgach, kurashning oxirgi bosqichi qayerda boʻlgan?",
+          "answers": ["Kesh"]
+        },
+        {
+          "label": "b",
+          "question": "806-yilda Rofe ibn Lays qoʻzgʻoloni boshlandi. Uni bostirishda Somonxudotning nabiralari ham qatnashgan. Ulardan birining nomini yozing.",
+          "answers": ["Nuh", "Ahmad", "Yahyo", "Ilyos"]
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "type": "written",
+      "source": "2026-yil 18-yanvar",
+      "context": "VIII asr oxiri – IX asr boshida Arab xalifaligi ichki tanglikka uchradi. Movarounnahrning shimoli va shimoli-sharqidagi xalifalikka boʻysunmagan chegaradosh yerlarda yangi davlatlar tashkil topdi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "ushbu hududlarda tashkil topgan ikki davlatning nomini yozing.",
+          "answers": [
+            "Qarluqlar davlati va Oʻgʻuzlar davlati",
+            "Qarluqlar davlati va O'g'uzlar davlati",
+            "Oʻgʻuzlar davlati va Qarluqlar davlati",
+            "O'g'uzlar davlati va Qarluqlar davlati",
+            "Qarluqlar davlati, Oʻgʻuzlar davlati",
+            "Qarluqlar davlati, O'g'uzlar davlati",
+            "Oʻgʻuzlar davlati, Qarluqlar davlati",
+            "O'g'uzlar davlati, Qarluqlar davlati",
+            "Qarluqlar va Oʻgʻuzlar davlati",
+            "Qarluqlar va O'g'uzlar davlati"
+          ]
+        },
+        {
+          "label": "b",
+          "question": "keyinchalik oʻgʻuzlar qaysi sulola boshchiligida Old Osiyoni istilo qilgan?",
+          "answers": ["saljuqiylar", "saljuqiylar sulolasi"]
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "type": "written",
+      "source": "2023-yil 3-dekabr",
+      "context": "Arablar istilosidan keyin Movarounnahrda yer egaligi va soliq tizimi xalifalik manfaatlariga boʻysundirildi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "arablar istilosidan soʻng dehqonlar kimga boʻysungan?",
+          "answers": ["amirga", "amir"]
+        },
+        {
+          "label": "b",
+          "question": "soliqlarning xalifa xazinasiga tushishida kimlar vositachilik qilgan?",
+          "answers": [
+            "amirlar va dehqonlar",
+            "dehqonlar va amirlar",
+            "amirlar, dehqonlar",
+            "dehqonlar, amirlar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "type": "written",
+      "source": "2025-yil 5-dekabr",
+      "context": "X asr oxirida Somoniylar davlati inqirozga yuz tutdi: 995-yilda Maʼmuniylar Xorazmning ikki qismini birlashtirdi, 999-yilda esa qoraxoniy Nasr elikxon Buxoroni egalladi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "Maʼmuniylar Xorazmni birlashtirgan paytda hukmronlik qilgan somoniy amirning nomini yozing.",
+          "answers": ["Nuh II"]
+        },
+        {
+          "label": "b",
+          "question": "Nasr elikxon Buxoroni egallagan paytda taxtda boʻlgan somoniy amirning nomini yozing.",
+          "answers": ["Abdulmalik II"]
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "type": "written",
+      "source": "2025-yil 5-dekabr",
+      "context": "X asr oxirida Gʻazna hokimi Sabuktegin somoniylarga dushmanlarga qarshi kurashda yordam berdi. Uning oʻgʻli Mahmud davrida Gʻaznaviylar davlatining hududi ancha kengaydi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "Somoniylar Sabukteginga sharafli unvon bergan. Ushbu unvonni yozing.",
+          "answers": ["Nosiriddin ad-davla", "«Nosiriddin ad-davla»"]
+        },
+        {
+          "label": "b",
+          "question": "Abbosiy xalifa Mahmud Gʻaznaviyga «Yamin ud-davla va amin ul-milla» unvonini bergan. Ushbu xalifaning nomini yozing.",
+          "answers": ["al-Qodir"]
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "type": "written",
+      "source": "2025-yil 24-may, 4-smena",
+      "context": "XI asr boshida Gʻaznaviylar va Qoraxoniylar oʻrtasida Xorazm va Amudaryo boʻyi viloyatlari uchun kurash kechdi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "Mahmud Gʻaznaviy Xorazmni egallagach, u yerga noib tayinladi. Ushbu noibning nomini yozing.",
+          "answers": ["Oltuntosh"]
+        },
+        {
+          "label": "b",
+          "question": "1038-yilda Ibrohim Boʻritegin Gʻaznaviylardan Amudaryo boʻyidagi viloyatlarni tortib oldi. Ushbu viloyatlarning nomlarini yozing.",
+          "answers": [
+            "Xuttalon, Vaxsh va Chagʻoniyon",
+            "Xuttalon, Vaxsh va Chag'oniyon",
+            "Xuttalon, Vaxsh, Chagʻoniyon",
+            "Xuttalon, Vaxsh, Chag'oniyon",
+            "Vaxsh, Xuttalon va Chagʻoniyon",
+            "Chagʻoniyon, Vaxsh va Xuttalon"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "type": "written",
+      "source": "2026-yil 17-yanvar",
+      "context": "1017-yilda Xorazmda saroy fitnasi natijasida xorazmshoh oʻldirildi. Gʻaznaviylar hukmdori Mahmud Gʻaznaviy bu voqeani bahona qilib Xorazmga yurish qildi va uni oʻz davlatiga qoʻshib oldi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "1017-yilda oʻldirilgan Xorazm hukmdorining nomini yozing.",
+          "answers": ["Maʼmun ibn Maʼmun", "Ma'mun ibn Ma'mun"]
+        },
+        {
+          "label": "b",
+          "question": "Mahmud Gʻaznaviy Xorazmga noib qilib kimni tayinlagan?",
+          "answers": ["Oltuntosh"]
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "type": "written",
+      "source": "2026-yil 5-aprel, 1-smena",
+      "context": "Qoraxoniylar davlatida qarluq, chigil va yagʻmo qabilalari yetakchi rol oʻynagan. Hukmdorlar arslonxon, bugʻroxon va tavgʻachxon unvonlarini olgan.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "«arslonxon» unvoni qaysi qabilaning totemi (arslon) bilan bogʻlanadi?",
+          "answers": ["chigil"]
+        },
+        {
+          "label": "b",
+          "question": "«bugʻroxon» unvoni qaysi qabilaning totemi (bugʻra – tuya) bilan bogʻlanadi?",
+          "answers": ["yagʻmo", "yag'mo"]
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "type": "written",
+      "source": "BMBA birinchi rasmiy namunaviy testi",
+      "context": "VIII asr oʻrtalarida Yettisuv oʻlkasida qarluqlar oʻz davlatiga asos soldi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "Qarluq qabilalarining boshqa turkiy qabilalar bilan yagona ittifoqqa birlashuvi natijasida X asrda vujudga kelgan davlat nomini yozing.",
+          "answers": [
+            "Xoqoniya oʻlkasi",
+            "Xoqoniya o'lkasi",
+            "«Xoqoniya oʻlkasi»",
+            "«Xoqoniya o'lkasi»"
+          ]
+        },
+        {
+          "label": "b",
+          "question": "XI asr boshlarida ushbu davlat Gʻaznaviylar bilan qaysi hudud uchun kurash olib borganligini aniqlang va hudud nomini yozing.",
+          "answers": ["Xuroson"]
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "type": "written",
+      "source": "2025-yil 23-may, 1-smena",
+      "context": "Arab xalifaligida davlat ishlari turli devonlarda koʻrib chiqilgan.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "Movarounnahrga tegishli masalalar koʻrib chiqilgan devonning nomini yozing.",
+          "answers": ["devon al-mashriq"]
+        },
+        {
+          "label": "b",
+          "question": "Arab xalifaligida harbiy ishlar uchun masʼul boʻlgan mansabdor qanday atalgan?",
+          "answers": ["amir ul-umaro"]
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "type": "written",
+      "source": "2025-yil 23-may, 3-smena",
+      "context": "1040-yilda Dandanaqon yaqinidagi jangda saljuqiylar Gʻaznaviylar qoʻshinini tor-mor etdi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "ushbu gʻalabadan soʻng saljuqiylar hukmdori keyinchalik Bagʻdodni ham egalladi. Ushbu hukmdorning nomini yozing.",
+          "answers": ["Toʻgʻrulbek", "To'g'rulbek"]
+        },
+        {
+          "label": "b",
+          "question": "1055-yilda Abbosiy xalifa unga «Sharq va Gʻarb podshohi» unvonini berdi. Ushbu xalifaning nomini yozing.",
+          "answers": ["al-Qoim"]
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "type": "written",
+      "source": "2025-yil 6-dekabr, 2-smena",
+      "context": "XII asrda Saljuqiylar davlatining zaiflashuvi uning parchalanishiga olib keldi, Xorazmshohlar esa tobora kuchayib bordi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "Saljuqiylar davlatidan birinchi boʻlib ajralib chiqqan hududlardan ikkitasini yozing.",
+          "answers": [
+            "Kichik Osiyo, Kermon",
+            "Kermon, Kichik Osiyo",
+            "Kichik Osiyo va Kermon",
+            "Kermon va Kichik Osiyo"
+          ]
+        },
+        {
+          "label": "b",
+          "question": "Xorazmshoh Takash 1187‒1193-yillarda egallagan shaharlardan ikkitasini yozing.",
+          "answers": [
+            "Nishopur, Ray",
+            "Ray, Nishopur",
+            "Nishopur va Ray",
+            "Ray va Nishopur",
+            "Nishopur, Marv",
+            "Marv, Nishopur",
+            "Nishopur va Marv",
+            "Marv va Nishopur",
+            "Ray, Marv",
+            "Marv, Ray",
+            "Ray va Marv",
+            "Marv va Ray",
+            "Nishopur, Ray, Marv"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "type": "written",
+      "source": "2026-yil 31-oktyabr, 3-smena",
+      "context": "XII asrning birinchi yarmida Xorazm saljuqiylarga qaram edi. Xorazmshoh Otsiz (1127‒1156) mustaqillikka intilib, Sulton Sanjarga qarshi bir necha bor bosh koʻtargan, biroq 1138-yilda magʻlubiyatga uchrab, Xorazmni tashlab chiqishga majbur boʻlgan.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "Sulton Sanjar Xorazmni qoʻlga kiritgach, uning boshqaruvini kimga topshirgan?",
+          "answers": ["Sulaymonshoh"]
+        },
+        {
+          "label": "b",
+          "question": "Otsiz Buxoroni egallagach, uni «Xorazm viloyati va u tomonidan Xorazmga qoʻshib olingan hamda olinadigan gʻarbiy, sharqiy chegaralardagi viloyatlarning hukmdori» deb tan olgan yorliqni qaysi Bagʻdod xalifasi yuborgan?",
+          "answers": ["al-Muqtafi"]
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "type": "written",
+      "source": "2026-yil 31-oktyabr, 3-smena",
+      "context": "XI asrning ikkinchi yarmida Buyuk Saljuqiylar davlati oʻz qudratining choʻqqisiga chiqdi. Sulton Malikshoh (1072‒1092) otasi Alp Arslon boshlagan sharqqa yurishlarni davom ettirib, qoraxoniylarga zarba berdi, soʻngra Fargʻona vodiysini egallab, Sharqiy Turkistongacha yetib bordi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "Malikshoh Movarounnahrda qoraxoniylardan qaysi ikki yirik shaharni egallagan?",
+          "answers": [
+            "Buxoro va Samarqand",
+            "Samarqand va Buxoro",
+            "Buxoro, Samarqand",
+            "Samarqand, Buxoro"
+          ]
+        },
+        {
+          "label": "b",
+          "question": "Malikshoh hukmronligi davrida saljuqiylar davlatining hududi gʻarbda qaysi dengizgacha yetgan?",
+          "answers": ["Marmar dengizi", "Marmar"]
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "type": "written",
+      "source": "2025-yil 23-may, 2-smena",
+      "context": "XIII asr boshida Xorazmshohlar davlati oʻz hududini eng katta darajada kengaytirdi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "ushbu davrda davlat janubi-sharqda chegaradosh boʻlgan hududning nomini yozing.",
+          "answers": ["Gʻazna", "G'azna"]
+        },
+        {
+          "label": "b",
+          "question": "ushbu davrda davlat shimoli-sharqda chegaradosh boʻlgan hududlarning nomini yozing.",
+          "answers": [
+            "Yettisuv va Dashti Qipchoq",
+            "Dashti Qipchoq va Yettisuv",
+            "Yettisuv, Dashti Qipchoq",
+            "Dashti Qipchoq, Yettisuv"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "type": "written",
+      "source": "2026-yil 5-aprel, 3-smena",
+      "context": "XII asr oxirida Xorazmshohlar davlati kuchayib, saljuqiylar bilan hal qiluvchi kurash boshladi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "1194-yilda Xorazmshoh Takash saljuqiylar sultoni Toʻgʻrul III ga qarshi kurashib, qaysi hududni bosib olgan?",
+          "answers": ["Eron"]
+        },
+        {
+          "label": "b",
+          "question": "bu voqeadan norozi boʻlib, Takashga qarshi chiqqan Bagʻdod xalifasi kim?",
+          "answers": ["an-Nosir"]
+        }
+      ]
+    }
+  ]
+}

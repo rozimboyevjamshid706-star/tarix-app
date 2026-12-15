@@ -1,0 +1,1121 @@
+{
+  "title": "8-sinf. Oʻzbekiston tarixi (Milliy sertifikat)",
+  "grade": "8",
+  "timeLimit": 5400,
+  "questions": [
+    {
+      "id": 1,
+      "type": "test",
+      "source": "2026-yil 17-yanvar",
+      "q": "Quyida berilgan mualliflar va ularning asarlari toʻgʻri moslashtirilgan javobni toping.\n1) Fasih Havofiy; 2) Minhojiddin Juzjoniy; 3) Rashiduddin Fazlulloh; 4) Muiniddin Natanziy.\na) «Tarixi jahonkusho»;\nb) «Tabaqoti Nosiriy»;\nc) «Muntaxab ut-tavorixi Muiniy»;\nd) «Mujmali Fasihiy»;\ne) «Sayohatnoma»;\nf) «Jome at-tavorix».",
+      "o": [
+        "A) 1-e, 2-b, 3-a, 4-c",
+        "B) 1-d, 2-c, 3-a, 4-b",
+        "C) 1-d, 2-b, 3-f, 4-c",
+        "D) 1-e, 2-c, 3-f, 4-b"
+      ],
+      "a": 2
+    },
+    {
+      "id": 2,
+      "type": "test",
+      "source": "2026-yil 31-oktyabr, 1-smena",
+      "q": "Moʻgʻullar hukmronligi davrida Oʻrta Osiyoda mulki inju deb ataluvchi yerlar kimlarga qarashli boʻlgan?",
+      "o": [
+        "A) harbiy maʼmurlarga",
+        "B) hukmdor va noiblarga",
+        "C) masjid va madrasalarga",
+        "D) sayyid va xoʻjalarga"
+      ],
+      "a": 1
+    },
+    {
+      "id": 3,
+      "type": "test",
+      "source": "2024-yil 12-oktyabr",
+      "q": "Arab xalifaligi qaysi davlat tomonidan tugatilgan?",
+      "o": [
+        "A) Oltin Oʻrda davlati",
+        "B) Xulokuiylar davlati",
+        "C) Xorazmshohlar davlati",
+        "D) Buyuk Saljuqiylar davlati"
+      ],
+      "a": 1
+    },
+    {
+      "id": 4,
+      "type": "test",
+      "source": "2025-yil 22-fevral, 2-smena",
+      "q": "Jadvalda harflar bilan belgilangan kataklarga quyida berilgan maʼlumotlardan moslarini qoʻyib toʻgʻri javobni toping.\n\n| Asr | Oʻzbekiston tarixidagi voqea | Jahon tarixidagi voqea |\n| --- | --- | --- |\n| X | a | b |\n| c | Mahmud Torobiy qoʻzgʻoloni koʻtarildi | d |\n| XIV | e | Yuz yillik urush boshlandi |\n| XVI | Shayboniylar hokimiyatni egalladi | Ivan IV Rossiya taxtiga oʻtirdi |\n| f | Buxoroda mangʻitlar sulolasi hokimiyatga keldi | g |\n| XX | h | Ikkinchi jahon urushi boshlandi |\n\nMaʼlumotlar: 1) XVIII asr; 2) Qoʻqon xonligi tugatildi; 3) XVII asr; 4) Germaniya imperiyasi tashkil topdi; 5) AQSHda Mustaqillik deklaratsiyasi qabul qilindi; 6) Polsha va Litva oʻrtasida Krevo ittifoqi tuzildi; 7) Saljuqiylar davlati tashkil topdi; 8) Oʻzbekiston SSR tashkil topdi; 9) Meshko I Polsha davlatiga asos soldi; 10) Amir Temur Movarounnahr taxtiga chiqdi; 11) XII asr; 12) oʻgʻuzlar islom dinini qabul qila boshladi; 13) XIII asr; 14) Toʻrtinchi salib yurishi boʻlib oʻtdi.",
+      "o": [
+        "A) a-12, b-9, c-11, d-4, e-2, f-3, g-14, h-8",
+        "B) a-12, b-9, c-13, d-14, e-10, f-1, g-5, h-8",
+        "C) a-7, b-6, c-13, d-14, e-2, f-3, g-5, h-12",
+        "D) a-7, b-6, c-11, d-4, e-10, f-1, g-14, h-12"
+      ],
+      "a": 1
+    },
+    {
+      "id": 5,
+      "type": "test",
+      "source": "2025-yil 5-dekabr",
+      "q": "Mahmud Yalavochning saʼy-harakatlari bilan tinch aholi harbiy yigʻimlardan ozod qilinib, ilgari miqdori belgilanmagan qaysi soliq qatʼiy kumush soligʻiga almashtirilgan?",
+      "o": [
+        "A) qopchur",
+        "B) tamgʻa",
+        "C) shulen",
+        "D) kalon"
+      ],
+      "a": 0
+    },
+    {
+      "id": 6,
+      "type": "test",
+      "source": "2026-yil 31-oktyabr, 3-smena",
+      "q": "Chigʻatoy ulusi xoni Kebekxon maʼmuriy islohotiga koʻra oʻn minglik harbiy birlik yigʻiladigan hududlar Qoshgʻar va Sharqiy Turkistonda nima deb atalgan?",
+      "o": [
+        "A) tuman",
+        "B) oʻrchin",
+        "C) bayroq",
+        "D) amlok"
+      ],
+      "a": 1
+    },
+    {
+      "id": 7,
+      "type": "test",
+      "source": "2025-yil 23-may, 1-smena",
+      "q": "Kebekxon pul islohotini oʻtkazganda qaysi davlatlarning tangalaridan namuna olgan?",
+      "o": [
+        "A) Oltin Oʻrda va Dehli sultonligi",
+        "B) Dehli sultonligi va Yuan imperiyasi",
+        "C) Xulokuiylar davlati va Oltin Oʻrda",
+        "D) Xulokuiylar davlati va Yuan imperiyasi"
+      ],
+      "a": 2
+    },
+    {
+      "id": 8,
+      "type": "test",
+      "source": "2024-yil 1-dekabr, 2-smena",
+      "q": "Jadvalda harflar bilan belgilangan kataklarga quyida berilgan maʼlumotlardan moslarini qoʻyib toʻgʻri javobni toping.\n\n| Asr | Oʻzbekiston tarixidagi voqea | Jahon tarixidagi voqea |\n| --- | --- | --- |\n| X | a | Muqaddas Rim imperiyasining tashkil topishi |\n| b | c | xristian cherkovining katolik va pravoslav mazhablariga rasman boʻlinishi |\n| XII | d | e |\n| XIII | f | g |\n| h | Amir Temurning Movarounnahr taxtiga chiqishi | i |\n| j | Ulugʻbek rasadxonasining bunyod etilishi | Konstantinopolning usmoniy turklar tomonidan egallanishi |\n\nMaʼlumotlar: 1) Toʻrtinchi salib yurishi; 2) Chingizxon qoʻshinlarining Movarounnahrga bostirib kirishi; 3) Birinchi salib yurishining boshlanishi; 4) Tohiriylar davlatining tashkil topishi; 5) Vasko da Gama ekspeditsiyasining Hindistonga yetib borishi; 6) XIII asr; 7) Maʼmuniylar davlatining tashkil topishi; 8) XIV asr; 9) XII asr; 10) qoraxitoylarning Movarounnahrni boʻysundirishi; 11) Mahmud Torobiy qoʻzgʻoloni; 12) XI asr; 13) Ikkinchi salib yurishining boshlanishi; 14) XV asr; 15) Dandanaqon jangi; 16) Fransiyada Jakeriya qoʻzgʻoloni.",
+      "o": [
+        "A) a-7, b-12, c-15, d-10, e-13, f-2, g-1, h-8, i-16, j-14",
+        "B) a-7, b-9, c-11, d-2, e-3, f-10, g-13, h-8, i-5, j-14",
+        "C) a-4, b-9, c-15, d-2, e-13, f-10, g-1, h-14, i-5, j-8",
+        "D) a-4, b-12, c-11, d-10, e-3, f-2, g-13, h-14, i-16, j-8"
+      ],
+      "a": 0
+    },
+    {
+      "id": 9,
+      "type": "test",
+      "source": "2024-yil 1-dekabr, 1-smena",
+      "q": "«Odam bolalari ibtidoda bir gavhardan bino boʻlganligi tufayli yaxlit bir vujud kabidirlar…» BMT Tinchlik Kengashi binosi peshtoqiga bitilgan bu soʻzlar qaysi asardan olingan?",
+      "o": [
+        "A) «Bahoriston»",
+        "B) «Mahbub ul-qulub»",
+        "C) «Guliston»",
+        "D) «Boʻston»"
+      ],
+      "a": 2
+    },
+    {
+      "id": 10,
+      "type": "test",
+      "source": "2023-yil 21-may",
+      "q": "Moʻgʻuliston, Oʻrta Osiyo va Eronning XIII asrdagi tarixi, Chingizxon yurishlari, Joʻjixon va Chigʻatoy avlodlari tarixi bayon etilgan asar va uning muallifi toʻgʻri koʻrsatilgan javobni toping.",
+      "o": [
+        "A) «Al-komil fi-t-tarix» – Izzaddin ibn al-Asir",
+        "B) «Tarixi jahonkushoy» – Alouddin Otamalik Juvayniy",
+        "C) «Jomeʼ ut-tavorix» – Alouddin Otamalik Juvayniy",
+        "D) «Tarixi jahonkushoy» – Fazlulloh Rashididdin"
+      ],
+      "a": 1
+    },
+    {
+      "id": 11,
+      "type": "test",
+      "source": "2026-yil 18-yanvar",
+      "q": "Rabgʻuziy «Qisasi Rabgʻuziy» («Qisas ul-anbiyo») asarini kimga bagʻishlagan?",
+      "o": [
+        "A) Oʻzbekxon",
+        "B) Kebekxon",
+        "C) Tarmashirin",
+        "D) Nosiriddin Toʻqbugʻa"
+      ],
+      "a": 3
+    },
+    {
+      "id": 12,
+      "type": "test",
+      "source": "2026-yil 19-yanvar",
+      "q": "Rabgʻuziyning 1309-yilda yozilgan «Qisasi Rabgʻuziy» asari kimga bagʻishlangan?",
+      "o": [
+        "A) Kebekxon",
+        "B) Nosiriddin Toʻqbugʻa",
+        "C) Tarmashirin",
+        "D) Oʻzbekxon"
+      ],
+      "a": 1
+    },
+    {
+      "id": 13,
+      "type": "test",
+      "source": "2026-yil 18-yanvar",
+      "q": "Jadvalda harflar bilan belgilangan kataklarga quyida berilgan maʼlumotlardan moslarini qoʻyib toʻgʻri javobni toping.\n\n| Asr | Oʻzbekiston tarixidagi voqea | Jahon tarixidagi voqea |\n| --- | --- | --- |\n| XII | a | b |\n| c | Samarqanddagi sarbadorlar harakati (Abu Bakr Kalaviy, Xurdak Buxoriy, Mavlonozoda) | d |\n| XV | Ulugʻbek rasadxonasining bunyod etilishi | e |\n| f | Boburning Kobulni egallashi | Rossiyada oprichninaning bekor qilinishi |\n| XVIII | Qoʻqon xonligining tashkil topishi | g |\n| XX | h | Nyurnberg xalqaro sud jarayoni |\n\nMaʼlumotlar: 1) Germaniya imperiyasining tashkil topishi; 2) Konstantinopolning usmoniy turklar tomonidan egallanishi; 3) Oʻzbekiston SSRning tashkil topishi; 4) Birinchi salib yurishining boshlanishi; 5) Fransiyada Jakeriya qoʻzgʻoloni; 6) XIII asr; 7) qoraxitoylarning Movarounnahrni boʻysundirishi; 8) XIV asr; 9) Mahmud Torobiy qoʻzgʻoloni; 10) XVI asr; 11) Fransiyada Bastiliyaning olinishi; 12) XV asr; 13) Toshkentda «Vabo isyoni»; 14) Ikkinchi salib yurishining boshlanishi.",
+      "o": [
+        "A) a-7, b-14, c-8, d-2, e-5, f-10, g-1, h-13",
+        "B) a-7, b-14, c-8, d-2, e-5, f-12, g-11, h-13",
+        "C) a-7, b-14, c-8, d-5, e-2, f-10, g-11, h-3",
+        "D) a-9, b-4, c-6, d-5, e-2, f-10, g-1, h-3"
+      ],
+      "a": 2
+    },
+    {
+      "id": 14,
+      "type": "test",
+      "source": "2025-yil 6-dekabr, 2-smena",
+      "q": "Tarixiy voqea va uning natijasi oʻzaro mos berilgan qatorlarni aniqlang.\n\n| № | Voqea | Natija |\n| --- | --- | --- |\n| 1 | «Amir Temurning 1370-yilda Amir Husayn ustidan gʻalabasi» | Amir Temur Moʻgʻuliston xoni deb eʼlon qilindi |\n| 2 | «A. Fleming tomonidan penitsillinning kashf etilishi» | koʻplab yuqumli kasalliklarning oldini olish va ularni davolash imkoni paydo boʻldi |\n| 3 | «Milliy-hududiy chegaralanish» | Oʻzbekiston SSR tarkibida Qozogʻiston ASSR tuzildi |\n| 4 | «Birinchi jahon urushida Germaniyaning magʻlubiyati» | Versal shartnomasiga koʻra, Germaniya barcha mustamlakalaridan mahrum boʻldi |\n| 5 | «Rekonkista» | Granada amirligi tugatilib, Pireney yarimoroli arablar hukmronligidan ozod qilindi |\n| 6 | «Kulikovo jangi» | rus yerlari Oltin Oʻrda hukmronligidan butunlay ozod boʻldi |",
+      "o": [
+        "A) 1, 2, 6",
+        "B) 2, 4, 5",
+        "C) 3, 5, 6",
+        "D) 1, 3, 4"
+      ],
+      "a": 1
+    },
+    {
+      "id": 15,
+      "type": "test",
+      "source": "2025-yil 6-dekabr, 2-smena",
+      "q": "Jadvalda harflar bilan belgilangan kataklarga quyida berilgan maʼlumotlardan moslarini qoʻyib toʻgʻri javobni toping.\n\n| Asr | Oʻzbekiston tarixidagi voqea | Jahon tarixidagi voqea |\n| --- | --- | --- |\n| a | b | Bengaliyaning inglizlar tomonidan bosib olinishi |\n| XIV | c | d |\n| e | Shayboniylarning Movarounnahrni ikkinchi marta egallashi | f |\n| g | h | Alyaskaning AQSHga sotilishi |\n| XVIII | i | j |\n| k | Ashtarxoniylarning hokimiyatga kelishi | l |\n\nMaʼlumotlar: 1) Sarbadorlar harakati; 2) XVIII asr; 3) Norboʻtabiyning hokimiyatga kelishi; 4) XV asr; 5) Bekovich-Cherkasskiy ekspeditsiyasi; 6) XVI asr; 7) Fransiyada Filipp IV hukmronligining tugashi; 8) XX asr; 9) Ulugʻbek rasadxonasining bunyod etilishi; 10) Xristofor Kolumbning Amerikaga yetib borishi; 11) XIX asr; 12) Yaponiyada Meydzi islohotlarining boshlanishi; 13) Fernando Magellan ekspeditsiyasi; 14) Abdullaxon II tomonidan Buxoroning poytaxt qilinishi; 15) Buxoroda Imomqulixonning taxtga chiqishi; 16) Afgʻoniston davlatining tashkil topishi; 17) XVII asr; 18) Qoʻqon xonligining tugatilishi; 19) Angliyada Karl II ning taxtga kelishi.",
+      "o": [
+        "A) a-11, b-3, c-1, d-19, e-6, f-13, g-2, h-18, i-15, j-16, k-17, l-7",
+        "B) a-2, b-15, c-9, d-7, e-4, f-10, g-11, h-18, i-5, j-16, k-17, l-19",
+        "C) a-2, b-3, c-1, d-7, e-6, f-13, g-8, h-14, i-5, j-12, k-11, l-19",
+        "D) a-2, b-3, c-1, d-7, e-6, f-13, g-11, h-18, i-5, j-16, k-17, l-19"
+      ],
+      "a": 3
+    },
+    {
+      "id": 16,
+      "type": "test",
+      "source": "2024-yil 12-oktyabr",
+      "q": "Amir Temur oʻn ikki tabaqaning taqdirini nimalar hal qiladi, deb yozgan?",
+      "o": [
+        "A) Oliy davlat kengashi, xazina va askar",
+        "B) Oliy davlat kengashi, shayxlar va askar",
+        "C) podshoh, xazina va askar",
+        "D) podshoh, shayxlar va olimlar"
+      ],
+      "a": 2
+    },
+    {
+      "id": 17,
+      "type": "test",
+      "source": "2025-yil 6-dekabr, 2-smena",
+      "q": "Umarshayx Mirzo otasi Abu Said Mirzo hukmronligi davrida (a) hamda akasi Sulton Ahmad hukmronligi davrida (b) hokimlik qilgan hududlar toʻgʻri koʻrsatilgan javobni aniqlang.",
+      "o": [
+        "A) a – Kobul, Fargʻona; b – Xoʻjand, Oʻratepa",
+        "B) a – Hisor, Fargʻona; b – Toshkent, Sayram",
+        "C) a – Kobul, Fargʻona; b – Toshkent, Sayram",
+        "D) a – Toshkent, Sayram; b – Kobul, Fargʻona"
+      ],
+      "a": 2
+    },
+    {
+      "id": 18,
+      "type": "test",
+      "source": "2026-yil 17-yanvar",
+      "q": "Jadvalda harflar bilan belgilangan kataklarga quyida berilgan maʼlumotlardan moslarini qoʻyib toʻgʻri javobni toping.\n\n| Asr | Oʻzbekiston tarixidagi voqea | Jahon tarixidagi voqea |\n| --- | --- | --- |\n| XV | a | b |\n| c | Shayboniyxonning Xorazmni bosib olishi | d |\n| XVII | Imomqulixonning Toshkentni qozoqlardan ozod etishi | Virjiniyada ilk ingliz manzilgohi – Jeymstaunning tuzilishi |\n| e | Norboʻtabiyning pul islohoti | Rossiyaning imperiya deb eʼlon qilinishi |\n| XIX | Ernazarbiy boshchiligidagi qoʻzgʻolon | f |\n| g | h | Ikkinchi jahon urushining boshlanishi |\n\nMaʼlumotlar: 1) XV asr; 2) Ulugʻbek rasadxonasining bunyod etilishi; 3) Oʻzbekiston SSRning tashkil topishi; 4) XX asr; 5) Yaponiyada Meydzi islohotlarining boshlanishi; 6) XVIII asr; 7) Konstantinopolning usmoniy turklar tomonidan egallanishi; 8) Fransiyada Bastiliyaning olinishi; 9) Angliyada «Shonli inqilob»; 10) Amir Temurning Movarounnahr taxtiga chiqishi; 11) XVI asr; 12) Martin Lyuterning «95 tezis»ni eʼlon qilishi; 13) XVII asr; 14) Yuz yillik urushning boshlanishi.",
+      "o": [
+        "A) a-10, b-7, c-11, d-9, e-13, f-5, g-1, h-3",
+        "B) a-10, b-14, c-1, d-12, e-6, f-8, g-4, h-3",
+        "C) a-2, b-7, c-11, d-12, e-6, f-5, g-4, h-3",
+        "D) a-2, b-7, c-11, d-12, e-13, f-8, g-1, h-10"
+      ],
+      "a": 2
+    },
+    {
+      "id": 19,
+      "type": "test",
+      "source": "2026-yil 31-oktyabr, 3-smena",
+      "q": "Quyidagilardan Shohruh Mirzo faoliyatiga oid toʻgʻri maʼlumotlarni toping.\n1) Hirotni poytaxt qilib, uzoq yillar hukmronlik qilgan;\n2) Movarounnahr boshqaruvini oʻgʻli Mirzo Ulugʻbekka topshirgan;\n3) 1407-yilda Pir Ali Toz boshliq fitnachilar tomonidan oʻldirilgan;\n4) 1447-yilda vafot etgan.",
+      "o": [
+        "A) 1, 2, 3",
+        "B) 2, 3, 4",
+        "C) 1, 2, 4",
+        "D) 1, 3, 4"
+      ],
+      "a": 2
+    },
+    {
+      "id": 20,
+      "type": "test",
+      "source": "2026-yil 5-aprel, 1-smena",
+      "q": "Amir Temur 1387‒1393-yillarda Janubiy Eronni egallab, qaysi sulola hukmronligini tugatgan?",
+      "o": [
+        "A) muzaffariylar",
+        "B) jaloyiriylar",
+        "C) sarbadorlar",
+        "D) kartlar"
+      ],
+      "a": 0
+    },
+    {
+      "id": 21,
+      "type": "test",
+      "source": "2025-yil 22-fevral, 1-smena",
+      "q": "Jadvalda harflar bilan belgilangan kataklarga quyida berilgan maʼlumotlardan moslarini qoʻyib toʻgʻri javobni toping.\n\n| Asr | Oʻzbekiston tarixidagi voqea | Jahon tarixidagi voqea |\n| --- | --- | --- |\n| X | Maʼmuniylar davlati tashkil topdi | a |\n| b | c | xristian cherkovi katolik va pravoslav cherkovlariga boʻlindi |\n| XII | d | e |\n| f | moʻgʻullar Movarounnahrni istilo qildi | Ispaniyada Granada amirligi tashkil topdi |\n| XIV | g | Yuz yillik urush boshlandi |\n| XV | Ulugʻbek rasadxonasi bunyod etildi | h |\n\nMaʼlumotlar: 1) XI asr; 2) XII asr; 3) saljuqiylar Dandanaqon jangida gʻaznaviylarni yengdi; 4) Toʻrtinchi salib yurishi boʻlib oʻtdi; 5) Konstantinopol usmoniy turklar tomonidan egallandi; 6) XIII asr; 7) Amir Temur Movarounnahr taxtiga chiqdi; 8) Birinchi salib yurishi boʻlib oʻtdi; 9) Somoniylar davlati tugatildi; 10) Ikkinchi salib yurishi boʻlib oʻtdi; 11) Muqaddas Rim imperiyasi tashkil topdi; 12) X asr; 13) Tohiriylar davlati quladi; 14) Gʻaznaviylar davlati tugatildi.",
+      "o": [
+        "A) a-8, b-1, c-13, d-14, e-4, f-2, g-7, h-10",
+        "B) a-11, b-2, c-3, d-9, e-4, f-12, g-13, h-5",
+        "C) a-11, b-1, c-3, d-14, e-10, f-6, g-7, h-5",
+        "D) a-8, b-2, c-13, d-9, e-10, f-6, g-3, h-4"
+      ],
+      "a": 2
+    },
+    {
+      "id": 22,
+      "type": "test",
+      "source": "BMBA birinchi rasmiy namunaviy testi",
+      "q": "Jadvalda harflar bilan belgilangan kataklarga quyida berilgan maʼlumotlardan moslarini qoʻyib toʻgʻri javobni toping.\n\n| Asr | Oʻzbekiston tarixidagi voqea | Jahon tarixidagi voqea |\n| --- | --- | --- |\n| a | Yettisuv oʻlkasida Qarluqlar davlatining tashkil topishi | b |\n| c | d | Angliyada «Qizil va oq gullar» urushi |\n| X | e | f |\n| g | Anushteginiylar sulolasidan boʻlgan xorazmshoh Takash hukmronligining boshlanishi | h |\n| i | j | Angliyaning Respublika deb eʼlon qilinishi |\n| XIX | k | l |\n\nMaʼlumotlar: 1) Xorazmda afrigʻiylar sulolasi hukmronligining barham topishi; 2) VIII asr; 3) Simonoseki sulhining imzolanishi; 4) XII asr; 5) Buyuk Karlning Ispaniyaga qarshi yurishining muvaffaqiyatsiz tugashi; 6) Abulgʻozi Bahodirxonning Xiva xonligi taxtiga chiqishi; 7) XVIII asr; 8) Angliya qiroli Ioann hukmronligining boshlanishi; 9) XV asr; 10) Said Olimxonning Buxoro amirligi taxtini egallashi; 11) Angliya va Shotlandiya oʻrtasidagi uniya (ittifoq)ning parlament tomonidan qonuniylashtirilishi; 12) XVII asr; 13) Yettisuvgacha boʻlgan yerlarning Xorazmshohlar davlati tasarrufiga oʻtishi; 14) Muhammad Aminxonning Xiva xonligi taxtiga chiqishi; 15) XVI asr; 16) Abu Said Mirzoning turkmanlarga qarshi jangda halok boʻlishi; 17) Xitoyda Min sulolasi hukmronligining boshlanishi; 18) Chexiya davlatining tashkil topishi; 19) Angliya taxtida turgan oranyelar sulolasining oxirgi vakilining vafot etishi.",
+      "o": [
+        "A) a-2, b-1, c-15, d-16, e-5, f-19, g-4, h-3, i-12, j-6, k-6, l-11",
+        "B) a-4, b-8, c-9, d-16, e-1, f-17, g-2, h-5, i-12, j-6, k-10, l-3",
+        "C) a-4, b-18, c-7, d-6, e-13, f-5, g-2, h-8, i-15, j-16, k-14, l-11",
+        "D) a-2, b-5, c-9, d-16, e-1, f-18, g-4, h-8, i-12, j-6, k-14, l-3"
+      ],
+      "a": 3
+    },
+    {
+      "id": 23,
+      "type": "test",
+      "source": "2026-yil 31-oktyabr, 2-smena",
+      "q": "1402-yilgi Anqara jangining Yevropa xalqlari uchun muhim ahamiyatga ega boʻlgan jihatini aniqlang.",
+      "o": [
+        "A) Vizantiya imperiyasi va uning poytaxtining usmoniylar tomonidan tugatilgani",
+        "B) Konstantinopolning usmoniylar tomonidan egallanishi yarim asrga kechikkani",
+        "C) Kichik Osiyodagi usmoniylar yerlarining temuriy shahzodalarga berilgani",
+        "D) Yevropadan Hindistonga boradigan yangi dengiz savdo yoʻlining ochilgani"
+      ],
+      "a": 1
+    },
+    {
+      "id": 24,
+      "type": "test",
+      "source": "2024-yil 7-aprel",
+      "q": "Jadvalda harflar bilan belgilangan kataklarga quyida berilgan maʼlumotlardan moslarini qoʻyib toʻgʻri javobni toping.\n\n| Asr | Oʻzbekiston tarixidagi voqea | Jahon tarixidagi voqea |\n| --- | --- | --- |\n| a | Sugʻdda Gʻurak va Devashtich boshchiligidagi qoʻzgʻolon | b |\n| XVI | c | Iso jamiyati (iyezuitlar ordeni)ning tuzilishi |\n| d | e | Xitoyda min sulolasi hukmronligining tugashi |\n| XVIII | Norboʻtabiyning «fals» deb atalgan tangalar zarb ettirishi | f |\n| g | Amir Nasrullaning Qoʻqon xonligini egallashi | h |\n| XV | i | j |\n\nMaʼlumotlar: 1) Qurdoba amirligining tashkil topishi; 2) XIX asr; 3) Buxoroda mangʻitlar sulolasi hukmronligining boshlanishi; 4) VIII asr; 5) AQSHda fuqarolar urushining boshlanishi; 6) XIV asr; 7) Buxoro xonligida ashtarxoniylar sulolasi hukmronligining oʻrnatilishi; 8) Koreyada qirol Yongjo hukmronligi; 9) IX asr; 10) shayboniylar sulolasining hokimiyatga kelishi; 11) Rossiyada Pyotr I ning taxtga chiqishi; 12) XVII asr; 13) Mirzo Ulugʻbekning Movarounnahr hokimi etib tayinlanishi; 14) Koreyada Li sulolasining hokimiyatga kelishi; 15) Konstantinopolning usmoniy turklar tomonidan egallanishi; 16) XX asr; 17) Qoʻqon xonligining tashkil topishi; 18) Amir Temur davlatining tashkil topishi.",
+      "o": [
+        "A) a-4, b-1, c-10, d-12, e-7, f-8, g-2, h-5, i-13, j-15",
+        "B) a-9, b-1, c-17, d-2, e-3, f-8, g-16, h-15, i-10, j-5",
+        "C) a-9, b-11, c-17, d-2, e-7, f-1, g-16, h-15, i-10, j-5",
+        "D) a-4, b-11, c-10, d-12, e-3, f-1, g-2, h-5, i-13, j-15"
+      ],
+      "a": 0
+    },
+    {
+      "id": 25,
+      "type": "test",
+      "source": "2025-yil 24-may, 4-smena",
+      "q": "Jadvalda harflar bilan belgilangan kataklarga quyida berilgan maʼlumotlardan moslarini qoʻyib toʻgʻri javobni toping.\n\n| Asr | Oʻzbekiston tarixidagi voqea | Jahon tarixidagi voqea |\n| --- | --- | --- |\n| a | Sosoniy shoh Peroʻzning eftaliylar bilan jangda halok boʻlishi | b |\n| VI | c | Vizantiyada Yustinian qonunlar toʻplamining tuzilishi |\n| XVI | d | e |\n| XVIII | f | g |\n| h | Qoʻqon xonligining tugatilishi | i |\n| XX | j | Ikkinchi jahon urushining boshlanishi |\n\nMaʼlumotlar: 1) Abdullaxon II ning pul islohoti; 2) Angliyada «Shonli inqilob»; 3) Amir Temurning Movarounnahr taxtiga chiqishi; 4) Turk xoqonligining tashkil topishi; 5) XIX asr; 6) AQSHda Mustaqillik deklaratsiyasining qabul qilinishi; 7) V asr; 8) Buxoroda amir Shohmurod hukmronligining boshlanishi; 9) Abdulazizxonning taxtdan voz kechishi; 10) XX asr; 11) Oʻzbekiston SSRning tashkil topishi; 12) Gʻarbiy Rim imperiyasining qulashi; 13) VI asr; 14) Rossiyada bolsheviklarning hokimiyatni egallashi; 15) Germaniya imperiyasining tashkil topishi; 16) Rossiyada Ivan IV ning podsho unvonini olishi; 17) IV asr.",
+      "o": [
+        "A) a-17, b-16, c-4, d-1, e-12, f-11, g-6, h-10, i-15, j-8",
+        "B) a-17, b-12, c-1, d-4, e-16, f-8, g-15, h-10, i-6, j-11",
+        "C) a-7, b-16, c-1, d-4, e-12, f-11, g-15, h-5, i-6, j-8",
+        "D) a-7, b-12, c-4, d-1, e-16, f-8, g-6, h-5, i-15, j-11"
+      ],
+      "a": 3
+    },
+    {
+      "id": 26,
+      "type": "test",
+      "source": "BMBA rasmiy namunaviy testi (T-357)",
+      "q": "Jadvalning harflar bilan belgilangan katakchalariga mos keluvchi maʼlumotlar toʻgʻri koʻrsatilgan javobni belgilang.\n\n| Asr | Oʻzbekiston tarixiga oid voqea | Jahon tarixiga oid voqea |\n| --- | --- | --- |\n| XII | a | b |\n| c | Mahmud Torobiyning moʻgʻullarga qarshi qoʻzgʻolonining boshlanishi | d |\n| e | f | Eronda Safaviylar sulolasi hukmronligining yakunlanishi |\n| XIX | g | h |\n| i | Xurosonda Safforiylar sulolasining hokimiyatga kelishi | j |\n| VIII | k | l |\n\nMaʼlumotlar: 1) Orenburg-Toshkent temiryoʻli qurilishining yakunlanishi; 2) VII asr; 3) Gʻaznaviylar davlatining butunlay tugatilishi; 4) XVIII asr; 5) normannlar tomonidan Londonning bosib olinishi va yoqib yuborilishi; 6) Xorazmda Anushteginlar sulolasining hukmronligi tugatilishi; 7) XI asr; 8) Angliyada birinchi parlamentning chaqirilishi; 9) Buxoro amirining buyrugʻiga koʻra Ost-Indiya kompaniyasi vakillari polkovnik Charlz Stoddart va kapitan Artur Konollining qatl qilinishi; 10) Gʻurak va Divashtich qoʻzgʻolonining boshlanishi; 11) ikkinchi salib yurishining boshlanishi; 12) XIII asr; 13) Koryo sulolasi hukmronligining boshlanishi; 14) Angliyada «Umumiy saylov huquqi uchun kurash ishchi assotsiatsiyasi»ning tuzilishi; 15) XVII asr; 16) A. Bekovich-Cherkasskiy boshchiligidagi ekspeditsiyasining Rossiyadan Xivaga joʻnatilishi; 17) Xitoyda Tan sulolasining hokimiyatga kelishi; 18) IX asr; 19) Italiyada Rim papalari davlati – Papa viloyati tashkil topishi; 20) Rossiya elchisi I. D. Xoxlovning Buxoroga kelishi.",
+      "o": [
+        "A) a-6, b-17, c-7, d-8, e-15, f-16, g-1, h-14, i-18, j-2, k-3, l-19",
+        "B) a-3, b-11, c-12, d-8, e-4, f-16, g-9, h-14, i-18, j-5, k-10, l-19",
+        "C) a-3, b-17, c-7, d-13, e-15, f-20, g-1, h-19, i-18, j-2, k-10, l-14",
+        "D) a-6, b-11, c-12, d-13, e-4, f-20, g-9, h-19, i-15, j-5, k-3, l-14"
+      ],
+      "a": 1
+    },
+    {
+      "id": 27,
+      "type": "test",
+      "source": "2026-yil 5-aprel, 2-smena",
+      "q": "Amir Temur dushman qoʻshinini jangga chaqirish maqsadida oʻzini zaif qilib koʻrsatgan strategik hiyla qanday nomlangan?",
+      "o": [
+        "A) oʻron",
+        "B) manglay",
+        "C) savqul jaysh",
+        "D) qorovul"
+      ],
+      "a": 2
+    },
+    {
+      "id": 28,
+      "type": "test",
+      "source": "2025-yil 6-dekabr, 1-smena",
+      "q": "Amir Temur davlatida har bir viloyat, tuman va shaharda moliya ishlarini yuritgan vazirlar zimmasidagi vazifalarni aniqlang.\n1) xiroj miqdorini belgilash va uni yigʻish;\n2) qoʻshinni qurol-yarogʻ va oziq-ovqat bilan taʼminlash;\n3) kentlar va qishloqlar tepasidagi arboblarni lavozimga tayinlash;\n4) soliqlardan tushgan mablagʻlarni navkarlar oʻrtasida taqsimlash;\n5) egasiz mulklarni boshqarish;\n6) soliq va oʻlponlarni davlat xazinasiga oʻz vaqtida yetkazishni nazorat qilish.",
+      "o": [
+        "A) 1, 2, 6",
+        "B) 3, 4, 6",
+        "C) 2, 3, 5",
+        "D) 1, 4, 5"
+      ],
+      "a": 3
+    },
+    {
+      "id": 29,
+      "type": "test",
+      "source": "2025-yil 23-may, 1-smena",
+      "q": "Jadvalda harflar bilan belgilangan kataklarga quyida berilgan maʼlumotlardan moslarini qoʻyib toʻgʻri javobni toping.\n\n| Asr | Oʻzbekiston tarixidagi voqea | Jahon tarixidagi voqea |\n| --- | --- | --- |\n| IX | Tohiriylar davlati quladi | Buyuk Karl imperiyasi parchalandi |\n| XII | a | b |\n| c | Amir Temur Movarounnahr taxtiga chiqdi | d |\n| XVI | Shayboniylar davlati Buxoro xonligi deb atala boshladi | Ivan IV ning oprichnina siyosati |\n| XVIII | e | f |\n| g | Qoʻqon xonligi tugatildi | Germaniya imperiyasi tashkil topdi |\n\nMaʼlumotlar: 1) XIV asr; 2) Muqaddas Rim imperiyasi tashkil topdi; 3) Fransiyada Jakeriya qoʻzgʻoloni boʻlib oʻtdi; 4) XIII asr; 5) Angliyada «Shonli inqilob» boʻlib oʻtdi; 6) Chingizxon Movarounnahrni bosib oldi; 7) AQSHda Mustaqillik deklaratsiyasi qabul qilindi; 8) XIX asr; 9) Buxoroda mangʻitlar sulolasi hokimiyatga keldi; 10) Germaniyada Fridrix I Barbarossa hukmronligi boshlandi; 11) XVII asr; 12) qoraxitoylar Movarounnahrni boʻysundirdi; 13) Buxoroda ashtarxoniylar sulolasi hokimiyatga keldi.",
+      "o": [
+        "A) a-12, b-2, c-4, d-3, e-13, f-5, g-11",
+        "B) a-6, b-10, c-4, d-5, e-9, f-2, g-8",
+        "C) a-6, b-2, c-1, d-5, e-13, f-7, g-11",
+        "D) a-12, b-10, c-1, d-3, e-9, f-7, g-8"
+      ],
+      "a": 3
+    },
+    {
+      "id": 30,
+      "type": "test",
+      "source": "2026-yil 19-yanvar",
+      "q": "Jadvalda harflar bilan belgilangan kataklarga quyida berilgan maʼlumotlardan moslarini qoʻyib toʻgʻri javobni toping.\n\n| Asr | Oʻzbekiston tarixidagi voqea | Jahon tarixidagi voqea |\n| --- | --- | --- |\n| XIV | Amir Temurning Movarounnahr taxtiga chiqishi | a |\n| XVI | b | c |\n| d | Buxoroda ashtarxoniylar sulolasi hukmronligining oʻrnatilishi | e |\n| f | Qoʻqon xonligining tugatilishi | Germaniya imperiyasining tashkil topishi |\n| XX | g | Ikkinchi jahon urushining boshlanishi |\n| XXI | Oʻzbekiston yoshlar ittifoqining tuzilishi | h |\n\nMaʼlumotlar: 1) Qoʻqon xonligining tashkil topishi; 2) XIX asr; 3) XVIII asr; 4) XVII asr; 5) Shanxay hamkorlik tashkilotining tuzilishi; 6) Ivan IV ning podsho unvonini olishi; 7) XVI asr; 8) Abdullaxon II ning pul islohoti; 9) Angliyaning respublika deb eʼlon qilinishi; 10) Mahmud Torobiy qoʻzgʻoloni; 11) Yuz yillik urushning boshlanishi; 12) Fransiyada Bastiliyaning olinishi; 13) Varshava shartnomasi tashkilotining tuzilishi; 14) Oʻzbekiston SSRning tashkil topishi.",
+      "o": [
+        "A) a-12, b-1, c-6, d-7, e-9, f-3, g-14, h-5",
+        "B) a-11, b-1, c-12, d-4, e-6, f-2, g-14, h-13",
+        "C) a-11, b-8, c-6, d-4, e-9, f-2, g-14, h-5",
+        "D) a-12, b-8, c-6, d-4, e-9, f-3, g-1, h-13"
+      ],
+      "a": 2
+    },
+    {
+      "id": 31,
+      "type": "test",
+      "source": "2026-yil 31-oktyabr, 1-smena",
+      "q": "Quyidagi tarixiy voqealar toʻgʻri xronologik ketma-ketlikda koʻrsatilgan javobni toping.\n1) Samarqandda Bogʻi Dilkushoning bunyod etilishi;\n2) Keshda Oqsaroy qurilishining boshlanishi;\n3) Alisher Navoiy mablagʻi hisobidan Hirotda «Ixlosiya» madrasasi va «Xalosiya» xonaqohining qurilishi;\n4) Samarqandning gʻarbida Bogʻi Behishtning bunyod etilishi;\n5) Mirzo Boysungʻurning oʻz saroyida 40 xattotdan iborat guruhni toʻplashi;\n6) Samarqandning janubida Bogʻi Navning bunyod etilishi.",
+      "o": [
+        "A) 4, 1, 2, 6, 5, 3",
+        "B) 2, 4, 1, 6, 3, 5",
+        "C) 4, 2, 1, 6, 5, 3",
+        "D) 4, 2, 6, 1, 5, 3"
+      ],
+      "a": 2
+    },
+    {
+      "id": 32,
+      "type": "test",
+      "source": "2025-yil 23-may, 3-smena",
+      "q": "Tarixiy voqea va uning natijasi oʻzaro mos berilgan qatorlarni aniqlang.\n\n| № | Voqea | Natija |\n| --- | --- | --- |\n| 1 | Oʻrta Osiyoni bosib olishning 4-bosqichi yakunlandi | Orenburg general-gubernatorligi tarkibida Turkiston viloyati tuzildi |\n| 2 | Yunon–fors urushlari yakunlandi | Kalliy sulhi imzolandi |\n| 3 | «Lolalar inqilobi» | Sooronbay Jeenbekov hokimiyatga keldi |\n| 4 | Kuchuk-Kaynarji shartnomasi | Rossiya Qora dengizda flotga ega boʻldi |\n| 5 | «Loy jangi» | Amir Temur Movarounnahr amiri deb eʼlon qilindi |\n| 6 | 1945-yil maydagi Berlin operatsiyasi | Germaniya soʻzsiz taslim boʻldi |\n| 7 | Sovet–fin urushi yakunlandi | SSSR Karel boʻyinini Viborg shahri bilan birga qoʻshib oldi |",
+      "o": [
+        "A) 1, 2, 4, 6",
+        "B) 3, 4, 5, 7",
+        "C) 1, 2, 5, 6",
+        "D) 2, 4, 6, 7"
+      ],
+      "a": 3
+    },
+    {
+      "id": 33,
+      "type": "test",
+      "source": "2023-yil 21-may",
+      "q": "Quyidagi tarixiy voqealar toʻgʻri xronologik ketma-ketlikda koʻrsatilgan javobni toping.\n1) Pirmuhammadning fitnachilar qoʻlida halok boʻlishi;\n2) Shohruxning Oltin Oʻrdadan Xorazmni qaytarib olishi;\n3) Mironshohning qoraqoʻyunlilarga qarshi jangda halok boʻlishi;\n4) Xalil Sultonning oʻzini Movarounnahr oliy hukmdori deb eʼlon qilishi;\n5) Ulugʻbekning Koshgʻar va Fargʻonani egallashi;\n6) Shohruxning Shayx Nuriddin isyonini bostirishi.",
+      "o": [
+        "A) 1, 4, 3, 6, 5, 2",
+        "B) 1, 4, 6, 3, 2, 5",
+        "C) 4, 1, 3, 6, 2, 5",
+        "D) 4, 1, 6, 3, 5, 2"
+      ],
+      "a": 2
+    },
+    {
+      "id": 34,
+      "type": "test",
+      "source": "2026-yil 31-oktyabr, 3-smena",
+      "q": "Quyidagi tarixiy voqealar toʻgʻri xronologik ketma-ketlikda koʻrsatilgan javobni toping.\n1) Sulton Ali Mirzoning vafot etishi;\n2) Husayn Boyqaroning tugʻilishi;\n3) Muhammad Shayboniyxonning ukasi Mahmud Sultonning vafot etishi;\n4) Muhammad Shayboniyxonning tugʻilishi;\n5) Sulton Ahmad Mirzoning vafot etishi;\n6) Umarshayx Mirzoning tugʻilishi.",
+      "o": [
+        "A) 2, 6, 4, 5, 3, 1",
+        "B) 4, 2, 6, 1, 5, 3",
+        "C) 2, 4, 6, 5, 1, 3",
+        "D) 4, 2, 5, 6, 1, 3"
+      ],
+      "a": 2
+    },
+    {
+      "id": 35,
+      "type": "test",
+      "source": "2026-yil 5-aprel, 1-smena",
+      "q": "Tarixiy shaxsni aniqlang.\nU temuriylar sulolasidan boʻlib, qariyb qirq yil Movarounnahrni boshqargan. Uning buyrugʻi bilan Samarqanddagi Obirahmat ariq boʻyidagi Koʻhak tepaligida uch qavatli rasadxona qurilgan. Shu rasadxonada olib borilgan kuzatishlar asosida 1018 ta yulduzning oʻrni aniqlangan astronomik jadval tuzilgan. U 1409-yilda otasi tomonidan Movarounnahr hokimi etib tayinlangan. Uning buyrugʻi bilan Buxoro, Samarqand va Gʻijduvonda madrasalar qurilgan.",
+      "o": [
+        "A) Abu Saʼid Mirzo",
+        "B) Shohrux Mirzo",
+        "C) Mirzo Ulugʻbek",
+        "D) Husayn Boyqaro"
+      ],
+      "a": 2
+    },
+    {
+      "id": 36,
+      "type": "test",
+      "source": "2026-yil 31-oktyabr, 1-smena",
+      "q": "Quyida berilgan olimlar va ularning asarlari (faoliyat sohasi) toʻgʻri moslashtirilgan javobni toping.\nI. Sulton Ali Samarqandiy; II. Ubaydulloh Kahhol; III. Zayniddin Vosifiy; IV. Tursun Faroiziy.\na) Koʻz kasalliklarini davolash bilan shugʻullangan tabib;\nb) Mir Arab madrasasining mudarrisi, «Xoqonga foydali maslahatlar» asari muallifi;\nc) XVII asrda matematika, astronomiya va geometriya sohalarida ijod qilgan olim;\nd) «Dastur al-iloj», «Muqaddimayi dastur al-iloj» risolalarini yozgan tabib;\ne) «Qibla tomonini topish maʼrifati» asari muallifi;\nf) «Badoyeʼ ul-vaqoyeʼ» asari muallifi, tarixchi va shoir.",
+      "o": [
+        "A) I-d, II-e, III-b, IV-c",
+        "B) I-c, II-a, III-b, IV-d",
+        "C) I-d, II-a, III-f, IV-c",
+        "D) I-c, II-e, III-f, IV-d"
+      ],
+      "a": 2
+    },
+    {
+      "id": 37,
+      "type": "test",
+      "source": "2025-yil 23-may, 1-smena",
+      "q": "Quyidagi tarixiy voqealar toʻgʻri xronologik ketma-ketlikda koʻrsatilgan javobni toping.\n1) Husayn Boyqaroning Xurosonni egallashi;\n2) Muhammad Shayboniyxonning oʻzbek ulusini qayta tiklashi;\n3) Sulton Ali Mirzoning Samarqand taxtini egallashi;\n4) Muhammad Shayboniyxonning pul islohoti;\n5) Abulxayrxon yordamida Abu Saidning taxtga kelishi;\n6) Zahiriddin Muhammad Boburning Andijon taxtiga chiqishi.",
+      "o": [
+        "A) 5, 2, 1, 6, 4, 3",
+        "B) 5, 1, 2, 6, 3, 4",
+        "C) 1, 5, 2, 6, 3, 4",
+        "D) 5, 1, 2, 3, 6, 4"
+      ],
+      "a": 1
+    },
+    {
+      "id": 38,
+      "type": "test",
+      "source": "2025-yil 24-may, 4-smena",
+      "q": "Quyidagi tarixiy voqealar toʻgʻri xronologik ketma-ketlikda koʻrsatilgan javobni toping.\n1) Boburning Andijon taxtiga chiqishi;\n2) Abulxayrxon yordamida Abu Saidning Samarqand taxtini egallashi;\n3) Muhammad Shayboniyxonning pul islohoti;\n4) Husayn Boyqaroning Xurosonni egallashi;\n5) Sulton Ali Mirzoning Samarqand taxtini egallashi;\n6) Shayboniyxonning oʻzbek ulusini qayta tiklashi.",
+      "o": [
+        "A) 2, 4, 1, 6, 3, 5",
+        "B) 2, 4, 6, 1, 5, 3",
+        "C) 4, 2, 1, 6, 5, 3",
+        "D) 4, 2, 6, 1, 3, 5"
+      ],
+      "a": 1
+    },
+    {
+      "id": 39,
+      "type": "test",
+      "source": "2025-yil 5-dekabr",
+      "q": "1469-yilda Abu Said Mirzo halok boʻlgach, Movarounnahr uning oʻgʻillari hukmdor boʻlgan uch mustaqil davlatga boʻlinib ketdi. Quyidagi temuriylar va ular hukmronlik qilgan hududlar toʻgʻri koʻrsatilgan javobni aniqlang.\nI. Sulton Ahmad Mirzo;\nII. Sulton Mahmud Mirzo;\nIII. Umarshayx Mirzo.\na) Hisor, Xuttalon va Badaxshon;\nb) Samarqand;\nc) Hirot;\nd) Fargʻona.",
+      "o": [
+        "A) I-b, II-d, III-a",
+        "B) I-c, II-a, III-d",
+        "C) I-c, II-d, III-a",
+        "D) I-b, II-a, III-d"
+      ],
+      "a": 3
+    },
+    {
+      "id": 40,
+      "type": "test",
+      "source": "2025-yil 23-may, 1-smena",
+      "q": "Temuriylar davrida hosilning oʻndan bir qismi – ushr olinadigan mulk yerlari odatda kimlarning tasarrufida boʻlgan?",
+      "o": [
+        "A) tarxon yorligʻi olgan savdogarlarning",
+        "B) nufuzli ulamolar va mashoyixlarning",
+        "C) suyurgʻol olgan amirlar va sarkardalarning",
+        "D) hukmdor xonadoniga mansub shahzodalarning"
+      ],
+      "a": 1
+    },
+    {
+      "id": 41,
+      "type": "test",
+      "source": "2025-yil 6-dekabr, 1-smena",
+      "q": "Jadvalda harflar bilan belgilangan kataklarga quyida berilgan maʼlumotlardan moslarini qoʻyib toʻgʻri javobni toping.\n\n| Asr | Oʻzbekiston tarixidagi voqea | Jahon tarixidagi voqea |\n| --- | --- | --- |\n| a | Mirzo Ulugʻbekning fulus pul islohoti | Janna dʼArkning burgundlar tomonidan asirga olinishi |\n| XVI | Abdullaxon II ning rasman hokimiyatga kelishi | b |\n| c | Imomqulixonning Toshkentni qozoqlardan ozod etishi | Rossiyada romanovlar sulolasining hokimiyatga kelishi |\n| XVIII | d | e |\n| f | Toshkentning Rossiya imperiyasi qoʻshinlari tomonidan bosib olinishi | g |\n| XX | h | Ikkinchi jahon urushining boshlanishi |\n\nMaʼlumotlar: 1) XIV asr; 2) Niderland inqilobining boshlanishi; 3) XV asr; 4) Angliyada Karl I ning qatl etilishi; 5) XVII asr; 6) Buxoroda mangʻitlar sulolasi hukmronligining boshlanishi; 7) Amir Temurning Hindistonga yurishi; 8) XIX asr; 9) Rossiyada Yemelyan Pugachyov boshchiligidagi dehqonlar urushi; 10) Shayboniylar davlati poytaxtining Samarqanddan Buxoroga koʻchirilishi; 11) XVI asr; 12) Germaniya imperiyasining tashkil topishi; 13) Vasko da Gama ekspeditsiyasining Hindistonga yetib borishi; 14) Oʻzbekiston SSRning tashkil topishi; 15) XVIII asr; 16) Ulugʻbek rasadxonasining bunyod etilishi; 17) Qoʻqon xonligining tugatilishi.",
+      "o": [
+        "A) a-3, b-2, c-5, d-6, e-9, f-8, g-12, h-14",
+        "B) a-3, b-2, c-5, d-10, e-9, f-15, g-12, h-17",
+        "C) a-1, b-2, c-5, d-6, e-13, f-8, g-4, h-17",
+        "D) a-3, b-4, c-11, d-6, e-9, f-8, g-12, h-14"
+      ],
+      "a": 0
+    },
+    {
+      "id": 42,
+      "type": "test",
+      "source": "2026-yil 31-oktyabr, 2-smena",
+      "q": "Xalq orasida «fulusi adliya» («adolatli chaqa») nomi bilan shuhrat topgan salmoqdor chaqa pullar qaysi hukmdor oʻtkazgan pul islohoti natijasida muomalaga chiqarilgan?",
+      "o": [
+        "A) Kebekxon",
+        "B) Amir Temur",
+        "C) Mirzo Ulugʻbek",
+        "D) Muhammad Shayboniyxon"
+      ],
+      "a": 2
+    },
+    {
+      "id": 43,
+      "type": "test",
+      "source": "2025-yil 24-may, 4-smena",
+      "q": "Temuriylar davrida «ushr» (hosilning 1/10 qismi) soligʻi olingan yerlar kimlarning tasarrufida boʻlgan?",
+      "o": [
+        "A) davlat oldidagi xizmatlari uchun suyurgʻol olgan temuriy shahzodalar va amirlar",
+        "B) davlat yerlarini ijaraga olib, hosilning bir qismini toʻlagan dehqon jamoalari",
+        "C) ilm-fan, maʼrifat va maʼnaviy hayotda nufuzli boʻlgan ulamolar va mashoyixlar",
+        "D) harbiy xizmatlari evaziga tarxon yorligʻi olib, soliqlardan ozod qilingan sarkardalar"
+      ],
+      "a": 2
+    },
+    {
+      "id": 44,
+      "type": "test",
+      "source": "2026-yil 5-aprel, 3-smena",
+      "q": "Amir Temur davrida, 1401-yilda Kavkazning Baylaqon mavzeida Araks daryosidan chiqarilgan kanalni aniqlang.",
+      "o": [
+        "A) Dargʻom kanali",
+        "B) Tuyatortar arigʻi",
+        "C) Barlos kanali",
+        "D) Angor kanali"
+      ],
+      "a": 2
+    },
+    {
+      "id": 45,
+      "type": "test",
+      "source": "2025-yil 23-may, 1-smena",
+      "q": "Shohrux Mirzoning qaysi oʻgʻli kutubxonasida 40 nafar xattot faoliyat yuritgan?",
+      "o": [
+        "A) Ibrohim Sulton",
+        "B) Muhammad Joʻki",
+        "C) Mirzo Ulugʻbek",
+        "D) Boysunqur Mirzo"
+      ],
+      "a": 3
+    },
+    {
+      "id": 46,
+      "type": "test",
+      "source": "2025-yil 23-may, 3-smena",
+      "q": "Kutubxonasida 40 nafar xattot faoliyat yuritgan Shohrux Mirzoning oʻgʻlini aniqlang.",
+      "o": [
+        "A) Mirzo Ulugʻbek",
+        "B) Ibrohim Sulton",
+        "C) Muhammad Joʻki",
+        "D) Boysungʻur Mirzo"
+      ],
+      "a": 3
+    },
+    {
+      "id": 47,
+      "type": "test",
+      "source": "BMBA rasmiy namunaviy testi (T-357)",
+      "q": "Quyida berilgan tarixiy asarlardan qaysi birida Sohibqiron Amir Temurdan tortib, Zahiriddin Muhammad Boburga qadar temuriylar shajarasi qisqacha sharhlangan?",
+      "o": [
+        "A) «Habib us-siyar»",
+        "B) «Majolis un-nafois»",
+        "C) «Ravzat us-safo»",
+        "D) «Dastur ul-amal»"
+      ],
+      "a": 3
+    },
+    {
+      "id": 48,
+      "type": "written",
+      "source": "2026-yil 5-aprel, 1-smena",
+      "context": "XIII asr boshida moʻgʻul qabilalari yagona davlatga birlashtirildi. 1206-yilda qurultoyda bu davlat asoschisi buyuk xon deb eʼlon qilindi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "Moʻgʻullar davlatiga asos solgan hukmdorning nomini yozing.",
+          "answers": ["Chingizxon"]
+        },
+        {
+          "label": "b",
+          "question": "ushbu hukmdor qaysi qalʼani oʻz davlatining poytaxtiga aylantirgan?",
+          "answers": ["Qoraqurum"]
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "type": "written",
+      "source": "2023-yil 3-dekabr",
+      "context": "Jaloliddin Manguberdi Shimoliy Hindistonda uch yil hukmronlik qildi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "Jaloliddinning qaysi lashkarboshilari xiyonat qilib, Shamsiddin Eltutmish tomoniga oʻtgan?",
+          "answers": [
+            "Yazidak pahlavon va Sunqurjiq",
+            "Sunqurjiq va Yazidak pahlavon",
+            "Yazidak pahlavon, Sunqurjiq",
+            "Sunqurjiq, Yazidak pahlavon"
+          ]
+        },
+        {
+          "label": "b",
+          "question": "1224-yilda Jaloliddin Hindistonda oʻz noiblarini tayinlab, oʻzi qayerga yoʻl olgan?",
+          "answers": ["Iroq", "Iroqqa"]
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "type": "written",
+      "source": "BMBA rasmiy namunaviy testi (T-357)",
+      "context": "Maʼlumki, Chigʻatoy ulusi XIV asrning 40-yillarida ikkiga boʻlinib ketadi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "Chigʻatoy ulusining Moʻgʻuliston deb atalgan qismiga qaysi hududlar kirgan? (hududlar nomini yozing)",
+          "answers": [
+            "Sharqiy Turkiston va Yettisuv",
+            "Yettisuv va Sharqiy Turkiston",
+            "Sharqiy Turkiston, Yettisuv",
+            "Yettisuv, Sharqiy Turkiston"
+          ]
+        },
+        {
+          "label": "b",
+          "question": "1348-yil Moʻgʻuliston xoni etib koʻtarilgan shaxs nomini yozing.",
+          "answers": ["Tugʻluq Temur", "Tug'luq Temur"]
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "type": "written",
+      "source": "2025-yil 22-fevral, 1-smena",
+      "context": "XIV asrning 40-yillarida Chigʻatoy ulusi ikki qismga – Movarounnahr va Moʻgʻulistonga boʻlinib ketdi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "Moʻgʻuliston tarkibiga qaysi hududlar kirgan?",
+          "answers": [
+            "Sharqiy Turkiston va Yettisuv",
+            "Yettisuv va Sharqiy Turkiston",
+            "Sharqiy Turkiston, Yettisuv",
+            "Yettisuv, Sharqiy Turkiston"
+          ]
+        },
+        {
+          "label": "b",
+          "question": "1348-yilda Moʻgʻuliston xoni etib koʻtarilgan shaxsning nomini yozing.",
+          "answers": ["Tugʻluq Temur", "Tug'luq Temur"]
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "type": "written",
+      "source": "2026-yil 5-aprel, 3-smena",
+      "context": "Chingizxondan keyingi davrda soxta xonlar orqali davlatni boshqarish amaliyoti yoʻlga qoʻyilgan. Sharafiddin Ali Yazdiyning yozishicha, jami «toʻrtta soxta xon» boʻlib, dastlabki ikkitasini Amir Husayn, soʻnggi ikkitasini Amir Temur taxtga oʻtqazgan.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "toʻrt soxta xondan birinchi boʻlib tayinlangan xonning nomini yozing.",
+          "answers": ["Qobilshoh"]
+        },
+        {
+          "label": "b",
+          "question": "Amir Husayn taxtga oʻtqazgan soʻnggi soxta xon kim?",
+          "answers": ["Odil sulton"]
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "type": "written",
+      "source": "2023-yil 21-may",
+      "context": "Amir Temur Balx hokimi amir Husayn bilan ittifoq tuzib, moʻgʻullarga qarshi kurashdi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "1363-yilda ittifoqchilar qayerdagi toʻqnashuvda moʻgʻullar ustidan gʻalaba qozongan?",
+          "answers": ["Qunduz"]
+        },
+        {
+          "label": "b",
+          "question": "«Loy jangi»dan soʻng Ilyosxoʻja qaysi shaharlarni egallab, Samarqand tomon yurgan?",
+          "answers": [
+            "Xoʻjand va Jizzax",
+            "Xo'jand va Jizzax",
+            "Jizzax va Xoʻjand",
+            "Jizzax va Xo'jand",
+            "Xoʻjand, Jizzax",
+            "Xo'jand, Jizzax",
+            "Jizzax, Xoʻjand",
+            "Jizzax, Xo'jand"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "type": "written",
+      "source": "2025-yil 6-dekabr, 1-smena",
+      "context": "Amir Temur bir vaqtlar Joʻchi ulusi tarkibiga kirgan ikki yirik davlat hokimlari bilan uzoq yillar kurash olib bordi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "Ulardan biri Xorazmning shimoliy qismi, Shimoliy Kavkaz, Bulgʻor yerlari, Gʻarbiy Sibir va Qrimni oʻz ichiga olgan. Ushbu davlatning nomini yozing.",
+          "answers": ["Oltin Oʻrda", "Oltin O'rda"]
+        },
+        {
+          "label": "b",
+          "question": "Ikkinchisi Sirdaryoning quyi oqimidan Sibirdagi Tumangacha boʻlgan yerlarni oʻz ichiga olgan. Ushbu davlatning nomini yozing.",
+          "answers": ["Oq Oʻrda", "Oq O'rda"]
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "type": "written",
+      "source": "2025-yil 6-dekabr, 2-smena",
+      "context": "1365-yilgi «Loy jangi»dan keyin ham Amir Temur Moʻgʻuliston xonlariga qarshi kurashni davom ettirdi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "Amir Temur gʻalaba qozongan moʻgʻul hukmdorlaridan ikkitasini yozing.",
+          "answers": [
+            "Xizrxoʻja, Shamʼi Jahon",
+            "Xizrxo'ja, Sham'i Jahon",
+            "Shamʼi Jahon, Xizrxoʻja",
+            "Sham'i Jahon, Xizrxo'ja",
+            "Xizrxoʻja va Shamʼi Jahon",
+            "Xizrxo'ja va Sham'i Jahon",
+            "Shamʼi Jahon va Xizrxoʻja",
+            "Sham'i Jahon va Xizrxo'ja"
+          ]
+        },
+        {
+          "label": "b",
+          "question": "ushbu gʻalabalar natijasida moʻgʻullarning qaysi hududlarga xavfiga chek qoʻyilgan?",
+          "answers": [
+            "Sirdaryo boʻylari, Fargʻona vodiysi",
+            "Sirdaryo bo'ylari, Farg'ona vodiysi",
+            "Fargʻona vodiysi, Sirdaryo boʻylari",
+            "Farg'ona vodiysi, Sirdaryo bo'ylari",
+            "Sirdaryo boʻylari va Fargʻona vodiysi",
+            "Sirdaryo bo'ylari va Farg'ona vodiysi",
+            "Fargʻona vodiysi va Sirdaryo boʻylari",
+            "Farg'ona vodiysi va Sirdaryo bo'ylari"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "type": "written",
+      "source": "2026-yil 18-yanvar",
+      "context": "Amir Temur Movarounnahrdan tashqarida uchta yirik harbiy yurish – «uch yillik», «besh yillik» va «yetti yillik» yurishlarni amalga oshirdi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "«uch yillik» yurish davrida boʻysundirilgan hududlardan birining nomini yozing.",
+          "answers": ["Ozarbayjon", "Eron", "Armaniston", "Gurjiston", "Gruziya"]
+        },
+        {
+          "label": "b",
+          "question": "«besh yillik» yurish natijasida tugatilgan sulolaning nomini yozing.",
+          "answers": ["muzaffariylar", "muzaffariylar sulolasi"]
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "type": "written",
+      "source": "2025-yil 23-may, 3-smena",
+      "context": "Chingizxon bosib olingan yerlarni oʻgʻillari oʻrtasida uluslarga taqsimlab berdi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "Janubiy Sibirdan Darband va Xorazmgacha boʻlgan yerlar Chingizxonning bir oʻgʻliga berildi. Ushbu oʻgʻilning nomini yozing.",
+          "answers": ["Joʻji", "Jo'ji"]
+        },
+        {
+          "label": "b",
+          "question": "Oltoyning gʻarbidan Amudaryo va Sind daryosigacha boʻlgan hududlar Chingizxonning boshqa oʻgʻliga berildi. Ushbu oʻgʻilning nomini yozing.",
+          "answers": ["Chigʻatoy", "Chig'atoy"]
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "type": "written",
+      "source": "2025-yil 6-dekabr, 1-smena",
+      "context": "1402-yilda Anqara jangida usmoniylar sultoni Boyazid I tor-mor etilgach, Yevropada Amir Temurning nomi keng tanildi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "Rim papasi va Fransiya qiroli Karl VI ning elchisi Amir Temur suhbatlarida ishtirok etgan va u haqida asar yozgan birinchi yevropalik boʻlgan. Ushbu elchining nomini yozing.",
+          "answers": ["Ioann Grinlo"]
+        },
+        {
+          "label": "b",
+          "question": "Yevropa xalqlaridan biri Amir Temurning oltin haykalchasini quydirib, unga «Yevropa xaloskoriga» deb yozgan. Ushbu xalqning nomini yozing.",
+          "answers": ["fransuzlar"]
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "type": "written",
+      "source": "2024-yil 7-aprel",
+      "context": "Amir Temur vafotidan soʻng Xalil Sulton Samarqand taxtini egallab, oʻzini Movarounnahr oliy hukmdori deb eʼlon qildi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "1409-yil bahorida amir Xudoydod qaysi shaharlarni osongina qoʻlga kiritib, Samarqand tomon yurgan?",
+          "answers": [
+            "Oʻratepa va Shohruxiya",
+            "O'ratepa va Shohruxiya",
+            "Shohruxiya va Oʻratepa",
+            "Shohruxiya va O'ratepa",
+            "Oʻratepa, Shohruxiya",
+            "O'ratepa, Shohruxiya",
+            "Shohruxiya, Oʻratepa",
+            "Shohruxiya, O'ratepa"
+          ]
+        },
+        {
+          "label": "b",
+          "question": "Xudoydod va Xalil Sulton qoʻshinlari oʻrtasidagi jang qayerda boʻlib oʻtgan?",
+          "answers": [
+            "Sheroz yaqinida, Zarafshon daryosi boʻyida",
+            "Sheroz yaqinida, Zarafshon daryosi bo'yida",
+            "Sheroz yaqinida",
+            "Zarafshon daryosi boʻyida",
+            "Zarafshon daryosi bo'yida"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "type": "written",
+      "source": "2024-yil 1-dekabr, 1-smena",
+      "context": "Amir Temur oʻz davlati hududlarini oʻgʻillari va nabiralariga suyurgʻol qilib taqsimlagan.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "Shohrux Mirzoga suyurgʻol qilib berilgan hududlardan ikkitasini yozing.",
+          "answers": [
+            "Xuroson, Mozandaron",
+            "Mozandaron, Xuroson",
+            "Xuroson va Mozandaron",
+            "Xuroson, Ray",
+            "Ray, Xuroson",
+            "Xuroson va Ray",
+            "Xuroson, Seyiston",
+            "Seyiston, Xuroson",
+            "Xuroson va Seyiston",
+            "Mozandaron, Ray",
+            "Ray, Mozandaron",
+            "Mozandaron va Ray",
+            "Mozandaron, Seyiston",
+            "Seyiston, Mozandaron",
+            "Mozandaron va Seyiston",
+            "Ray, Seyiston",
+            "Seyiston, Ray",
+            "Ray va Seyiston",
+            "Xuroson, Mozandaron, Ray, Seyiston"
+          ]
+        },
+        {
+          "label": "b",
+          "question": "Mironshohga suyurgʻol qilib berilgan hududlardan ikkitasini yozing.",
+          "answers": [
+            "Gʻarbiy Eron, Ozarbayjon",
+            "G'arbiy Eron, Ozarbayjon",
+            "Ozarbayjon, Gʻarbiy Eron",
+            "Ozarbayjon, G'arbiy Eron",
+            "Gʻarbiy Eron va Ozarbayjon",
+            "G'arbiy Eron va Ozarbayjon",
+            "Gʻarbiy Eron, Iroq",
+            "G'arbiy Eron, Iroq",
+            "Iroq, Gʻarbiy Eron",
+            "Gʻarbiy Eron va Iroq",
+            "Gʻarbiy Eron, Armaniston",
+            "G'arbiy Eron, Armaniston",
+            "Armaniston, Gʻarbiy Eron",
+            "Gʻarbiy Eron va Armaniston",
+            "Ozarbayjon, Iroq",
+            "Iroq, Ozarbayjon",
+            "Ozarbayjon va Iroq",
+            "Ozarbayjon, Armaniston",
+            "Armaniston, Ozarbayjon",
+            "Ozarbayjon va Armaniston",
+            "Iroq, Armaniston",
+            "Armaniston, Iroq",
+            "Iroq va Armaniston",
+            "Gʻarbiy Eron, Ozarbayjon, Iroq, Armaniston"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "type": "written",
+      "source": "2025-yil 24-may, 4-smena",
+      "context": "Amir Temur zabt etilgan hududlarning bir qismini oʻgʻillari va nabiralariga suyurgʻol sifatida taqsimlab berdi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "Pirmuhammadga berilgan hududlarni yozing.",
+          "answers": [
+            "Afgʻoniston va Shimoliy Hindiston",
+            "Afg'oniston va Shimoliy Hindiston",
+            "Shimoliy Hindiston va Afgʻoniston",
+            "Shimoliy Hindiston va Afg'oniston",
+            "Afgʻoniston, Shimoliy Hindiston",
+            "Afg'oniston, Shimoliy Hindiston",
+            "Shimoliy Hindiston, Afgʻoniston",
+            "Shimoliy Hindiston, Afg'oniston"
+          ]
+        },
+        {
+          "label": "b",
+          "question": "Umarshayxga berilgan hududni yozing.",
+          "answers": ["Fors"]
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "type": "written",
+      "source": "2023-yil 3-dekabr",
+      "context": "Mirzo Ulugʻbek Movarounnahr hokimi deb eʼlon qilingan boʻlsa-da, uning tasarrufidagi hudud dastlab ancha tor boʻlgan.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "Ulugʻbek hokimiyati dastlab qaysi shahar va viloyatlar bilan cheklangan?",
+          "answers": [
+            "Samarqand, Buxoro va Nasaf",
+            "Samarqand, Buxoro, Nasaf",
+            "Buxoro, Samarqand va Nasaf",
+            "Samarqand, Nasaf va Buxoro"
+          ]
+        },
+        {
+          "label": "b",
+          "question": "Shohrux tomonidan Fargʻonadan Oʻzgangacha boʻlgan hudud kimga berilgan?",
+          "answers": ["Amirak Ahmad"]
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "type": "written",
+      "source": "2024-yil 12-oktyabr",
+      "context": "1449-yilda Ulugʻbekning katta oʻgʻli Abdullatif otasiga qarshi bosh koʻtarib, Amudaryodan kechib oʻtdi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "Abdullatif Samarqandga yurishdan oldin osongina zabt etgan hududlardan ikkitasini yozing.",
+          "answers": [
+            "Termiz, Shahrisabz",
+            "Shahrisabz, Termiz",
+            "Termiz va Shahrisabz",
+            "Termiz, Huzor",
+            "Huzor, Termiz",
+            "Termiz va Huzor",
+            "Shahrisabz, Huzor",
+            "Huzor, Shahrisabz",
+            "Shahrisabz va Huzor",
+            "Termiz, Shahrisabz, Huzor"
+          ]
+        },
+        {
+          "label": "b",
+          "question": "1449-yil oktyabrda Ulugʻbek qaysi qishloq yaqinidagi jangda yengilgan?",
+          "answers": ["Damashq qishlogʻi", "Damashq qishlog'i", "Damashq"]
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "type": "written",
+      "source": "2024-yil 1-dekabr, 1-smena",
+      "context": "1447-yilda Shohrux vafot etgach, Temuriylar davlatida taxt uchun kurash boshlandi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "odatga koʻra, taxtga Ulugʻbek oʻtirishi kerak boʻlsa-da, taxtni egallagan temuriy shahzodaning nomini yozing.",
+          "answers": ["Alouddavla"]
+        },
+        {
+          "label": "b",
+          "question": "ushbu shahzoda Abdullatifni asirga olgach, Ulugʻbekni qaysi hududdan voz kechishga majbur qilgan?",
+          "answers": ["Xuroson"]
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "type": "written",
+      "source": "2024-yil 1-dekabr, 2-smena",
+      "context": "1451-yilda Abu Said Mirzo Abulxayrxon yordamida Samarqand taxti uchun Mirzo Abdullaga qarshi yurish qildi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "Abulxayrxon va Abu Said qoʻshinlari Samarqandga qaysi hududlar orqali yurgan? (ikkitasini yozing)",
+          "answers": [
+            "Toshkent, Chinoz",
+            "Chinoz, Toshkent",
+            "Toshkent va Chinoz",
+            "Toshkent, Jizzax",
+            "Jizzax, Toshkent",
+            "Toshkent va Jizzax",
+            "Chinoz, Jizzax",
+            "Jizzax, Chinoz",
+            "Chinoz va Jizzax",
+            "Toshkent, Chinoz, Jizzax"
+          ]
+        },
+        {
+          "label": "b",
+          "question": "Abu Said va Mirzo Abdulla oʻrtasidagi hal qiluvchi jang qayerda boʻlgan?",
+          "answers": [
+            "Sheroz qishlogʻi yaqinidagi Bulungʻur anhori boʻyida",
+            "Sheroz qishlog'i yaqinidagi Bulung'ur anhori bo'yida",
+            "Bulungʻur anhori boʻyida",
+            "Bulung'ur anhori bo'yida"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "type": "written",
+      "source": "BMBA birinchi rasmiy namunaviy testi",
+      "context": "XV asrda Movarounnahrda islohotlar, ichki va tashqi savdoni rivojlantirishga juda katta ahamiyat berilgan.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "1428-yilda fulusiy pullar islohotini amalga oshirgan hukmdorning nomini yozing.",
+          "answers": ["Mirzo Ulugʻbek", "Mirzo Ulug'bek", "Ulugʻbek", "Ulug'bek"]
+        },
+        {
+          "label": "b",
+          "question": "ushbu hukmdor qaysi shaharlarda zarbxonalar tashkil etib bir xil vazndagi salmoqdor fuluslarni zarb ettirgan? (1 ta shahar nomini yozing)",
+          "answers": ["Buxoro", "Samarqand", "Toshkent", "Shahrisabz", "Andijon", "Qarshi", "Termiz"]
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "type": "written",
+      "source": "2025-yil 24-may, 4-smena",
+      "context": "Temuriylar davrida sugʻorish tarmoqlarini kengaytirish va yangi yerlarni oʻzlashtirishga katta eʼtibor berildi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "XV asrda temuriy hukmdorlardan biri Buxoroning Somonjuq dashtiga suv chiqarib, yangi yerlarni oʻzlashtirdi. Ushbu hukmdorning nomini yozing.",
+          "answers": ["Mirzo Ulugʻbek", "Mirzo Ulug'bek", "Ulugʻbek", "Ulug'bek"]
+        },
+        {
+          "label": "b",
+          "question": "Tus viloyatida Turuqband suv ombori qurildi. Uni qurdirgan davlat arbobining nomini yozing.",
+          "answers": ["Alisher Navoiy"]
+        }
+      ]
+    }
+  ]
+}

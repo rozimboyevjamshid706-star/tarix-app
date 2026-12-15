@@ -1,0 +1,822 @@
+{
+  "title": "8-sinf. Jahon tarixi (Milliy sertifikat)",
+  "grade": "8",
+  "timeLimit": 5400,
+  "questions": [
+    {
+      "id": 1,
+      "type": "test",
+      "source": "2026-yil 18-yanvar",
+      "q": "Oʻrta asrlar Gʻarbiy Yevropa madaniyatiga oid quyidagi maʼlumotlar orasidan toʻgʻri berilgan javobni aniqlang.",
+      "o": [
+        "A) Yevropadagi dastlabki universitetlar Sevilya va Neapol shaharlarida ochilgan",
+        "B) xristian cherkovi ilm-fan, maorif va sanʼat rivojiga hech qanday taʼsir oʻtkazmagan",
+        "C) Rojer Bekon Parij universiteti qoshidagi Sorbonna kollegiyasiga asos solgan",
+        "D) kitob bosish dastgohini 1445-yilda nemis Iogann Gutenberg ixtiro qilgan"
+      ],
+      "a": 3
+    },
+    {
+      "id": 2,
+      "type": "test",
+      "source": "2025-yil 6-dekabr, 1-smena",
+      "q": "Quyidagi voqealar bilan bir asrda sodir boʻlgan voqealar toʻgʻri koʻrsatilgan javobni aniqlang.\nOʻrta asrlar: 1) Verden shartnomasining imzolanishi – …; 2) Pireney yarimorolidagi arab amirligining Qurdoba amirligi deb atala boshlashi – … .",
+      "o": [
+        "A) 1 – Gʻarbiy Frank qirolligining tashkil topishi; 2 – Fransiyada kapetinglar sulolasining taxtga kelishi",
+        "B) 1 – Nishtadt sulhining imzolanishi; 2 – Angliyada normandlar sulolasining taxtga kelishi",
+        "C) 1 – Gʻarbiy Frank qirolligining tashkil topishi; 2 – Germaniyada shtaufenlar sulolasining taxtga kelishi",
+        "D) 1 – Nishtadt sulhining imzolanishi; 2 – Fransiyada kapetinglar sulolasining taxtga kelishi"
+      ],
+      "a": 0
+    },
+    {
+      "id": 3,
+      "type": "test",
+      "source": "2024-yil 1-dekabr, 1-smena",
+      "q": "Tampliyerlar ordeni qaysi Fransiya qiroli tomonidan tugatilgan?",
+      "o": [
+        "A) Filipp VI",
+        "B) Filipp II Avgust",
+        "C) Lyudovik IX",
+        "D) Filipp IV"
+      ],
+      "a": 3
+    },
+    {
+      "id": 4,
+      "type": "test",
+      "source": "2026-yil 5-aprel, 1-smena",
+      "q": "Quyida berilgan atamalar va ularning izohi toʻgʻri moslashtirilgan javobni toping.\nI. Dofin; II. Yomen; III. Kurfyurst; IV. Doj.\na) Germaniyada qirolni saylash vakolatiga ega boʻlgan yetti nafar imperiya knyazidan biri;\nb) XIV asrdan boshlab qirolning avlodidan boʻlgan taxt vorisi, rasman toj kiyish marosimi oʻtkazilgunga qadar vaqtinchalik qirol;\nc) VIII‒XVIII asrlarda Venetsiya respublikasining eng boy va nufuzli oilalardan saylangan rahbari;\nd) Angliyada dehqonlarning asosiy qismini tashkil qilgan, erkin hisoblangan va yerga mustaqil ishlov bergan kichik yer egasi;\ne) Katolik cherkovining Rim papasidan keyingi eng oliy martabali ruhoniysi;\nf) XIII‒XIV asrlarda Italiya shahar-davlatlarida hokimiyat boshqaruvi tizimi va idorasi.",
+      "o": [
+        "A) I-d, II-b, III-e, IV-c",
+        "B) I-d, II-b, III-a, IV-f",
+        "C) I-b, II-d, III-a, IV-c",
+        "D) I-b, II-d, III-e, IV-f"
+      ],
+      "a": 2
+    },
+    {
+      "id": 5,
+      "type": "test",
+      "source": "2026-yil 19-yanvar",
+      "q": "Jadvalda harflar bilan belgilangan kataklarga quyida berilgan maʼlumotlardan moslarini qoʻyib toʻgʻri javobni toping.\n\n| Asr | Oʻzbekiston tarixidagi voqea | Jahon tarixidagi voqea |\n| --- | --- | --- |\n| XIV | Amir Temurning Movarounnahr taxtiga chiqishi | a |\n| XVI | b | c |\n| d | Buxoroda ashtarxoniylar sulolasi hukmronligining oʻrnatilishi | e |\n| f | Qoʻqon xonligining tugatilishi | Germaniya imperiyasining tashkil topishi |\n| XX | g | Ikkinchi jahon urushining boshlanishi |\n| XXI | Oʻzbekiston yoshlar ittifoqining tuzilishi | h |\n\nMaʼlumotlar: 1) Qoʻqon xonligining tashkil topishi; 2) XIX asr; 3) XVIII asr; 4) XVII asr; 5) Shanxay hamkorlik tashkilotining tuzilishi; 6) Ivan IV ning podsho unvonini olishi; 7) XVI asr; 8) Abdullaxon II ning pul islohoti; 9) Angliyaning respublika deb eʼlon qilinishi; 10) Mahmud Torobiy qoʻzgʻoloni; 11) Yuz yillik urushning boshlanishi; 12) Fransiyada Bastiliyaning olinishi; 13) Varshava shartnomasi tashkilotining tuzilishi; 14) Oʻzbekiston SSRning tashkil topishi.",
+      "o": [
+        "A) a-12, b-1, c-6, d-7, e-9, f-3, g-14, h-5",
+        "B) a-11, b-1, c-12, d-4, e-6, f-2, g-14, h-13",
+        "C) a-11, b-8, c-6, d-4, e-9, f-2, g-14, h-5",
+        "D) a-12, b-8, c-6, d-4, e-9, f-3, g-1, h-13"
+      ],
+      "a": 2
+    },
+    {
+      "id": 6,
+      "type": "test",
+      "source": "2026-yil 5-aprel, 2-smena",
+      "q": "1381-yilgi qoʻzgʻolon paytida qirol Richard II qoʻzgʻolonchilar bilan uchrashib, ularning talablarini qabul qilishga vaʼda bergan London chekkasidagi joyni aniqlang.",
+      "o": [
+        "A) Vestminster",
+        "B) Mayl-End",
+        "C) Vindzor",
+        "D) Kenterberi"
+      ],
+      "a": 1
+    },
+    {
+      "id": 7,
+      "type": "test",
+      "source": "2026-yil 31-oktyabr, 3-smena",
+      "q": "Yuz yillik urush tugaganidan keyin qaysi davlatda «Oq va qizil gullar» urushi nomini olgan taxt uchun kurash boʻlib oʻtgan?",
+      "o": [
+        "A) Angliya",
+        "B) Fransiya",
+        "C) Quvayt",
+        "D) Misr",
+        "E) Suriya",
+        "F) Iroq"
+      ],
+      "a": 0
+    },
+    {
+      "id": 8,
+      "type": "test",
+      "source": "2026-yil 17-yanvar",
+      "q": "Quyidagi voqealar bilan bir davrda (oʻrta asrlarda) sodir boʻlgan voqealar toʻgʻri koʻrsatilgan javobni aniqlang.\nOʻrta asrlar: Muqaddas Rim imperiyasida shtaufenlar sulolasidan boʻlgan imperator Fridrix II ning vafoti; Angliyada Qizil va Oq gullar urushi.",
+      "o": [
+        "A) Peloponnes urushining boshlanishi; Fransiyada Bastiliyaning olinishi",
+        "B) Rimda Spartak boshchiligidagi qullar qoʻzgʻoloni; Kalka daryosi boʻyidagi jangda rus va qipchoq qoʻshinlarining magʻlub boʻlishi",
+        "C) Lyubech shahrida knyazlar syezdi; Kalka daryosi boʻyidagi jangda rus va qipchoq qoʻshinlarining magʻlub boʻlishi",
+        "D) Lyubech shahrida knyazlar syezdi; Vestfaliya sulhining imzolanishi"
+      ],
+      "a": 2
+    },
+    {
+      "id": 9,
+      "type": "test",
+      "source": "2026-yil 18-yanvar",
+      "q": "Quyidagi voqealar bilan bir davrda (oʻrta asrlarda) sodir boʻlgan voqealar toʻgʻri koʻrsatilgan javobni aniqlang.\nOʻrta asrlar: Muqaddas Rim imperiyasida shtaufenlar sulolasidan boʻlgan imperator Fridrix II ning vafoti; Angliyada Qizil va Oq gullar urushi.",
+      "o": [
+        "A) Lyubech shahrida knyazlar syezdi; Kalka daryosi boʻyidagi jangda rus va qipchoq qoʻshinlarining magʻlub boʻlishi",
+        "B) Rimda Spartak boshchiligidagi qullar qoʻzgʻoloni; Kalka daryosi boʻyidagi jangda rus va qipchoq qoʻshinlarining magʻlub boʻlishi",
+        "C) Peloponnes urushining boshlanishi; Fransiyada Bastiliyaning olinishi",
+        "D) Lyubech shahrida knyazlar syezdi; Vestfaliya sulhining imzolanishi"
+      ],
+      "a": 0
+    },
+    {
+      "id": 10,
+      "type": "test",
+      "source": "2025-yil 6-dekabr, 2-smena",
+      "q": "Quyidagi maʼlumotlar orasidan toʻgʻri berilgan javobni aniqlang. (oʻrta asrlar Yevropasi)",
+      "o": [
+        "A) XII asrga qadar kitoblar asosan shahar kutubxonalarida saqlangan",
+        "B) xristian cherkovi Yevropa madaniyati va ilm-faniga katta taʼsir koʻrsatgan",
+        "C) maktablarda oʻquvchilar yoshiga qarab alohida sinflarga ajratib oʻqitilgan",
+        "D) trivium tarkibiga arifmetika, geometriya, musiqa va astronomiya kirgan"
+      ],
+      "a": 1
+    },
+    {
+      "id": 11,
+      "type": "test",
+      "source": "2023-yil 21-may",
+      "q": "Yuz yillik urush nihoyasiga yetgan yilda Germaniyada hukmronlik qilgan sulolani aniqlang.",
+      "o": [
+        "A) lyuksemburglar",
+        "B) vittelsbaxlar",
+        "C) shtaufenlar",
+        "D) gabsburglar"
+      ],
+      "a": 3
+    },
+    {
+      "id": 12,
+      "type": "test",
+      "source": "BMBA birinchi rasmiy namunaviy testi",
+      "q": "Muqaddas Rim imperiyasi imperatori Fridrix II tomonidan qaysi universitetga asos solingan?",
+      "o": [
+        "A) Bolonya",
+        "B) Neapol",
+        "C) Sevilya",
+        "D) Parij"
+      ],
+      "a": 1
+    },
+    {
+      "id": 13,
+      "type": "test",
+      "source": "2024-yil 12-oktyabr",
+      "q": "Oʻrta asrlarda Vizantiya uslubida qurilgan inshootni aniqlang.",
+      "o": [
+        "A) Sevilyadagi Al-Qasar qasri",
+        "B) Venetsiyadagi Dojlar saroyi",
+        "C) Germaniyadagi Vorms sobori",
+        "D) Parijdagi Bibi Maryam ibodatxonasi"
+      ],
+      "a": 1
+    },
+    {
+      "id": 14,
+      "type": "test",
+      "source": "2026-yil 31-oktyabr, 1-smena",
+      "q": "Quyida berilgan atamalar va ularning izohi toʻgʻri moslashtirilgan javobni toping.\nI. Yunker xoʻjaligi; II. Kurfyurst; III. Sinyoriya; IV. Kardinal; V. Doj.\na) Germaniyada qirolni saylash vakolatiga ega boʻlgan 7 nafar imperiya knyazlari;\nb) VIII‒XVIII asrlarda Venetsiya respublikasining saylangan rahbari;\nc) Yirik yer egalari boʻlgan nemis zodagonlari xususiy xoʻjaligining kapitalistik tarzda isloh qilingan shakli;\nd) XIII‒XIV asrlarda Italiya shahar-davlatlarida hokimiyat boshqaruvi tizimi va idorasi;\ne) Katolik cherkovining Rim papasidan keyingi eng oliy ruhoniysi;\nf) XV‒XVII asrlarda Yevropada keng tarqalgan yelkanli kema;\ng) Fransiyada qirol hokimiyati qoshidagi tabaqaviy-vakillik organi.",
+      "o": [
+        "A) I-c, II-f, III-a, IV-e, V-g",
+        "B) I-e, II-a, III-d, IV-c, V-g",
+        "C) I-e, II-f, III-a, IV-c, V-b",
+        "D) I-c, II-a, III-d, IV-e, V-b"
+      ],
+      "a": 3
+    },
+    {
+      "id": 15,
+      "type": "test",
+      "source": "2026-yil 31-oktyabr, 1-smena",
+      "q": "Tarixiy shaharni aniqlang.\nXIII‒XIV asrlarda bu Italiya shahar-respublikasining oliy organi sinyoriya boʻlib, unga katta korxonalardan yettita, kichik korxonalardan ikkita vakil saylangan. Sinyoriya boshligʻi «adolat bayroqdori» hisoblanib, qoʻshinning ham bosh qoʻmondoni boʻlgan. Shahar Italiyaning savdo, sudxoʻrlik va bank ishi markazi boʻlib, Rim papalari ham oʻz boyliklarini uning banklarida saqlashgan. XV asrda bu shahardagi Medichilar oilasi keng koʻlamli bank faoliyati bilan mashhur boʻlgan.",
+      "o": [
+        "A) Venetsiya",
+        "B) Florensiya",
+        "C) Genuya",
+        "D) Milan"
+      ],
+      "a": 1
+    },
+    {
+      "id": 16,
+      "type": "test",
+      "source": "2025-yil 5-dekabr",
+      "q": "Quyidagi voqealar bilan bir asrda sodir boʻlgan voqealar toʻgʻri koʻrsatilgan javobni aniqlang.\nOʻrta asrlar: 1) Verden shartnomasining imzolanishi – …; 2) Pireney yarimorolidagi arab amirligining Qurdoba amirligi deb atala boshlashi – … .",
+      "o": [
+        "A) 1 – Muqaddas Rim imperiyasining tashkil topishi; 2 – Fransiyada kapetinglar sulolasining taxtga kelishi",
+        "B) 1 – Gʻarbiy Frank qirolligining tashkil topishi; 2 – Fransiyada kapetinglar sulolasining taxtga kelishi",
+        "C) 1 – Muqaddas Rim imperiyasining tashkil topishi; 2 – Angliyada normandlar sulolasining taxtga kelishi",
+        "D) 1 – Gʻarbiy Frank qirolligining tashkil topishi; 2 – Fransiyada valua sulolasining taxtga kelishi"
+      ],
+      "a": 1
+    },
+    {
+      "id": 17,
+      "type": "test",
+      "source": "2025-yil 22-fevral, 1-smena",
+      "q": "Jadvalda harflar bilan belgilangan kataklarga quyida berilgan maʼlumotlardan moslarini qoʻyib toʻgʻri javobni toping.\n\n| Asr | Oʻzbekiston tarixidagi voqea | Jahon tarixidagi voqea |\n| --- | --- | --- |\n| X | Maʼmuniylar davlati tashkil topdi | a |\n| b | c | xristian cherkovi katolik va pravoslav cherkovlariga boʻlindi |\n| XII | d | e |\n| f | moʻgʻullar Movarounnahrni istilo qildi | Ispaniyada Granada amirligi tashkil topdi |\n| XIV | g | Yuz yillik urush boshlandi |\n| XV | Ulugʻbek rasadxonasi bunyod etildi | h |\n\nMaʼlumotlar: 1) XI asr; 2) XII asr; 3) saljuqiylar Dandanaqon jangida gʻaznaviylarni yengdi; 4) Toʻrtinchi salib yurishi boʻlib oʻtdi; 5) Konstantinopol usmoniy turklar tomonidan egallandi; 6) XIII asr; 7) Amir Temur Movarounnahr taxtiga chiqdi; 8) Birinchi salib yurishi boʻlib oʻtdi; 9) Somoniylar davlati tugatildi; 10) Ikkinchi salib yurishi boʻlib oʻtdi; 11) Muqaddas Rim imperiyasi tashkil topdi; 12) X asr; 13) Tohiriylar davlati quladi; 14) Gʻaznaviylar davlati tugatildi.",
+      "o": [
+        "A) a-8, b-1, c-13, d-14, e-4, f-2, g-7, h-10",
+        "B) a-11, b-2, c-3, d-9, e-4, f-12, g-13, h-5",
+        "C) a-11, b-1, c-3, d-14, e-10, f-6, g-7, h-5",
+        "D) a-8, b-2, c-13, d-9, e-10, f-6, g-3, h-4"
+      ],
+      "a": 2
+    },
+    {
+      "id": 18,
+      "type": "test",
+      "source": "2025-yil 6-dekabr, 1-smena",
+      "q": "Jadvalda harflar bilan belgilangan kataklarga quyida berilgan maʼlumotlardan moslarini qoʻyib toʻgʻri javobni toping.\n\n| Asr | Oʻzbekiston tarixidagi voqea | Jahon tarixidagi voqea |\n| --- | --- | --- |\n| a | Mirzo Ulugʻbekning fulus pul islohoti | Janna dʼArkning burgundlar tomonidan asirga olinishi |\n| XVI | Abdullaxon II ning rasman hokimiyatga kelishi | b |\n| c | Imomqulixonning Toshkentni qozoqlardan ozod etishi | Rossiyada romanovlar sulolasining hokimiyatga kelishi |\n| XVIII | d | e |\n| f | Toshkentning Rossiya imperiyasi qoʻshinlari tomonidan bosib olinishi | g |\n| XX | h | Ikkinchi jahon urushining boshlanishi |\n\nMaʼlumotlar: 1) XIV asr; 2) Niderland inqilobining boshlanishi; 3) XV asr; 4) Angliyada Karl I ning qatl etilishi; 5) XVII asr; 6) Buxoroda mangʻitlar sulolasi hukmronligining boshlanishi; 7) Amir Temurning Hindistonga yurishi; 8) XIX asr; 9) Rossiyada Yemelyan Pugachyov boshchiligidagi dehqonlar urushi; 10) Shayboniylar davlati poytaxtining Samarqanddan Buxoroga koʻchirilishi; 11) XVI asr; 12) Germaniya imperiyasining tashkil topishi; 13) Vasko da Gama ekspeditsiyasining Hindistonga yetib borishi; 14) Oʻzbekiston SSRning tashkil topishi; 15) XVIII asr; 16) Ulugʻbek rasadxonasining bunyod etilishi; 17) Qoʻqon xonligining tugatilishi.",
+      "o": [
+        "A) a-3, b-2, c-5, d-6, e-9, f-8, g-12, h-14",
+        "B) a-3, b-2, c-5, d-10, e-9, f-15, g-12, h-17",
+        "C) a-1, b-2, c-5, d-6, e-13, f-8, g-4, h-17",
+        "D) a-3, b-4, c-11, d-6, e-9, f-8, g-12, h-14"
+      ],
+      "a": 0
+    },
+    {
+      "id": 19,
+      "type": "test",
+      "source": "2026-yil 31-oktyabr, 2-smena",
+      "q": "Rus yerlaridan qaysi biri XIV asrning oxirlarida Vladimir buyuk knyazligi bilan birlashgan?",
+      "o": [
+        "A) Tver knyazligi",
+        "B) Ryazan knyazligi",
+        "C) Novgorod respublikasi",
+        "D) Moskva knyazligi"
+      ],
+      "a": 3
+    },
+    {
+      "id": 20,
+      "type": "test",
+      "source": "2026-yil 17-yanvar",
+      "q": "Tarixiy voqea (sabab) va uning natijasi NOMUVOFIQ berilgan qatorlarni aniqlang.\n\n| № | Sabab | Natija |\n| --- | --- | --- |\n| 1 | Yaponiyaning Manchjuriyani bosib olishi | Yaponiya Millatlar Ligasiga aʼzo boʻldi |\n| 2 | AQSHda hindu qabilalarining oq tanli koʻchmanchilarga qarshi kurashining magʻlubiyat bilan tugashi | AQSHda fuqarolar urushi boshlandi |\n| 3 | 1558-yilda «Moskva kompaniyasi» elchisi Antoni Jenkinsonning Buxoroga kelishi | Rossiya va Buxoro xonligi oʻrtasida savdo va diplomatik aloqalar yoʻlga qoʻyildi |\n| 4 | A. Linkolnning AQSH prezidenti etib saylanishi | qulchilik tarafdorlari mamlakatda hokimiyatni qoʻlga oldi |\n| 5 | S. Bolivarning Yangi Granada ozod boʻlishiga yordam berishi | Buyuk Kolumbiya respublikasi tashkil topdi |\n| 6 | Qutayba ibn Muslimning Xurosonga noib etib tayinlanishi | abbosiylar xalifalikda hokimiyatga keldi |\n| 7 | 1924-yilgi milliy-hududiy chegaralanish | Turkiston ASSR, Buxoro va Xorazm respublikalari tuzildi |",
+      "o": [
+        "A) 1, 2, 3, 4, 5",
+        "B) 3, 4, 5, 6, 7",
+        "C) 1, 2, 4, 6, 7",
+        "D) 1, 2, 5, 6, 7"
+      ],
+      "a": 2
+    },
+    {
+      "id": 21,
+      "type": "test",
+      "source": "2025-yil 22-fevral, 2-smena",
+      "q": "Jadvalda harflar bilan belgilangan kataklarga quyida berilgan maʼlumotlardan moslarini qoʻyib toʻgʻri javobni toping.\n\n| Asr | Oʻzbekiston tarixidagi voqea | Jahon tarixidagi voqea |\n| --- | --- | --- |\n| X | a | b |\n| c | Mahmud Torobiy qoʻzgʻoloni koʻtarildi | d |\n| XIV | e | Yuz yillik urush boshlandi |\n| XVI | Shayboniylar hokimiyatni egalladi | Ivan IV Rossiya taxtiga oʻtirdi |\n| f | Buxoroda mangʻitlar sulolasi hokimiyatga keldi | g |\n| XX | h | Ikkinchi jahon urushi boshlandi |\n\nMaʼlumotlar: 1) XVIII asr; 2) Qoʻqon xonligi tugatildi; 3) XVII asr; 4) Germaniya imperiyasi tashkil topdi; 5) AQSHda Mustaqillik deklaratsiyasi qabul qilindi; 6) Polsha va Litva oʻrtasida Krevo ittifoqi tuzildi; 7) Saljuqiylar davlati tashkil topdi; 8) Oʻzbekiston SSR tashkil topdi; 9) Meshko I Polsha davlatiga asos soldi; 10) Amir Temur Movarounnahr taxtiga chiqdi; 11) XII asr; 12) oʻgʻuzlar islom dinini qabul qila boshladi; 13) XIII asr; 14) Toʻrtinchi salib yurishi boʻlib oʻtdi.",
+      "o": [
+        "A) a-12, b-9, c-11, d-4, e-2, f-3, g-14, h-8",
+        "B) a-12, b-9, c-13, d-14, e-10, f-1, g-5, h-8",
+        "C) a-7, b-6, c-13, d-14, e-2, f-3, g-5, h-12",
+        "D) a-7, b-6, c-11, d-4, e-10, f-1, g-14, h-12"
+      ],
+      "a": 1
+    },
+    {
+      "id": 22,
+      "type": "test",
+      "source": "2026-yil 31-oktyabr, 3-smena",
+      "q": "Tarixiy davlatni aniqlang.\nXII asr oxirida Vizantiyaga qarshi koʻtarilgan qoʻzgʻolon natijasida tashkil topgan. Asen II davrida siyosiy va iqtisodiy jihatdan gullab-yashnab, Bolqon yarimorolidagi eng katta mamlakatga aylangan: Frakiya, Makedoniya, Epir va Fessaliyaning bir qismi uning tarkibiga qoʻshib olingan. Mamlakatda birinchi marta oltin pul zarb qilingan. XIV asrda Tirnovo, Vidin va Dobruja kabi uchta mustaqil davlatga boʻlinib ketgan va asr oxirida usmoniy turklar tomonidan bosib olingan.",
+      "o": [
+        "A) Birinchi Bolgariya podsholigi",
+        "B) Ikkinchi Bolgariya podsholigi",
+        "C) Serbiya podsholigi",
+        "D) Bosniya qirolligi"
+      ],
+      "a": 1
+    },
+    {
+      "id": 23,
+      "type": "test",
+      "source": "2025-yil 23-may, 2-smena",
+      "q": "Jadvalda harflar bilan belgilangan kataklarga quyida berilgan maʼlumotlardan moslarini qoʻyib toʻgʻri javobni toping.\n\n| Asr | Oʻzbekiston tarixidagi voqea | Jahon tarixidagi voqea |\n| --- | --- | --- |\n| a | Muqanna boshchiligidagi «Oq kiyimlilar» qoʻzgʻoloni | b |\n| IX | c | d |\n| e | moʻgʻullarning Movarounnahrni istilo qilishi | Toʻrtinchi salib yurishi |\n| XIV | f | Yuz yillik urush |\n| g | Abdullaxon II ning pul islohoti | h |\n| i | j | Koreyada qirol Yonjo hukmronligi |\n\nMaʼlumotlar: 1) Tohiriylar davlatining tashkil topishi; 2) XV asr; 3) XIII asr; 4) Mahmud Torobiy qoʻzgʻoloni; 5) XVIII asr; 6) Sarbadorlar harakati; 7) XVI asr; 8) Muqaddas Rim imperiyasining tashkil topishi; 9) XVII asr; 10) Rossiyada Ivan IV ning podsho unvonini olishi; 11) Qoʻqon xonligining tashkil topishi; 12) VIII asr; 13) Ashtarxoniylar sulolasining Buxoroda hokimiyatga kelishi; 14) Verden shartnomasining tuzilishi; 15) Ispaniyada Kordova amirligining tashkil topishi; 16) Angliyada «Shonli inqilob»; 17) VII asr; 18) XII asr.",
+      "o": [
+        "A) a-12, b-15, c-1, d-14, e-3, f-6, g-7, h-10, i-5, j-11",
+        "B) a-17, b-14, c-1, d-15, e-18, f-4, g-7, h-16, i-5, j-11",
+        "C) a-12, b-15, c-11, d-14, e-18, f-4, g-2, h-16, i-9, j-13",
+        "D) a-17, b-14, c-11, d-15, e-3, f-6, g-2, h-10, i-9, j-13"
+      ],
+      "a": 0
+    },
+    {
+      "id": 24,
+      "type": "test",
+      "source": "2026-yil 31-oktyabr, 2-smena",
+      "q": "Nuqtalar oʻrniga mantiqan mos keladigan javobni aniqlang.\nOʻrta asrlar: 1) Bulgʻor (Birinchi Bolgar) podsholigining tashkil topishi; 2) Verden shartnomasining tuzilishi; 3) Ayyubiylarning salibchilardan Quddusni tortib olishi; 4) … .",
+      "o": [
+        "A) Kiyev Rusida xristianlikning rasman qabul qilinishi",
+        "B) Vizantiyaning Bolgariyani boʻysundirishi",
+        "C) usmoniylarning Bolqonni bosib ola boshlashi",
+        "D) Birinchi salib yurishining boshlanishi"
+      ],
+      "a": 2
+    },
+    {
+      "id": 25,
+      "type": "test",
+      "source": "2026-yil 31-oktyabr, 3-smena",
+      "q": "Nuqtalar oʻrniga mantiqan mos keladigan javobni aniqlang.\nOʻrta asrlar: 1) Vengriya qirolligining tashkil topishi; 2) Eronda moʻgʻullarning yangi sulolasiga asos solinishi; 3) arablarning Yevropaga hujumining boshlanishi; 4) … .",
+      "o": [
+        "A) Hindistonda Maurya davlatining tashkil topishi",
+        "B) Hindistonda Xarsha davlatining tashkil topishi",
+        "C) Hindistonda sipohiylar qoʻzgʻolonining boshlanishi",
+        "D) Hindistonda Ost-Indiya kompaniyasi faoliyatining tugatilishi"
+      ],
+      "a": 1
+    },
+    {
+      "id": 26,
+      "type": "test",
+      "source": "2026-yil 18-yanvar",
+      "q": "Jadvalda harflar bilan belgilangan kataklarga quyida berilgan maʼlumotlardan moslarini qoʻyib toʻgʻri javobni toping.\n\n| Asr | Oʻzbekiston tarixidagi voqea | Jahon tarixidagi voqea |\n| --- | --- | --- |\n| XII | a | b |\n| c | Samarqanddagi sarbadorlar harakati (Abu Bakr Kalaviy, Xurdak Buxoriy, Mavlonozoda) | d |\n| XV | Ulugʻbek rasadxonasining bunyod etilishi | e |\n| f | Boburning Kobulni egallashi | Rossiyada oprichninaning bekor qilinishi |\n| XVIII | Qoʻqon xonligining tashkil topishi | g |\n| XX | h | Nyurnberg xalqaro sud jarayoni |\n\nMaʼlumotlar: 1) Germaniya imperiyasining tashkil topishi; 2) Konstantinopolning usmoniy turklar tomonidan egallanishi; 3) Oʻzbekiston SSRning tashkil topishi; 4) Birinchi salib yurishining boshlanishi; 5) Fransiyada Jakeriya qoʻzgʻoloni; 6) XIII asr; 7) qoraxitoylarning Movarounnahrni boʻysundirishi; 8) XIV asr; 9) Mahmud Torobiy qoʻzgʻoloni; 10) XVI asr; 11) Fransiyada Bastiliyaning olinishi; 12) XV asr; 13) Toshkentda «Vabo isyoni»; 14) Ikkinchi salib yurishining boshlanishi.",
+      "o": [
+        "A) a-7, b-14, c-8, d-2, e-5, f-10, g-1, h-13",
+        "B) a-7, b-14, c-8, d-2, e-5, f-12, g-11, h-13",
+        "C) a-7, b-14, c-8, d-5, e-2, f-10, g-11, h-3",
+        "D) a-9, b-4, c-6, d-5, e-2, f-10, g-1, h-3"
+      ],
+      "a": 2
+    },
+    {
+      "id": 27,
+      "type": "test",
+      "source": "2026-yil 5-aprel, 3-smena",
+      "q": "Tarixiy shaxsni aniqlang.\nU taxtga chiqqach, Vizantiya poytaxtini egallashga puxta tayyorgarlik koʻrgan: ogʻir artilleriya va katta flot yaratilgan. Shahar ikki oylik qamaldan soʻng 1453-yil 29-mayda egallangan, jangda Vizantiyaning soʻnggi imperatori halok boʻlgan. Sulton oʻz poytaxtini shu shaharga koʻchirgan, uning mashhur ibodatxonasi esa masjidga aylantirilgan. Keyinchalik Yevropaga harbiy yurishlar uyushtirgan. Tarixda u «Fotih», yaʼni «Zabt etuvchi» laqabi bilan mashhur boʻlgan.",
+      "o": [
+        "A) Mehmed II",
+        "B) Murod II",
+        "C) Boyazid I",
+        "D) Mehmed I"
+      ],
+      "a": 0
+    },
+    {
+      "id": 28,
+      "type": "test",
+      "source": "2024-yil 1-dekabr, 2-smena",
+      "q": "Jadvalda harflar bilan belgilangan kataklarga quyida berilgan maʼlumotlardan moslarini qoʻyib toʻgʻri javobni toping.\n\n| Asr | Oʻzbekiston tarixidagi voqea | Jahon tarixidagi voqea |\n| --- | --- | --- |\n| X | a | Muqaddas Rim imperiyasining tashkil topishi |\n| b | c | xristian cherkovining katolik va pravoslav mazhablariga rasman boʻlinishi |\n| XII | d | e |\n| XIII | f | g |\n| h | Amir Temurning Movarounnahr taxtiga chiqishi | i |\n| j | Ulugʻbek rasadxonasining bunyod etilishi | Konstantinopolning usmoniy turklar tomonidan egallanishi |\n\nMaʼlumotlar: 1) Toʻrtinchi salib yurishi; 2) Chingizxon qoʻshinlarining Movarounnahrga bostirib kirishi; 3) Birinchi salib yurishining boshlanishi; 4) Tohiriylar davlatining tashkil topishi; 5) Vasko da Gama ekspeditsiyasining Hindistonga yetib borishi; 6) XIII asr; 7) Maʼmuniylar davlatining tashkil topishi; 8) XIV asr; 9) XII asr; 10) qoraxitoylarning Movarounnahrni boʻysundirishi; 11) Mahmud Torobiy qoʻzgʻoloni; 12) XI asr; 13) Ikkinchi salib yurishining boshlanishi; 14) XV asr; 15) Dandanaqon jangi; 16) Fransiyada Jakeriya qoʻzgʻoloni.",
+      "o": [
+        "A) a-7, b-12, c-15, d-10, e-13, f-2, g-1, h-8, i-16, j-14",
+        "B) a-7, b-9, c-11, d-2, e-3, f-10, g-13, h-8, i-5, j-14",
+        "C) a-4, b-9, c-15, d-2, e-13, f-10, g-1, h-14, i-5, j-8",
+        "D) a-4, b-12, c-11, d-10, e-3, f-2, g-13, h-14, i-16, j-8"
+      ],
+      "a": 0
+    },
+    {
+      "id": 29,
+      "type": "test",
+      "source": "BMBA birinchi rasmiy namunaviy testi",
+      "q": "Jadvalda harflar bilan belgilangan kataklarga quyida berilgan maʼlumotlardan moslarini qoʻyib toʻgʻri javobni toping.\n\n| Asr | Oʻzbekiston tarixidagi voqea | Jahon tarixidagi voqea |\n| --- | --- | --- |\n| a | Yettisuv oʻlkasida Qarluqlar davlatining tashkil topishi | b |\n| c | d | Angliyada «Qizil va oq gullar» urushi |\n| X | e | f |\n| g | Anushteginiylar sulolasidan boʻlgan xorazmshoh Takash hukmronligining boshlanishi | h |\n| i | j | Angliyaning Respublika deb eʼlon qilinishi |\n| XIX | k | l |\n\nMaʼlumotlar: 1) Xorazmda afrigʻiylar sulolasi hukmronligining barham topishi; 2) VIII asr; 3) Simonoseki sulhining imzolanishi; 4) XII asr; 5) Buyuk Karlning Ispaniyaga qarshi yurishining muvaffaqiyatsiz tugashi; 6) Abulgʻozi Bahodirxonning Xiva xonligi taxtiga chiqishi; 7) XVIII asr; 8) Angliya qiroli Ioann hukmronligining boshlanishi; 9) XV asr; 10) Said Olimxonning Buxoro amirligi taxtini egallashi; 11) Angliya va Shotlandiya oʻrtasidagi uniya (ittifoq)ning parlament tomonidan qonuniylashtirilishi; 12) XVII asr; 13) Yettisuvgacha boʻlgan yerlarning Xorazmshohlar davlati tasarrufiga oʻtishi; 14) Muhammad Aminxonning Xiva xonligi taxtiga chiqishi; 15) XVI asr; 16) Abu Said Mirzoning turkmanlarga qarshi jangda halok boʻlishi; 17) Xitoyda Min sulolasi hukmronligining boshlanishi; 18) Chexiya davlatining tashkil topishi; 19) Angliya taxtida turgan oranyelar sulolasining oxirgi vakilining vafot etishi.",
+      "o": [
+        "A) a-2, b-1, c-15, d-16, e-5, f-19, g-4, h-3, i-12, j-6, k-6, l-11",
+        "B) a-4, b-8, c-9, d-16, e-1, f-17, g-2, h-5, i-12, j-6, k-10, l-3",
+        "C) a-4, b-18, c-7, d-6, e-13, f-5, g-2, h-8, i-15, j-16, k-14, l-11",
+        "D) a-2, b-5, c-9, d-16, e-1, f-18, g-4, h-8, i-12, j-6, k-14, l-3"
+      ],
+      "a": 3
+    },
+    {
+      "id": 30,
+      "type": "test",
+      "source": "2024-yil 7-aprel",
+      "q": "Jadvalda harflar bilan belgilangan kataklarga quyida berilgan maʼlumotlardan moslarini qoʻyib toʻgʻri javobni toping.\n\n| Asr | Oʻzbekiston tarixidagi voqea | Jahon tarixidagi voqea |\n| --- | --- | --- |\n| a | Sugʻdda Gʻurak va Devashtich boshchiligidagi qoʻzgʻolon | b |\n| XVI | c | Iso jamiyati (iyezuitlar ordeni)ning tuzilishi |\n| d | e | Xitoyda min sulolasi hukmronligining tugashi |\n| XVIII | Norboʻtabiyning «fals» deb atalgan tangalar zarb ettirishi | f |\n| g | Amir Nasrullaning Qoʻqon xonligini egallashi | h |\n| XV | i | j |\n\nMaʼlumotlar: 1) Qurdoba amirligining tashkil topishi; 2) XIX asr; 3) Buxoroda mangʻitlar sulolasi hukmronligining boshlanishi; 4) VIII asr; 5) AQSHda fuqarolar urushining boshlanishi; 6) XIV asr; 7) Buxoro xonligida ashtarxoniylar sulolasi hukmronligining oʻrnatilishi; 8) Koreyada qirol Yongjo hukmronligi; 9) IX asr; 10) shayboniylar sulolasining hokimiyatga kelishi; 11) Rossiyada Pyotr I ning taxtga chiqishi; 12) XVII asr; 13) Mirzo Ulugʻbekning Movarounnahr hokimi etib tayinlanishi; 14) Koreyada Li sulolasining hokimiyatga kelishi; 15) Konstantinopolning usmoniy turklar tomonidan egallanishi; 16) XX asr; 17) Qoʻqon xonligining tashkil topishi; 18) Amir Temur davlatining tashkil topishi.",
+      "o": [
+        "A) a-4, b-1, c-10, d-12, e-7, f-8, g-2, h-5, i-13, j-15",
+        "B) a-9, b-1, c-17, d-2, e-3, f-8, g-16, h-15, i-10, j-5",
+        "C) a-9, b-11, c-17, d-2, e-7, f-1, g-16, h-15, i-10, j-5",
+        "D) a-4, b-11, c-10, d-12, e-3, f-1, g-2, h-5, i-13, j-15"
+      ],
+      "a": 0
+    },
+    {
+      "id": 31,
+      "type": "test",
+      "source": "BMBA rasmiy namunaviy testi (T-357)",
+      "q": "Jadvalning harflar bilan belgilangan katakchalariga mos keluvchi maʼlumotlar toʻgʻri koʻrsatilgan javobni belgilang.\n\n| Asr | Oʻzbekiston tarixiga oid voqea | Jahon tarixiga oid voqea |\n| --- | --- | --- |\n| XII | a | b |\n| c | Mahmud Torobiyning moʻgʻullarga qarshi qoʻzgʻolonining boshlanishi | d |\n| e | f | Eronda Safaviylar sulolasi hukmronligining yakunlanishi |\n| XIX | g | h |\n| i | Xurosonda Safforiylar sulolasining hokimiyatga kelishi | j |\n| VIII | k | l |\n\nMaʼlumotlar: 1) Orenburg-Toshkent temiryoʻli qurilishining yakunlanishi; 2) VII asr; 3) Gʻaznaviylar davlatining butunlay tugatilishi; 4) XVIII asr; 5) normannlar tomonidan Londonning bosib olinishi va yoqib yuborilishi; 6) Xorazmda Anushteginlar sulolasining hukmronligi tugatilishi; 7) XI asr; 8) Angliyada birinchi parlamentning chaqirilishi; 9) Buxoro amirining buyrugʻiga koʻra Ost-Indiya kompaniyasi vakillari polkovnik Charlz Stoddart va kapitan Artur Konollining qatl qilinishi; 10) Gʻurak va Divashtich qoʻzgʻolonining boshlanishi; 11) ikkinchi salib yurishining boshlanishi; 12) XIII asr; 13) Koryo sulolasi hukmronligining boshlanishi; 14) Angliyada «Umumiy saylov huquqi uchun kurash ishchi assotsiatsiyasi»ning tuzilishi; 15) XVII asr; 16) A. Bekovich-Cherkasskiy boshchiligidagi ekspeditsiyasining Rossiyadan Xivaga joʻnatilishi; 17) Xitoyda Tan sulolasining hokimiyatga kelishi; 18) IX asr; 19) Italiyada Rim papalari davlati – Papa viloyati tashkil topishi; 20) Rossiya elchisi I. D. Xoxlovning Buxoroga kelishi.",
+      "o": [
+        "A) a-6, b-17, c-7, d-8, e-15, f-16, g-1, h-14, i-18, j-2, k-3, l-19",
+        "B) a-3, b-11, c-12, d-8, e-4, f-16, g-9, h-14, i-18, j-5, k-10, l-19",
+        "C) a-3, b-17, c-7, d-13, e-15, f-20, g-1, h-19, i-18, j-2, k-10, l-14",
+        "D) a-6, b-11, c-12, d-13, e-4, f-20, g-9, h-19, i-15, j-5, k-3, l-14"
+      ],
+      "a": 1
+    },
+    {
+      "id": 32,
+      "type": "test",
+      "source": "2026-yil 19-yanvar",
+      "q": "Quyidagi voqealar bilan bir davrda (oʻrta asrlarda) sodir boʻlgan voqealar toʻgʻri koʻrsatilgan javobni aniqlang.\nOʻrta asrlar: Xitoyda yuan sulolasiga asos solinishi; Kiyev Rusida xristianlikning qabul qilinishi.",
+      "o": [
+        "A) Yaponiyada minamotolar hukmronligining oʻrnatilishi; Yaponiyada Meydzi islohotlarining boshlanishi",
+        "B) Yaponiyada minamotolar hukmronligining oʻrnatilishi; Xubilayning Xitoyni toʻliq egallashi",
+        "C) Xitoyda Sin Shixuandi tomonidan yagona markazlashgan davlat tuzilishi; Xubilayning Xitoyni toʻliq egallashi",
+        "D) Xitoyda Sin Shixuandi tomonidan yagona markazlashgan davlat tuzilishi; Yaponiyada Meydzi islohotlarining boshlanishi"
+      ],
+      "a": 1
+    },
+    {
+      "id": 33,
+      "type": "test",
+      "source": "2026-yil 5-aprel, 3-smena",
+      "image": "test_rasmlari/8_sinf_jahon_bet_15.jpg",
+      "q": "Quyida berilgan maʼlumotlarni tahlil qilib, Eyler–Venn diagrammasiga mos keladigan javobni aniqlang.\nTaejong (I) | Buyuk Sejong (II)\na) zodagonlar ixtiyoridagi qoʻshinlarni tarqatib, markaziy hokimiyatning harbiy qudratini mustahkamlagan;\nb) yangi oʻzlashtirilgan yerlar hisobiga ekin maydonlari kengaytirilgan;\nc) XV asrda Choson qirolligida hukmronlik qilgan;\nd) bosh vazir va uning ikki oʻrinbosaridan iborat Davlat kengashi tashkil qilingan;\ne) soliq hosilning hajmiga qarab oʻsib borishi haqida farmon chiqarilgan;\nf) Koreya yarimorolining markazidagi Xanson shahrini poytaxt etib tanlagan;\ng) har bir voyaga yetgan fuqaro ismi yozilgan «taxta boʻlagi»ni yonida olib yurishi shart qilib qoʻyilgan;\nh) dehqonlarning ortiqcha donini sotishga ruxsat berilgan;\ni) Li sulolasiga mansub boʻlgan.",
+      "o": [
+        "A) I – c, e, g; II – a, b, d; III – h, i",
+        "B) I – a, d, g; II – b, e, h; III – c, i",
+        "C) I – b, c, e; II – d, h, i; III – a, f",
+        "D) I – b, c, d; II – a, e, i; III – f, h"
+      ],
+      "a": 1
+    },
+    {
+      "id": 34,
+      "type": "test",
+      "source": "2026-yil 31-oktyabr, 1-smena",
+      "q": "Nuqtalar oʻrniga mantiqan mos keladigan javobni aniqlang.\nOʻrta asrlar: 1) Sharqiy Frank qirolligining tashkil topishi; 2) Xitoyda kitob bosish dastgohining yaratilishi; 3) Marokash sultoni Abu Bakrning Ganani bosib olishi; 4) … .",
+      "o": [
+        "A) chex knyaziga qirollik tojining berilishi",
+        "B) Buyuk Karlning imperator deb eʼlon qilinishi",
+        "C) arablarning Pireney yarimorolini bosib olishi",
+        "D) Xlodvigning xristianlikni qabul qilishi"
+      ],
+      "a": 0
+    },
+    {
+      "id": 35,
+      "type": "test",
+      "source": "2026-yil 17-yanvar",
+      "image": "test_rasmlari/8_sinf_jahon_bet_16.jpg",
+      "q": "Quyida berilgan maʼlumotlarni tahlil qilib, Eyler–Venn diagrammasiga mos keladigan javobni aniqlang.\nMayyalar (I) | Atsteklar (II)\na) Teskoko koʻlidagi orollarga oʻrnashib, Tenochtitlan shahriga asos solgan;\nb) Tikal, Kopan, Chichen-Itsa, Uxmal kabi yuzdan ortiq shaharlar barpo etgan;\nc) Teskoko va Tlakopan shahar-davlatlari bilan ittifoq tuzib, tepaneklarga qarshi qoʻzgʻolon koʻtargan;\nd) 1263-yilda Mayyapan shahriga asos solingan;\ne) piramida shaklidagi ibodatxonalar qurgan;\nf) ispan konkistadorlari kelganda davlatni Montesuma II boshqargan;\ng) poytaxti And togʻlaridagi Kusko shahri boʻlgan;\nh) ispan konkistadorlari tomonidan boʻysundirilgan;\ni) Chichen-Itsa shahri uzoq vaqt poytaxt boʻlgan.",
+      "o": [
+        "A) I – a, c, g; II – e, h, i; III – b, d",
+        "B) I – c, g, i; II – a, e, h; III – b, d",
+        "C) I – b, d, i; II – a, c, f; III – e, h",
+        "D) I – a, b, e; II – c, f, i; III – d, h"
+      ],
+      "a": 2
+    },
+    {
+      "id": 36,
+      "type": "test",
+      "source": "2026-yil 5-aprel, 3-smena",
+      "q": "Quyida berilganlardan Amerikaning Markaziy va Janubiy qismlarida yashagan xalqlarni toping.\n1) kechua;\n2) irokezlar;\n3) mayya;\n4) eskimoslar;\n5) atsteklar;\n6) olmeklar;\n7) algonkinlar;\n8) tolteklar.",
+      "o": [
+        "A) 1, 3, 4, 7, 8",
+        "B) 1, 3, 5, 6, 8",
+        "C) 1, 5, 6, 7, 8",
+        "D) 2, 3, 5, 6, 7"
+      ],
+      "a": 1
+    },
+    {
+      "id": 37,
+      "type": "test",
+      "source": "2026-yil 31-oktyabr, 3-smena",
+      "q": "Oʻrta asrlarga oid quyidagi voqealardan qay biri boshqalariga nisbatan ENG KEYIN sodir boʻlgan?",
+      "o": [
+        "A) Buyuk Karlning imperator deb eʼlon qilinishi",
+        "B) Boloniya universitetining tashkil topishi",
+        "C) Ibn Sinoning «Tib qonunlari» asarini yozishi",
+        "D) Foma Akvinskiy taʼlimotining yaratilishi"
+      ],
+      "a": 3
+    },
+    {
+      "id": 38,
+      "type": "test",
+      "source": "2024-yil 7-aprel",
+      "q": "Quyidagilardan gotika uslubida qurilgan inshootlar koʻrsatilgan javobni aniqlang.\n1) Ruan sobori;\n2) Laax monastiri;\n3) Piza sobori;\n4) Venetsiyadagi Avliyo Mark ibodatxonasi;\n5) Shartr sobori;\n6) Milan sobori.",
+      "o": [
+        "A) 1, 2, 3",
+        "B) 1, 5, 6",
+        "C) 2, 4, 5",
+        "D) 3, 4, 6"
+      ],
+      "a": 1
+    },
+    {
+      "id": 39,
+      "type": "test",
+      "source": "2024-yil 1-dekabr, 1-smena",
+      "q": "Oʻrta asrlarda gotika uslubida qurilgan inshootni aniqlang.",
+      "o": [
+        "A) Sevilyadagi Al-Qasar qasri",
+        "B) Germaniyadagi Vorms sobori",
+        "C) Venetsiyadagi Avliyo Mark ibodatxonasi",
+        "D) Parijdagi Bibi Maryam ibodatxonasi"
+      ],
+      "a": 3
+    },
+    {
+      "id": 40,
+      "type": "test",
+      "source": "2023-yil 3-dekabr",
+      "q": "Uchli arkalar, xochsimon tarhli binolar qurish va derazalariga vitraj qoʻyish imkonini bergan meʼmoriy uslub nima deb atalgan?",
+      "o": [
+        "A) gotika uslubi",
+        "B) roman uslubi",
+        "C) barokko uslubi",
+        "D) vizantiya uslubi"
+      ],
+      "a": 0
+    },
+    {
+      "id": 41,
+      "type": "test",
+      "source": "2025-yil 22-fevral, 2-smena",
+      "q": "Qaysi inshoot gotika uslubida qurilgan?",
+      "o": [
+        "A) Avliyo Sofiya ibodatxonasi",
+        "B) Mayns sobori",
+        "C) Shartr sobori",
+        "D) Vorms sobori"
+      ],
+      "a": 2
+    },
+    {
+      "id": 42,
+      "type": "test",
+      "source": "2026-yil 5-aprel, 3-smena",
+      "q": "Berilganlardan nomuvofiq berilganini belgilang.",
+      "o": [
+        "A) Avliyo Sofiya sobori (Konstantinopol) – Turkiya",
+        "B) Xora monastiri – Ispaniya",
+        "C) Shartr sobori – Fransiya",
+        "D) Piza minorasi – Italiya"
+      ],
+      "a": 1
+    },
+    {
+      "id": 43,
+      "type": "test",
+      "source": "2023-yil 21-may",
+      "q": "Ilk Uygʻonish va gumanizmning dastlabki vakillaridan biri, «Dekameron» asari bilan yangi uslubdagi novellachilikni boshlab bergan adibni aniqlang.",
+      "o": [
+        "A) F. Petrarka",
+        "B) N. Makiavelli",
+        "C) Dante Aligʻyeri",
+        "D) J. Bokkachcho"
+      ],
+      "a": 3
+    },
+    {
+      "id": 44,
+      "type": "written",
+      "source": "2024-yil 12-oktyabr",
+      "context": "Fransiyada davlat tashkil topganidan to «Yuz yillik urush» boshlangunga qadar bir necha sulola hukmronlik qilgan.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "ushbu davrda eng uzoq hukmronlik qilgan sulolaning nomini yozing.",
+          "answers": ["kapetinglar", "kapetinglar sulolasi"]
+        },
+        {
+          "label": "b",
+          "question": "ushbu sulolaga asos solgan qirolning nomini yozing.",
+          "answers": ["Gugo Kapet"]
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "type": "written",
+      "source": "2026-yil 5-aprel, 3-smena",
+      "context": "XIV asr boshida Fransiya qiroli Filipp IV Rim papasi bilan kurashda gʻalaba qozondi va papalar qarorgohi Fransiya janubidagi shaharga koʻchirildi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "1309‒1377-yillarda papalarning shu shaharda boʻlgan davri qanday nomlanadi?",
+          "answers": ["papalarning Avinyon tutqunligi", "Avinyon tutqunligi"]
+        },
+        {
+          "label": "b",
+          "question": "1309-yildan Avinyonda qarorgoh tutib, 1314-yilgacha papalikni boshqargan shaxs kim?",
+          "answers": ["Kliment V"]
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "type": "written",
+      "source": "2025-yil 22-fevral, 1-smena",
+      "context": "Fransiyada General-shtatlar ruhoniylar, dvoryanlar va shaharliklar vakillaridan tashkil topgan tabaqaviy vakillik organi edi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "General-shtatlar birinchi bor qaysi sulola davrida chaqirilgan?",
+          "answers": ["kapetinglar", "kapetinglar sulolasi"]
+        },
+        {
+          "label": "b",
+          "question": "General-shtatlar qaysi sulola davriga kelib faoliyatini toʻxtatgan?",
+          "answers": ["burbonlar", "burbonlar sulolasi"]
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "type": "written",
+      "source": "BMBA rasmiy namunaviy testi (T-357)",
+      "context": "General shtatlar (yalpi toifalar) – Fransiyadagi oliy tabaqaviy-vakillik muassasasi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "ushbu muassasa birinchi bor chaqirilgan vaqtda Fransiyada hukmronlik qilgan sulola nomini yozing.",
+          "answers": ["kapetinglar", "kapetinglar sulolasi"]
+        },
+        {
+          "label": "b",
+          "question": "ushbu muassasa tugatilgan vaqtda Fransiyada hukmronlik qilgan sulola nomini yozing.",
+          "answers": ["burbonlar", "burbonlar sulolasi"]
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "type": "written",
+      "source": "2023-yil 3-dekabr",
+      "context": "Yuz yillik urush yillarida Fransiyada dehqonlarning ahvoli keskin ogʻirlashdi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "qaysi voqea natijasida feodallar dehqonlarni toʻlov evaziga shaxsiy qaramlikdan ozod etishni tezlatgan? Voqeaning nomini yozing.",
+          "answers": ["Jakeriya qoʻzgʻoloni", "Jakeriya qo'zg'oloni", "Jakeriya"]
+        },
+        {
+          "label": "b",
+          "question": "ushbu voqea yuz bergan paytda Fransiyada qaysi sulola hukmron boʻlgan?",
+          "answers": ["valualar", "valualar sulolasi"]
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "type": "written",
+      "source": "2026-yil 18-yanvar",
+      "context": "1187-yilda Quddus Misr sultoni Salohiddin tomonidan egallangach, Yevropaning uchta qudratli davlati hukmdorlari Uchinchi salib yurishiga otlandi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "yurishda ishtirok etgan davlatlarda hukmronlik qilgan sulolalardan qaysi biri hokimiyatda eng uzoq vaqt turgan?",
+          "answers": ["kapetinglar", "kapetinglar sulolasi"]
+        },
+        {
+          "label": "b",
+          "question": "ushbu sulola qaysi urush arafasida hokimiyatdan ketgan?",
+          "answers": ["Yuz yillik urush"]
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "type": "written",
+      "source": "2026-yil 17-yanvar",
+      "context": "Yuz yillik urush davrida Fransiyaning shimolidagi Kale porti uzoq qamaldan soʻng inglizlar tomonidan egallandi va ikki yuz yildan ortiq vaqt Angliya qoʻlida qoldi. Keyinchalik Kale Fransiyaga qaytarildi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "Kale inglizlar tomonidan egallangan yili Angliyada qaysi sulola hukmronlik qilgan?",
+          "answers": ["plantagenetlar", "plantagenetlar sulolasi"]
+        },
+        {
+          "label": "b",
+          "question": "Kale Fransiyaga qaytarilgan paytda Fransiyada qaysi sulola hukmronlik qilgan?",
+          "answers": ["valualar", "valualar sulolasi"]
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "type": "written",
+      "source": "2026-yil 5-aprel, 1-smena",
+      "context": "Normandlar Angliyani bosib olgach, mamlakatda koʻplab qalʼalar qurdilar. Ulardan eng mashhuri Londonda qurilgan qalʼa boʻlib, keyinchalik u davlat qamoqxonasi sifatida ham foydalanilgan.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "normandlar tomonidan Londonda qurilgan ushbu mashhur qalʼaning nomini yozing.",
+          "answers": ["Tauer"]
+        },
+        {
+          "label": "b",
+          "question": "«Utopiya» asari muallifi boʻlgan qaysi ingliz gumanisti ushbu qalʼada qamalib, 1535-yilda qatl etilgan?",
+          "answers": ["Tomas Mor"]
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "type": "written",
+      "source": "2025-yil 5-dekabr",
+      "context": "1337-yilda Angliya va Fransiya oʻrtasida boshlanib, 1453-yilgacha davom etgan urush tarixga Yuz yillik urush nomi bilan kirgan.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "urush boshlangan paytda Angliyada hukmronlik qilgan sulolaning nomini yozing.",
+          "answers": ["plantagenetlar", "plantagenetlar sulolasi"]
+        },
+        {
+          "label": "b",
+          "question": "ushbu urush tugagan paytda Angliyada hukmronlik qilgan sulolaning nomini yozing.",
+          "answers": ["lankasterlar", "lankasterlar sulolasi"]
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "type": "written",
+      "source": "2025-yil 23-may, 1-smena",
+      "context": "Muqaddas Rim imperiyasi 962-yilda tashkil topib, 1806-yilgacha mavjud boʻldi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "Muqaddas Rim imperiyasida hukmronlik qilgan soʻnggi sulolaning nomini yozing.",
+          "answers": ["gabsburglar", "gabsburglar sulolasi"]
+        },
+        {
+          "label": "b",
+          "question": "ushbu sulolaning Muqaddas Rim imperatori unvonini olgan soʻnggi vakilining nomini aniq (tartib raqami bilan) yozing.",
+          "answers": ["Frans II"]
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "type": "written",
+      "source": "BMBA birinchi rasmiy namunaviy testi",
+      "context": "Muqaddas Rim imperiyasi 962‒1806-yillarda mavjud boʻlgan.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "ushbu imperiya asoschisini yozing.",
+          "answers": ["Otton I"]
+        },
+        {
+          "label": "b",
+          "question": "ushbu imperiyada eng uzoq muddat hukmronlik qilgan sulola nomini aniqlang va yozing.",
+          "answers": ["Gabsburglar", "Gabsburglar sulolasi"]
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "type": "written",
+      "source": "2023-yil 21-may",
+      "context": "1096‒1270-yillarda Gʻarbiy Yevropa feodallari Yaqin Sharqqa bir necha bor salib yurishlari uyushtirdilar.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "uchinchi salib yurishida 1180‒1223-yillarda hukmronlik qilgan Fransiya qiroli ham ishtirok etgan. Ushbu qirolning nomini aniq (tartib raqami bilan) yozing.",
+          "answers": ["Filipp II", "Filipp II Avgust"]
+        },
+        {
+          "label": "b",
+          "question": "uchinchi salib yurishi davomida Muqaddas Rim imperatori halok boʻlgan. Ushbu imperatorning nomini yozing.",
+          "answers": ["Fridrix I Barbarossa"]
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "type": "written",
+      "source": "2025-yil 23-may, 3-smena",
+      "context": "Chingizxon bosib olingan yerlarni oʻgʻillari oʻrtasida uluslarga taqsimlab berdi.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "Janubiy Sibirdan Darband va Xorazmgacha boʻlgan yerlar Chingizxonning bir oʻgʻliga berildi. Ushbu oʻgʻilning nomini yozing.",
+          "answers": ["Joʻji", "Jo'ji"]
+        },
+        {
+          "label": "b",
+          "question": "Oltoyning gʻarbidan Amudaryo va Sind daryosigacha boʻlgan hududlar Chingizxonning boshqa oʻgʻliga berildi. Ushbu oʻgʻilning nomini yozing.",
+          "answers": ["Chigʻatoy", "Chig'atoy"]
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "type": "written",
+      "source": "2025-yil 23-may, 2-smena",
+      "context": "Xitoy tarixida X asr oʻrtalaridan XIII asr oxirigacha boʻlgan davr hukmron sulola nomi bilan ataladi. Bu davrda mamlakatda kitob bosish, porox va kompas keng tarqalgan.",
+      "parts": [
+        {
+          "label": "a",
+          "question": "ushbu sulolaning nomini yozing.",
+          "answers": ["sun", "sun sulolasi"]
+        },
+        {
+          "label": "b",
+          "question": "bu sulola hukmronligiga moʻgʻullar barham bergan. Shu paytda moʻgʻullarga boshchilik qilgan hukmdorning nomini yozing.",
+          "answers": ["Xubilay", "Xubilayxon"]
+        }
+      ]
+    }
+  ]
+}
